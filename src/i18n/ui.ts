@@ -121,6 +121,14 @@ export const ui: Record<Lang, Record<string, string>> = {
     "calculators.pageDescription": "Explore our complete online financial calculator suite. 40+ free finance calculators for loan amortization, paycheck taxes, 401(k) match, TVM, and investments.",
   },
   es: {
+    // === 3 New Calculators (amortization-schedule, cd-calculator, rmd-calculator) ===
+    "calc.amortizationschedule.name": "Calculadora de Tabla de Amortización",
+    "calc.amortizationschedule.desc": "Tabla interactiva de amortización de préstamos e hipotecas con pagos adicionales y exportación a CSV.",
+    "calc.cd.name": "Calculadora de CDs y Escalera de Depósitos",
+    "calc.cd.desc": "Calcula intereses de Certificados de Depósito (CD), rentabilidad TAE/APY, penalizaciones y escaleras de 5 tramos.",
+    "calc.rmd.name": "Calculadora RMD (SECURE Act 2.0)",
+    "calc.rmd.desc": "Calcula las Distribuciones Mínimas Requeridas (RMD) obligatorias del IRS para cuentas IRA Tradicionales y 401(k).",
+
     "compare.standard.name": "Deducción Estándar vs. Detallada",
 
     "calc.investment.name": "Calculadora de Inversión y Rentabilidad",
@@ -343,6 +351,15 @@ export const ui: Record<Lang, Record<string, string>> = {
     "glossary.noResults": "No se encontraron términos coincidentes en el glosario.",
   },
   de: {
+    // === 3 New Calculators (amortization-schedule, cd-calculator, rmd-calculator) ===
+    "compare.standard.name": "Pauschalbetrag vs. Einzelabzug",
+    "calc.amortizationschedule.name": "Tilgungsplan-Rechner",
+    "calc.amortizationschedule.desc": "Interaktiver Tilgungsplan für Kredite & Baufinanzierung mit Sondertilgungen und CSV-Export.",
+    "calc.cd.name": "Festgeld- & Zinstreppen-Rechner (CD)",
+    "calc.cd.desc": "Berechnen Sie Festgeldzinsen, effektive Jahresrendite (APY), Vorfälligkeitsstrafen und 5-Stufen-Zinstreppen.",
+    "calc.rmd.name": "RMD-Rechner (SECURE Act 2.0)",
+    "calc.rmd.desc": "Berechnen Sie gesetzliche Mindestentnahmen (IRS RMD) für Traditional IRAs, 401(k)s und vererbte Konten.",
+
     "calc.salaryincrease.name": "Gehaltserhöhungsrechner",
     "calc.salaryincrease.desc": "Berechnen Sie Ihre Gehaltserhöhung, das neue Gehalt für alle Auszahlungsintervalle und das zusätzliche Nettoeinkommen.",
     "calc.salaryincrease.seoTitle": "Gehaltserhöhungsrechner: Netto-Zuwachs & Neue Gehaltsstufen Berechnen",
@@ -574,6 +591,14 @@ export const ui: Record<Lang, Record<string, string>> = {
     "feedback.thankYou": "Vielen Dank für Ihr Feedback!",
   },
   ja: {
+    // === 3 New Calculators (amortization-schedule, cd-calculator, rmd-calculator) ===
+    "calc.amortizationschedule.name": "ローン返済予定表・償還スケジュール計算機",
+    "calc.amortizationschedule.desc": "繰上返済シミュレーションやCSV出力に対応したインタラクティブなローン償還表計算ツール。",
+    "calc.cd.name": "定期預金（CD）利回り・ラダー運用計算機",
+    "calc.cd.desc": "定期預金（CD）の複利利息、年換算実効利回り（APY）、中途解約違約金、5段階ラダー運用をシミュレーション。",
+    "calc.rmd.name": "RMD（最低必要分配額）計算機（SECURE法2.0）",
+    "calc.rmd.desc": "IRS（米国歳入庁）規定およびSECURE法2.0に基づくTraditional IRA・401(k)・相続IRAの毎年の義務的引出額を計算。",
+
     "compare.standard.name": "標準控除 vs. 項目別控除",
 
     "calc.salaryincrease.name": "昇給計算機",
@@ -810,6 +835,14 @@ export const ui: Record<Lang, Record<string, string>> = {
     "feedback.thankYou": "フィードバックをお送りいただきありがとうございました！",
   },
   fr: {
+    // === 3 New Calculators (amortization-schedule, cd-calculator, rmd-calculator) ===
+    "calc.amortizationschedule.name": "Tableau d'Amortissement de Prêt",
+    "calc.amortizationschedule.desc": "Tableau d'amortissement interactif pour prêt immobilier et crédit avec remboursements anticipés et export CSV.",
+    "calc.cd.name": "Calculateur de Dépôt à Terme (CD) & Échelle",
+    "calc.cd.desc": "Calculez les intérêts des certificats de dépôt, le rendement annuel effectif (APY), les pénalités et les échelles à 5 tranches.",
+    "calc.rmd.name": "Calculateur RMD (SECURE Act 2.0)",
+    "calc.rmd.desc": "Calculez les distributions minimales obligatoires (RMD IRS) pour comptes IRA Traditionnels, 401(k) et IRA hérités.",
+
     "compare.standard.name": "Déduction forfaitaire vs Déductions réelles",
 
     "calc.salaryincrease.name": "Calculateur d'augmentation de salaire",
@@ -1046,6 +1079,14 @@ export const ui: Record<Lang, Record<string, string>> = {
     "tools.count": "38 outils"
   },
   pt: {
+    // === 3 New Calculators (amortization-schedule, cd-calculator, rmd-calculator) ===
+    "calc.amortizationschedule.name": "Calculadora de Tabela de Amortização",
+    "calc.amortizationschedule.desc": "Tabela interativa de amortização de financiamentos e empréstimos com aportes extras e exportação em CSV.",
+    "calc.cd.name": "Calculadora de CDB / CD e Escada de Vencimentos",
+    "calc.cd.desc": "Calcule juros de Certificados de Depósito (CD/CDB), rentabilidade anual APY, multas de resgate e escadas de 5 faixas.",
+    "calc.rmd.name": "Calculadora RMD (SECURE Act 2.0)",
+    "calc.rmd.desc": "Calcule as Distribuições Mínimas Obrigatórias (RMD IRS) para contas Traditional IRA, 401(k) e IRAs herdadas.",
+
     "compare.standard.name": "Dedução Padrão vs. Despesas Detalhadas",
 
     "calc.salaryincrease.name": "Calculadora de Aumento Salarial",

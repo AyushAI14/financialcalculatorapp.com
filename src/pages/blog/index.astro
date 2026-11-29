@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 import { getLangFromUrl, useTranslations, useTranslatedPath } from '../../i18n/utils';
-import { getLocalizedBlogPost } from '../../i18n/blogs';
+import { blogTranslations, getLocalizedBlogPost } from '../../i18n/blogs';
 
 const lang = getLangFromUrl(Astro.url, Astro.currentLocale);
 const t = useTranslations(lang);
@@ -11,14 +11,19 @@ const translatePath = useTranslatedPath(lang);
 const posts = await getCollection('blog');
 const sortedPosts = posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
-const localizedPosts = sortedPosts.map(post => {
-  const loc = getLocalizedBlogPost(post.id, lang);
-  return {
-    ...post,
-    localizedTitle: loc.title || post.data.title,
-    localizedDesc: loc.description || post.data.description,
-  };
-});
+const localizedPosts = sortedPosts
+  .map(post => {
+    const loc = getLocalizedBlogPost(post.id, lang);
+    const nativeContent = blogTranslations[post.id]?.[lang]?.content;
+    const hasNative = lang === 'en' || Boolean(nativeContent && nativeContent.trim().length > 50);
+    return {
+      ...post,
+      hasNative,
+      localizedTitle: loc.title || post.data.title,
+      localizedDesc: loc.description || post.data.description,
+    };
+  })
+  .filter(post => post.hasNative);
 ---
 
 <Layout 

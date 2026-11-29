@@ -2,7 +2,8 @@
 import Layout from '../../layouts/Layout.astro';
 import { getCollection, render } from 'astro:content';
 import { getLangFromUrl, useTranslations, useTranslatedPath } from '../../i18n/utils';
-import { getLocalizedBlogPost } from '../../i18n/blogs';
+import { blogTranslations, getLocalizedBlogPost } from '../../i18n/blogs';
+import { defaultLang, hreflangMap, languages, showDefaultLang, type Lang } from '../../i18n/ui';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -18,6 +19,8 @@ const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
 
 const localizedData = getLocalizedBlogPost(post.id, lang);
+const nativeContent = blogTranslations[post.id]?.[lang]?.content;
+const isUntranslatedFallback = lang !== 'en' && !(nativeContent && nativeContent.trim().length > 50);
 const pageTitle = `${localizedData.title || post.data.title}`;
 const pageDesc = localizedData.description || post.data.description;
 const contentHtml = localizedData.content;
@@ -28,7 +31,22 @@ const wordCount = rawText.trim().split(/\s+/).filter(Boolean).length;
 const readMinutes = Math.max(1, Math.ceil(wordCount / 220));
 
 const siteOrigin = (Astro.site ? Astro.site.toString() : 'https://financialcalculatorapp.com').replace(/\/+$/, '');
-const postUrl = `${siteOrigin}${translatePath(`/blog/${post.id}`)}`;
+const enPostUrl = `${siteOrigin}/blog/${post.id}/`;
+const postUrl = isUntranslatedFallback ? enPostUrl : `${siteOrigin}${translatePath(`/blog/${post.id}`)}`;
+
+// Emit hreflang links strictly for languages that have native translations
+const postTr = blogTranslations[post.id] || {};
+const customHreflangs: Array<{ code: string; href: string }> = [
+  { code: 'x-default', href: enPostUrl }
+];
+for (const l of Object.keys(languages) as Lang[]) {
+  const hasNative = l === defaultLang || Boolean(postTr[l]?.content && postTr[l]!.content.trim().length > 50);
+  if (!hasNative) continue;
+  const href = (l === defaultLang && !showDefaultLang) ? enPostUrl : `${siteOrigin}/${l}/blog/${post.id}/`;
+  for (const code of (hreflangMap[l] || [l])) {
+    customHreflangs.push({ code, href });
+  }
+}
 
 const articleSchema = {
   "@context": "https://schema.org",
@@ -57,7 +75,14 @@ const articleSchema = {
 };
 ---
 
-<Layout title={pageTitle} description={pageDesc} lang={lang}>
+<Layout 
+  title={pageTitle} 
+  description={pageDesc} 
+  lang={lang}
+  canonicalUrl={isUntranslatedFallback ? enPostUrl : undefined}
+  noindex={isUntranslatedFallback}
+  customHreflangs={customHreflangs}
+>
   <!-- BlogPosting Structured Data for Google Rich Results -->
   <script type="application/ld+json" is:inline set:html={JSON.stringify(articleSchema)} />
   <article class="max-w-3xl mx-auto py-6 sm:py-10 px-3 sm:px-6">

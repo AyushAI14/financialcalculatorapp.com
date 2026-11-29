@@ -1,14 +1,26 @@
 import { getCollection } from 'astro:content';
 import { languages, hreflangMap, defaultLang, showDefaultLang, type Lang } from '../i18n/ui';
+import { blogTranslations } from '../i18n/blogs';
 import { getAllScenarios } from '../lib/scenarios';
 import { getAllAlternatives } from '../lib/alternatives';
 
 export async function GET(context: any) {
   const siteUrl = (context.site ? context.site.toString() : 'https://financialcalculatorapp.com').replace(/\/+$/, '');
   
+  // Language keys
+  const allLangKeys = Object.keys(languages) as Lang[];
+  const pathLangsMap = new Map<string, Lang[]>();
+
+  const registerPath = (p: string, supportedLangs: Lang[] = allLangKeys) => {
+    if (!pathLangsMap.has(p)) {
+      pathLangsMap.set(p, supportedLangs);
+    }
+  };
+
+  registerPath('', allLangKeys); // Root '/'
+  
   // Get all static pages from src/pages/ using import.meta.glob
   const pages = import.meta.glob('./**/*.astro');
-  const basePaths: string[] = ['']; // Root '/'
   
   // Add static page paths
   for (const path in pages) {
@@ -25,45 +37,47 @@ export async function GET(context: any) {
     }
     
     if (cleanPath) {
-      basePaths.push(cleanPath);
+      registerPath(cleanPath, allLangKeys);
     }
   }
   
-  // Add blog posts dynamically from the content collection
+  // Add blog posts dynamically — only include languages with verified native translations
   try {
     const posts = await getCollection('blog');
     for (const post of posts) {
-      basePaths.push(`blog/${post.id}`);
+      const tr = blogTranslations[post.id] || {};
+      const validLangs: Lang[] = [defaultLang];
+      for (const l of allLangKeys) {
+        if (l === defaultLang) continue;
+        if (tr[l]?.content && tr[l]!.content.trim().length > 50) {
+          validLangs.push(l);
+        }
+      }
+      registerPath(`blog/${post.id}`, validLangs);
     }
   } catch (e) {
     console.error('Error fetching blog collection:', e);
   }
 
-  // Add programmatic scenarios
+  // Add programmatic scenarios (English-only to prevent cross-language duplicate bloat)
   try {
     const scenarios = getAllScenarios();
     for (const sc of scenarios) {
-      basePaths.push(`scenarios/${sc.slug}`);
+      registerPath(`scenarios/${sc.slug}`, [defaultLang]);
     }
   } catch (e) {
     console.error('Error fetching scenarios for sitemap:', e);
   }
 
-  // Add competitor alternatives
+  // Add competitor alternatives (English-only to prevent cross-language duplicate bloat)
   try {
     const alternatives = getAllAlternatives();
     for (const alt of alternatives) {
-      basePaths.push(`alternatives/${alt.slug}`);
+      registerPath(`alternatives/${alt.slug}`, [defaultLang]);
     }
   } catch (e) {
     console.error('Error fetching alternatives for sitemap:', e);
   }
-  
-  // Deduplicate base paths
-  const uniquePaths = Array.from(new Set(basePaths));
-  
-  // Language keys
-  const langKeys = Object.keys(languages) as Lang[];
 
   // Helper to construct URL for a given path and language
   const getLocalizedUrl = (path: string, lang: Lang): string => {
@@ -81,8 +95,8 @@ export async function GET(context: any) {
 
   const entries: UrlEntry[] = [];
 
-  for (const path of uniquePaths) {
-    // Build alternate links for this path
+  for (const [path, supportedLangs] of pathLangsMap.entries()) {
+    // Build alternate links strictly for supported languages
     const alternates: Array<{ hreflang: string; href: string }> = [];
 
     // x-default
@@ -91,8 +105,8 @@ export async function GET(context: any) {
       href: getLocalizedUrl(path, defaultLang)
     });
 
-    // Each language
-    for (const lang of langKeys) {
+    // Each supported language
+    for (const lang of supportedLangs) {
       const href = getLocalizedUrl(path, lang);
       const codes = hreflangMap[lang] || [lang];
       for (const code of codes) {
@@ -103,15 +117,8 @@ export async function GET(context: any) {
       }
     }
 
-    // Add entry for default language
-    entries.push({
-      loc: getLocalizedUrl(path, defaultLang),
-      alternates
-    });
-
-    // Add entry for each translated language
-    for (const lang of langKeys) {
-      if (!showDefaultLang && lang === defaultLang) continue;
+    // Add entry for each supported language
+    for (const lang of supportedLangs) {
       entries.push({
         loc: getLocalizedUrl(path, lang),
         alternates

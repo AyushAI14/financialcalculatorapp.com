@@ -19,6 +19,7 @@ interface Props {
   lang?: Lang;
   noindex?: boolean;
   schemas?: object[];
+  customHreflangs?: Array<{ code: string; href: string }>;
 }
 
 const detectedLang = getLangFromUrl(Astro.url, Astro.currentLocale);
@@ -35,7 +36,8 @@ const {
   description = t("site.description"),
   canonicalUrl,
   noindex = false,
-  schemas = []
+  schemas = [],
+  customHreflangs
 } = Astro.props;
 
 const localizedPageTitle = t(title, title);
@@ -45,7 +47,7 @@ const siteOrigin = (Astro.site ? Astro.site.toString() : 'https://financialcalcu
 const localizedPath = translatePath(Astro.url.pathname, lang);
 const formattedPath = localizedPath === '/' ? '/' : (localizedPath.endsWith('/') ? localizedPath : `${localizedPath}/`);
 const resolvedCanonical = canonicalUrl || `${siteOrigin}${formattedPath}`;
-const hreflangList = getHreflangList(Astro.url, siteOrigin);
+const hreflangList = noindex ? [] : (customHreflangs !== undefined ? customHreflangs : getHreflangList(Astro.url, siteOrigin));
 // og:locale requires BCP47 with underscore (e.g. en_US)
 const ogLocale = (lang as string).replace('-', '_');
 

@@ -1,5 +1,6 @@
 ---
 import { getScenariosForCalculator, getScenariosByCategory } from '../lib/scenarios';
+import { getLangFromUrl } from '../i18n/utils';
 import type { ScenarioDefinition } from '../types/scenario';
 
 interface Props {
@@ -9,6 +10,8 @@ interface Props {
   title?: string;
   description?: string;
 }
+
+const lang = getLangFromUrl(Astro.url, Astro.currentLocale);
 
 const {
   calculatorUrl,
@@ -20,10 +23,12 @@ const {
 
 let scenarios: ScenarioDefinition[] = [];
 
-if (calculatorUrl) {
-  scenarios = getScenariosForCalculator(calculatorUrl, category, limit);
-} else if (category) {
-  scenarios = getScenariosByCategory(category).slice(0, limit);
+if (lang === 'en') {
+  if (calculatorUrl) {
+    scenarios = getScenariosForCalculator(calculatorUrl, category, limit);
+  } else if (category) {
+    scenarios = getScenariosByCategory(category).slice(0, limit);
+  }
 }
 ---
 

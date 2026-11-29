@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import CommonScenarios from '../../components/CommonScenarios.astro';
 import { getAllAlternatives } from '../../lib/alternatives';
+import { getLangFromUrl } from '../../i18n/utils';
 import type { AlternativeDefinition } from '../../types/alternative';
 
 export function getStaticPaths() {
@@ -58,11 +59,23 @@ const softwareSchema = {
 };
 
 const schemas = [faqSchema, softwareSchema];
+const lang = getLangFromUrl(Astro.url, Astro.currentLocale);
+const isNonEn = lang !== 'en';
+const siteOrigin = (Astro.site ? Astro.site.toString() : 'https://financialcalculatorapp.com').replace(/\/+$/, '');
+const enAltUrl = `${siteOrigin}/alternatives/${alternative.slug}/`;
+const enOnlyHreflangs = [
+  { code: 'x-default', href: enAltUrl },
+  { code: 'en', href: enAltUrl },
+];
 ---
 
 <Layout
   title={alternative.seo.title}
   description={alternative.seo.description}
+  lang="en"
+  canonicalUrl={enAltUrl}
+  noindex={isNonEn}
+  customHreflangs={enOnlyHreflangs}
   schemas={schemas}
 >
   <main class="max-w-4xl mx-auto px-4 py-8 sm:py-12 space-y-10">

@@ -104,7 +104,7 @@ const webAppSchema = {
     "@type": "Person",
     "name": "Quantitative Finance & Modeling Review Board",
     "jobTitle": "Chartered Financial Analyst (CFA) & CPA Mathematical Peer Review",
-    "url": `${siteOrigin}${translatePath('/about#financial-review-board')}`
+    "url": `${siteOrigin}${translatePath('/about')}#financial-review-board`
   },
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -170,46 +170,23 @@ const pageSchemas = [webAppSchema, ...(faqSchema ? [faqSchema] : []), breadcrumb
   
 
   <div class="page-shell py-6 lg:py-8 flex flex-col lg:flex-row gap-6 xl:gap-8 items-start">
-    <!-- Sidebar / Navigation -->
+    <!-- Sidebar / Navigation (Single DOM tree to eliminate duplicated nav link boilerplate) -->
     <aside class="w-full lg:w-64 xl:w-72 flex-shrink-0">
-      <!-- Mobile Collapsible Menu -->
-      <details id="mobile-nav-details" class="group lg:hidden mb-4 border border-ink rounded-lg bg-paper shadow-[var(--control-shadow)]">
-        <summary class="flex items-center justify-between px-4 py-3 text-xs font-mono font-bold uppercase tracking-wider text-ink cursor-pointer select-none">
-          <span class="flex items-center gap-2">
-            <span>✦</span>
-            {t('nav.calculators')}
-          </span>
-          <svg class="w-4 h-4 text-muted transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-        </summary>
-        <div class="p-4 border-t border-line/20 bg-canvas space-y-6 max-h-[340px] overflow-y-auto">
-          {categories.map(cat => (
-            <div>
-              <h3 class="text-[10px] font-mono text-muted uppercase font-bold tracking-wider mb-2 px-3">{cat.name}</h3>
-              <ul class="space-y-1">
-                {cat.links.map(link => {
-                  const isActive = cleanPath === link.url || cleanPath === `${link.url}/`;
-                  return (
-                    <li>
-                      <a 
-                        href={translatePath(link.url)} 
-                        class:list={[
-                          "block px-3 py-1.5 text-xs font-mono font-bold rounded-full transition-colors",
-                          isActive ? "bg-ink text-canvas shadow-[var(--control-shadow)]" : "text-muted hover:text-ink hover:bg-soft"
-                        ]}
-                      >
-                        {link.name}
-                      </a>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          ))}
-        </div>
-      </details>
+      <button
+        id="mobile-nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="sidebar-nav-panel"
+        class="lg:hidden w-full mb-3 flex items-center justify-between px-4 py-3 text-xs font-mono font-bold uppercase tracking-wider text-ink border border-ink rounded-lg bg-paper shadow-[var(--control-shadow)] cursor-pointer select-none"
+      >
+        <span class="flex items-center gap-2">
+          <span>✦</span>
+          {t('nav.calculators')}
+        </span>
+        <svg id="mobile-nav-chevron" class="w-4 h-4 text-muted transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+      </button>
 
-      <!-- Desktop Sidebar -->
-      <div class="hidden lg:block space-y-6 sticky top-24 bg-paper border border-ink/40 rounded-lg p-5 shadow-[var(--control-shadow)]">
+      <div id="sidebar-nav-panel" class="hidden lg:block space-y-6 lg:sticky lg:top-24 bg-paper border border-ink/40 rounded-lg p-5 shadow-[var(--control-shadow)] max-h-[70vh] lg:max-h-none overflow-y-auto lg:overflow-visible mb-4 lg:mb-0">
         {categories.map(cat => (
           <div>
             <h3 class="text-[10px] font-mono text-muted uppercase font-bold tracking-wider mb-2.5 px-2">{cat.name}</h3>
@@ -303,8 +280,7 @@ const pageSchemas = [webAppSchema, ...(faqSchema ? [faqSchema] : []), breadcrumb
         </div>
       )}
 
-      <!-- Common Scenarios & Worked Examples Section -->
-      <CommonScenarios calculatorUrl={normCleanPath} />
+      {lang === 'en' && <CommonScenarios calculatorUrl={normCleanPath} />}
 
       <!-- Browser Privacy Note -->
       <div class="mt-8 sm:mt-12 p-3 sm:p-4 bg-note-surface border border-note-border rounded-lg text-[11px] sm:text-xs text-ink/80 flex flex-col gap-2 no-print shadow-[var(--control-shadow)]">
@@ -986,19 +962,32 @@ const pageSchemas = [webAppSchema, ...(faqSchema ? [faqSchema] : []), breadcrumb
   });
   document.addEventListener('astro:page-load', () => updateCurrencyNotice());
 
-  // Close mobile navigation collapsible details menu when clicking outside or on a link
-  const mobileNavDetails = document.getElementById('mobile-nav-details') as HTMLDetailsElement | null;
-  if (mobileNavDetails) {
+  // Toggle mobile navigation drawer cleanly with single DOM sidebar tree
+  const mobileNavToggle = document.getElementById('mobile-nav-toggle');
+  const sidebarNavPanel = document.getElementById('sidebar-nav-panel');
+  const mobileNavChevron = document.getElementById('mobile-nav-chevron');
+  if (mobileNavToggle && sidebarNavPanel) {
+    const closeMobileNav = () => {
+      sidebarNavPanel.classList.add('hidden');
+      mobileNavToggle.setAttribute('aria-expanded', 'false');
+      mobileNavChevron?.classList.remove('rotate-180');
+    };
+
+    mobileNavToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isHidden = sidebarNavPanel.classList.toggle('hidden');
+      mobileNavToggle.setAttribute('aria-expanded', String(!isHidden));
+      mobileNavChevron?.classList.toggle('rotate-180', !isHidden);
+    });
+
     document.addEventListener('click', (e) => {
-      if (!mobileNavDetails.contains(e.target as Node)) {
-        mobileNavDetails.removeAttribute('open');
+      if (!sidebarNavPanel.contains(e.target as Node) && !mobileNavToggle.contains(e.target as Node)) {
+        closeMobileNav();
       }
     });
 
-    mobileNavDetails.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileNavDetails.removeAttribute('open');
-      });
+    sidebarNavPanel.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', closeMobileNav);
     });
   }
 </script>
