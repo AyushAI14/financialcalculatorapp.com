@@ -23,6 +23,10 @@ const pageDesc = localizedData.description || post.data.description;
 const contentHtml = localizedData.content;
 const { Content } = await render(post);
 
+const rawText = (contentHtml ? contentHtml.replace(/<[^>]+>/g, ' ') : (post.body || ''));
+const wordCount = rawText.trim().split(/\s+/).filter(Boolean).length;
+const readMinutes = Math.max(1, Math.ceil(wordCount / 220));
+
 const siteOrigin = (Astro.site ? Astro.site.toString() : 'https://financialcalculatorapp.com').replace(/\/+$/, '');
 const postUrl = `${siteOrigin}${translatePath(`/blog/${post.id}`)}`;
 
@@ -56,71 +60,390 @@ const articleSchema = {
 <Layout title={pageTitle} description={pageDesc} lang={lang}>
   <!-- BlogPosting Structured Data for Google Rich Results -->
   <script type="application/ld+json" is:inline set:html={JSON.stringify(articleSchema)} />
-  <article class="max-w-3xl mx-auto py-8 px-4">
-    <header class="mb-8 border-b border-hairline pb-6">
-      <div class="flex items-center gap-3 text-xs font-mono text-mute mb-2">
-        <span>{post.data.pubDate.toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' })}</span>
-        <span>•</span>
+  <article class="max-w-3xl mx-auto py-6 sm:py-10 px-3 sm:px-6">
+    <nav class="mb-5 no-print" aria-label="Breadcrumb">
+      <a href={translatePath('/blog')} class="inline-flex items-center gap-1.5 text-xs font-mono font-semibold text-mute hover:text-ink transition-colors">
+        <span>←</span>
+        <span>{t('blog.all', 'All Financial Guides')}</span>
+      </a>
+    </nav>
+
+    <header class="mb-8 bg-paper border border-hairline rounded-xl p-5 sm:p-7 shadow-sm">
+      <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-mono text-mute mb-3">
+        <time datetime={post.data.pubDate.toISOString()}>
+          {post.data.pubDate.toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' })}
+        </time>
+        <span aria-hidden="true">•</span>
         <span>{t('blog.by', 'By')} {post.data.author}</span>
+        <span aria-hidden="true">•</span>
+        <span>{readMinutes} min read</span>
       </div>
-      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-ink leading-tight">{localizedData.title || post.data.title}</h1>
-      
-      <div class="flex items-center gap-2 mt-4 no-print">
-        {post.data.tags.map(tag => (
-          <span class="px-2 py-0.5 bg-canvas-soft border border-hairline text-mute font-mono text-[10px] rounded-full">
-            #{tag}
-          </span>
-        ))}
-      </div>
+
+      <h1 class="font-display text-2xl sm:text-4xl font-extrabold tracking-tight text-ink leading-[1.15]">
+        {localizedData.title || post.data.title}
+      </h1>
+
+      {pageDesc && (
+        <p class="mt-3 text-sm sm:text-base text-mute leading-relaxed">
+          {pageDesc}
+        </p>
+      )}
+
+      {post.data.tags.length > 0 && (
+        <div class="flex flex-wrap items-center gap-2 mt-4 pt-4 border-t border-hairline no-print">
+          {post.data.tags.map(tag => (
+            <span class="px-2.5 py-0.5 bg-soft border border-hairline text-ink/80 font-mono text-[11px] rounded-full whitespace-nowrap">
+              #{tag}
+            </span>
+          ))}
+        </div>
+      )}
     </header>
 
-    <div class="blog-content prose prose-sm sm:prose-base dark:prose-invert max-w-none text-body leading-relaxed space-y-6">
+    <div id="blog-article-body" class="blog-content max-w-none">
       {contentHtml ? <Fragment set:html={contentHtml} /> : <Content />}
     </div>
 
-    <footer class="mt-12 pt-8 border-t border-hairline no-print">
-      <a href={translatePath('/blog')} class="text-xs font-mono font-medium text-mute hover:text-ink transition-colors flex items-center gap-1">
+    <footer class="mt-12 pt-6 border-t border-hairline flex flex-wrap items-center justify-between gap-4 no-print">
+      <a href={translatePath('/blog')} class="btn-secondary">
         {t('blog.back', '← Back to all posts')}
+      </a>
+      <a href={translatePath('/calculators')} class="btn-primary">
+        Explore All Calculators →
       </a>
     </footer>
   </article>
 </Layout>
 
+<script is:inline>
+  (function enhanceBlogTables() {
+    var root = document.getElementById('blog-article-body');
+    if (!root) return;
+    var tables = root.querySelectorAll('table');
+    tables.forEach(function (table) {
+      if (table.parentElement && table.parentElement.classList.contains('blog-table-wrap')) return;
+      var headers = [];
+      var ths = table.querySelectorAll('thead th');
+      ths.forEach(function (th) {
+        headers.push((th.textContent || '').trim());
+      });
+
+      var rows = table.querySelectorAll('tbody tr');
+      rows.forEach(function (tr) {
+        var cells = tr.querySelectorAll('td');
+        cells.forEach(function (td, idx) {
+          if (headers[idx]) {
+            td.setAttribute('data-label', headers[idx]);
+          }
+        });
+      });
+
+      if (headers.length >= 3) {
+        table.classList.add('blog-table--stacked');
+      }
+
+      var wrap = document.createElement('div');
+      wrap.className = 'blog-table-wrap';
+      table.parentNode.insertBefore(wrap, table);
+      wrap.appendChild(table);
+    });
+  })();
+</script>
+
 <style is:global>
-  .blog-content a {
-    color: #0070f3;
-    text-decoration: underline;
-    font-weight: 600;
+  .blog-content {
+    color: var(--ink);
+    font-size: 1rem;
+    line-height: 1.75;
+    overflow-wrap: break-word;
   }
-  .blog-content a:hover {
-    color: #0056b3;
+
+  @media (min-width: 640px) {
+    .blog-content {
+      font-size: 1.05rem;
+    }
   }
+
+  .blog-content > * + * {
+    margin-top: 1.15rem;
+  }
+
   .blog-content h2 {
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin-top: 2rem;
-    margin-bottom: 1rem;
-    color: var(--color-ink, #171717);
+    font-family: var(--display);
+    font-size: clamp(1.32rem, 2.5vw, 1.65rem);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.25;
+    margin-top: 2.5rem;
+    margin-bottom: 0.85rem;
+    padding-top: 1.35rem;
+    border-top: 1px solid var(--hairline);
+    color: var(--ink);
   }
+
+  .blog-content h2:first-child {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+  }
+
   .blog-content h3 {
-    font-size: 1.2rem;
+    font-family: var(--display);
+    font-size: clamp(1.08rem, 2vw, 1.25rem);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.35;
+    margin-top: 1.85rem;
+    margin-bottom: 0.65rem;
+    color: var(--ink);
+  }
+
+  .blog-content p {
+    margin-bottom: 1.05rem;
+    color: var(--ink);
+  }
+
+  .blog-content strong {
+    color: var(--ink);
+    font-weight: 700;
+  }
+
+  .blog-content a {
+    color: var(--input-accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1.5px;
     font-weight: 600;
-    margin-top: 1.5rem;
-    margin-bottom: 0.75rem;
-    color: var(--color-ink, #171717);
   }
-  .blog-content ul, .blog-content ol {
-    padding-left: 1.5rem;
-    margin-top: 0.5rem;
-    margin-bottom: 1rem;
+
+  .blog-content a:hover {
+    opacity: 0.82;
   }
+
+  .blog-content hr {
+    border: none;
+    border-top: 1px solid var(--hairline);
+    margin: 2rem 0;
+  }
+
+  .blog-content ul,
+  .blog-content ol {
+    padding-left: 1.35rem;
+    margin-top: 0.65rem;
+    margin-bottom: 1.25rem;
+  }
+
   .blog-content ul {
     list-style-type: disc;
   }
+
   .blog-content ol {
     list-style-type: decimal;
   }
+
   .blog-content li {
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.7;
+  }
+
+  .blog-content li::marker {
+    color: var(--input-accent);
+    font-weight: 700;
+  }
+
+  /* Inline code (used for calculator keycaps like [CPT] [PMT]) */
+  .blog-content :not(pre) > code {
+    font-family: var(--mono);
+    font-size: 0.84em;
+    font-weight: 600;
+    background: var(--soft);
+    color: var(--ink);
+    border: 1px solid var(--hairline);
+    border-radius: 5px;
+    padding: 0.1rem 0.38rem;
+    white-space: nowrap;
+  }
+
+  /* Formula & Keystroke Callout Blocks */
+  .blog-content pre {
+    background: var(--soft);
+    color: var(--ink);
+    border: 1px solid var(--hairline);
+    border-left: 4px solid var(--input-accent);
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    margin: 1.5rem 0;
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    line-height: 1.65;
+    white-space: pre-wrap;
+    word-break: break-word;
+    overflow-x: auto;
+  }
+
+  .blog-content pre code {
+    background: transparent;
+    border: none;
+    padding: 0;
+    font-size: inherit;
+    color: inherit;
+    white-space: inherit;
+  }
+
+  /* Highlighted Callout & Tool Cards */
+  .blog-content blockquote {
+    background: var(--note-surface);
+    color: var(--ink);
+    border: 1px solid var(--note-border);
+    border-left: 4px solid var(--input-accent);
+    border-radius: 12px;
+    padding: 1.15rem 1.25rem;
+    margin: 1.75rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  }
+
+  .blog-content blockquote > *:first-child {
+    margin-top: 0;
+  }
+
+  .blog-content blockquote > *:last-child {
+    margin-bottom: 0;
+  }
+
+  .blog-content blockquote h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    color: var(--ink);
+  }
+
+  .blog-content blockquote p {
+    font-size: 0.96rem;
+    line-height: 1.65;
+    margin-bottom: 0.6rem;
+  }
+
+  /* Responsive Tables: Desktop Grid + Mobile Stacked Cards */
+  .blog-table-wrap {
+    margin: 1.75rem 0;
+    border: 1px solid var(--hairline);
+    border-radius: 12px;
+    background: var(--paper);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+  }
+
+  .blog-content table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .blog-content thead th {
+    background: var(--soft);
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-align: left;
+    padding: 0.85rem 0.95rem;
+    border-bottom: 1px solid var(--hairline-strong);
+  }
+
+  .blog-content tbody td {
+    padding: 0.78rem 0.95rem;
+    border-bottom: 1px solid var(--hairline);
+    color: var(--ink);
+    vertical-align: top;
+  }
+
+  .blog-content tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .blog-content tbody tr:nth-child(even) {
+    background: color-mix(in srgb, var(--soft) 35%, transparent);
+  }
+
+  @media (max-width: 639px) {
+    .blog-table-wrap:has(table.blog-table--stacked) {
+      border: none;
+      background: transparent;
+      box-shadow: none;
+      overflow-x: visible;
+      border-radius: 0;
+    }
+
+    .blog-content table.blog-table--stacked thead {
+      display: none;
+    }
+
+    .blog-content table.blog-table--stacked,
+    .blog-content table.blog-table--stacked tbody {
+      display: block;
+      width: 100%;
+    }
+
+    .blog-content table.blog-table--stacked tbody tr {
+      display: block;
+      background: var(--paper);
+      border: 1px solid var(--hairline);
+      border-radius: 12px;
+      margin-bottom: 0.9rem;
+      overflow: hidden;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+    }
+
+    .blog-content table.blog-table--stacked tbody tr:last-child {
+      margin-bottom: 0;
+    }
+
+    .blog-content table.blog-table--stacked tbody td {
+      display: grid;
+      grid-template-columns: minmax(96px, 38%) 1fr;
+      align-items: start;
+      gap: 0.75rem;
+      padding: 0.65rem 0.9rem;
+      border-bottom: 1px solid var(--hairline);
+      text-align: left;
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+
+    .blog-content table.blog-table--stacked tbody td:first-child {
+      display: block;
+      text-align: left;
+      background: var(--soft);
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 0.72rem 0.9rem;
+      border-bottom: 1px solid var(--hairline-strong);
+    }
+
+    .blog-content table.blog-table--stacked tbody td:first-child::before {
+      display: none;
+    }
+
+    .blog-content table.blog-table--stacked tbody td:last-child {
+      border-bottom: none;
+    }
+
+    .blog-content table.blog-table--stacked tbody td::before {
+      content: attr(data-label);
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+      text-align: left;
+      flex: 0 0 42%;
+    }
   }
 </style>

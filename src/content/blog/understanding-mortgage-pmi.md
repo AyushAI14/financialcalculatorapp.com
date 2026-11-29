@@ -27,7 +27,8 @@ If you lose your job, face an emergency, or default on your mortgage payments, P
 Unlike homeowners hazard insurance or property taxes (which are tied to the home's assessed valuation), PMI is calculated as a direct percentage of the **outstanding principal loan balance**, divided into 12 equal monthly installments.
 
 ### The Governing PMI Formula:
-$$\text{Monthly PMI Payment} = \frac{\text{Loan Principal Balance} \times \text{Annual PMI Rate}}{12}$$
+
+> **Monthly PMI Payment** = (Loan Principal Balance × Annual PMI Rate) ÷ 12
 
 ### Worked Example:
 * **Home Purchase Price:** $450,000
@@ -35,7 +36,7 @@ $$\text{Monthly PMI Payment} = \frac{\text{Loan Principal Balance} \times \text{
 * **Loan Amount:** $405,000
 * **Annual PMI Factor:** 0.75% (0.0075)
 
-$$\text{Monthly PMI} = \frac{\$405,000 \times 0.0075}{12} = \frac{\$3,037.50}{12} = \$253.13 \text{ per month}$$
+> **Monthly PMI** = ($405,000 × 0.0075) ÷ 12 = $3,037.50 ÷ 12 = **$253.13 per month**
 
 Over a 5-year period before reaching 20% equity, this borrower pays **$15,187.80** in non-recoverable insurance premiums.
 

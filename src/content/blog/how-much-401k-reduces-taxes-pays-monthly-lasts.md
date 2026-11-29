@@ -23,7 +23,8 @@ Here is the complete guide and formula breakdown for each calculation, with real
 A Traditional 401(k) is funded with **pre-tax dollars**. Every dollar you contribute directly reduces your Gross Taxable Income reported on Form W-2.
 
 ### The Tax Savings Formula
-$$\text{Immediate Tax Savings} = \text{Annual 401(k) Contribution} \times \text{Marginal Tax Rate (Federal + State)}$$
+
+> **Immediate Tax Savings** = Annual 401(k) Contribution × Combined Marginal Tax Rate (Federal + State)
 
 Because contributions come off the top of your earnings, they are shielded at your **highest marginal tax bracket**, not your lower effective tax rate.
 
@@ -55,8 +56,8 @@ Once you stop working, your 401(k) transitions from an accumulation engine into 
 ### The 4% Safe Withdrawal Rule
 The gold standard benchmark for calculating monthly retirement income is the **4% Rule** (derived from the landmark Trinity Study). It states that withdrawing 4% of your total portfolio in year one, adjusted for inflation each year thereafter, has a 95%+ probability of lasting through a 30-year retirement.
 
-$$\text{Annual Retirement Income} = \text{Total 401(k) Balance} \times 0.04$$
-$$\text{Monthly Retirement Paycheck} = \frac{\text{Total 401(k) Balance} \times 0.04}{12}$$
+> **Annual Retirement Income** = Total 401(k) Balance × 0.04  
+> **Monthly Retirement Paycheck** = (Total 401(k) Balance × 0.04) ÷ 12
 
 ### 401(k) Monthly Paycheck Matrix
 

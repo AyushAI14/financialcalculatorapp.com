@@ -58,11 +58,11 @@ Homeownership incurs three unrecoverable annual expenses:
 
 Add them together: **1% + 1% + 3% = 5%**.
 
-$$\text{Monthly Break-Even Rent} = \frac{\text{Home Purchase Price} \times 0.05}{12}$$
+> **Monthly Break-Even Rent** = (Home Purchase Price × 0.05) ÷ 12
 
 ### Worked Example:
 Suppose you are looking at a **$450,000 home**:
-1. Multiply $\$450,000 \times 0.05 = \$22,500$ per year in unrecoverable costs.
+1. Multiply $450,000 × 0.05 = **$22,500 per year** in unrecoverable costs.
 2. Divide by 12: **$1,875 per month**.
 
 **The Decision:**

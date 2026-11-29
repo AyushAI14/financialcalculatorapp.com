@@ -764,7 +764,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 </ol>
 
 <h3>Como Calcular Taxas Equivalentes (Selic Anual para Mensal)</h3>
-<p>No Brasil, uma taxa anual de 13,25% a.a. não pode ser dividida por 12 em juros compostos. A equivalência é: <code>(1 + i_ano) = (1 + i_mês)¹²</code>.</p>
+<p>No Brasil, uma taxa anual de 13,25% a.a. não pode ser dividida por 12 em juros compostos. A equivalência é: <strong>(1 + Taxa Anual) = (1 + Taxa Mensal)¹²</strong>.</p>
 <ol>
   <li>Digite <code>1</code> <code>ENTER</code> <code>13.25</code> <code>ENTER</code> <code>100</code> <code>÷</code> <code>+</code> (resulta 1,1325)</li>
   <li>Digite <code>1</code> <code>ENTER</code> <code>12</code> <code>÷</code> (resulta 0,08333)</li>
@@ -3136,7 +3136,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h3>A. Calculating Traditional Mortgage Payments</h3>
 <p>For standard fixed mortgages, the monthly Principal &amp; Interest payment (M) is determined by the annuity formula:</p>
 <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-  <strong>M = P × [r(1 + r)^n] ÷ [(1 + r)^n − 1]</strong>
+  <strong>M = P × [r(1 + r)ⁿ] ÷ [(1 + r)ⁿ − 1]</strong>
 </p>
 <p>Where <em>P</em> is loan principal, <em>r</em> is monthly interest rate, and <em>n</em> is total number of monthly payments. On a $320,000 loan at 6.5% for 30 years, monthly P&amp;I equals <strong>$2,022.62</strong>. Adding property taxes ($400/mo) and insurance ($125/mo) brings the true <strong>PITI payment to $2,547.62/month</strong>.</p>
 
@@ -3226,7 +3226,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>3. Cómo se Calculan las Cuotas</h2>
 <p>En una <strong>hipoteca tradicional</strong>, la cuota mensual se obtiene con la fórmula de amortización financiera (sistema francés):</p>
 <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-  <strong>Cuota Mensual = Capital × [i(1 + i)^n] ÷ [(1 + i)^n − 1]</strong>
+  <strong>Cuota Mensual = Capital × [i(1 + i)ⁿ] ÷ [(1 + i)ⁿ − 1]</strong>
 </p>
 <p>En una <strong>hipoteca inversa</strong>, el importe máximo disponible no es el 100% de la vivienda, sino un porcentaje que oscila entre el 30% y el 60% dependiendo de la edad del titular y el tipo de interés. Al no pagarse cuotas, los intereses y comisiones se suman al capital prestado mes a mes (capitalización de intereses).</p>
 
@@ -3302,7 +3302,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>3. Berechnung von Hypothekenraten</h2>
 <p>Bei einem <strong>Standarddarlehen</strong> errechnet sich die Monatsrate (Annuität) nach der mathematischen Rentenbarwertformel:</p>
 <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-  <strong>Rate = Kreditsumme × [z(1 + z)^n] ÷ [(1 + z)^n − 1]</strong>
+  <strong>Rate = Kreditsumme × [z(1 + z)ⁿ] ÷ [(1 + z)ⁿ − 1]</strong>
 </p>
 <p>Bei einer <strong>Umkehrhypothek</strong> berechnet sich die maximale Auszahlungssumme als Prozentsatz des Immobilienwertes (Beleihungsauslauf meist 30 % bis 60 %, abhängig von Alter und Lebenserwartung). Weil keine laufenden Raten gezahlt werden, fallen Zinseszinsen an, die den Kreditbetrag über die Jahre anschwellen lassen.</p>
 
@@ -3378,7 +3378,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>3. Comment sont Calculées les Mensualités ?</h2>
 <p>Pour un <strong>crédit classique</strong>, la mensualité constante est déterminée par la formule d'amortissement :</p>
 <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-  <strong>Mensualité = Capital × [t(1 + t)^n] ÷ [(1 + t)^n − 1]</strong>
+  <strong>Mensualité = Capital × [t(1 + t)ⁿ] ÷ [(1 + t)ⁿ − 1]</strong>
 </p>
 <p>Pour un <strong>prêt viager hypothécaire</strong>, la quotité empruntable dépend de l'âge de l'emprunteur et de la valeur estimée du logement (en moyenne 25 % à 50 % de la valeur). Les intérêts sont capitalisés annuellement, ce qui fait croître la dette sans affecter la trésorerie mensuelle de l'emprunteur.</p>
 
@@ -3454,7 +3454,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 
 <h3>通常住宅ローンの返済計算（元利均等返済）</h3>
 <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-  <strong>毎月返済額 = 借入元金 × [r(1 + r)^n] ÷ [(1 + r)^n − 1]</strong>
+  <strong>毎月返済額 = 借入元金 × [r(1 + r)ⁿ] ÷ [(1 + r)ⁿ − 1]</strong>
 </p>
 <p>毎回の支払いで元金が確実に減っていきます。</p>
 
@@ -3532,7 +3532,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>3. Como são Calculadas as Parcelas</h2>
 <p>Em um <strong>financiamento tradicional</strong> (Tabela Price), a parcela mensal fixa é calculada pela fórmula de anuidade:</p>
 <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-  <strong>Parcela = Saldo Devedor × [i(1 + i)^n] ÷ [(1 + i)^n − 1]</strong>
+  <strong>Parcela = Saldo Devedor × [i(1 + i)ⁿ] ÷ [(1 + i)ⁿ − 1]</strong>
 </p>
 <p>Na <strong>hipoteca reversa</strong>, o teto disponível para saque gira em torno de 35% a 60% do valor avaliado do imóvel, dependendo estritamente da idade do tomador e da taxa de juros praticada. Ao não pagar parcelas, os juros acumulam-se ao saldo principal mês após mês.</p>
 
@@ -3565,7 +3565,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 
 <h2>1. What Does DCA Mean in Crypto?</h2>
 <p><strong>DCA stands for Dollar-Cost Averaging.</strong></p>
-<p>In cryptocurrency investing, DCA is an accumulation strategy where you <strong>invest a fixed fiat amount (such as $50, $100, or $500) into Bitcoin ($BTC$) or Ethereum ($ETH$) at regular, predetermined intervals—regardless of market price.</strong></p>
+<p>In cryptocurrency investing, DCA is an accumulation strategy where you <strong>invest a fixed fiat amount (such as $50, $100, or $500) into Bitcoin (BTC) or Ethereum (ETH) at regular, predetermined intervals—regardless of market price.</strong></p>
 <p>Instead of guessing market cycle peaks and troughs, you automate recurring purchases:</p>
 <ul>
   <li><strong>Weekly:</strong> e.g., $50 every Monday.</li>
@@ -4404,7 +4404,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>To understand why relying solely on cash or miscalculating interest rates permanently stunts your wealth, look at the mathematics of compounding.</p>
 
 <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-3">
-  <strong>Compound Formula: A = P(1 + r/n)^(nt) + PMT × [((1 + r/n)^(nt) - 1) / (r/n)]</strong>
+  <strong>Compound Formula: A = P(1 + r/n)<sup>nt</sup> + PMT × [((1 + r/n)<sup>nt</sup> − 1) ÷ (r/n)]</strong>
 </p>
 
 <h3>The 10-, 20-, and 30-Year Compounding Comparison Table</h3>

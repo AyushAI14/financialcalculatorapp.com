@@ -60,8 +60,8 @@ If you enter:
 * Compute `FV`
 
 If your calculator is set to **P/Y = 12**, it assumes your 5 periods are **5 months**, and it converts your 8% annual rate into a monthly rate of **0.667% per period**.
-* **What the calculator gives you (WRONG):** `$5,168.91`
-* **The true mathematical answer (CORRECT):** `$7,346.64`
+* **What the calculator gives you (WRONG):** **$5,168.91**
+* **The true mathematical answer (CORRECT):** **$7,346.64**
 
 Because of this hidden setting, thousands of exam questions and investment analyses are botched every year.
 
@@ -77,7 +77,7 @@ Top CFA prep programs (such as Kaplan Schweser) and university professors overwh
 Under this method:
 1. You keep `P/Y = 1` forever.
 2. For annual problems: enter years as `N` and annual rate as `I/Y`.
-3. For monthly problems: you manually enter $N = \text{years} \times 12$ and $I/Y = \text{annual rate} / 12$.
+3. For monthly problems: you manually enter **N = years × 12** and **I/Y = annual rate ÷ 12**.
 
 **Why this wins:** You never have to worry about an invisible internal setting altering your math. What you type on the keypad is exactly what the formula calculates.
 

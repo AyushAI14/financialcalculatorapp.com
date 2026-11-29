@@ -55,23 +55,24 @@ To understand how a reverse mortgage works, it helps to compare it directly to a
 One of the most frequent questions from homeowners is: *how are mortgage payments actually calculated?* The mathematical mechanics depend entirely on whether the loan is a forward or reverse mortgage.
 
 ### A. How Standard Forward Mortgage Payments are Calculated
-For a traditional fixed-rate mortgage, the monthly Principal & Interest ($M$) payment is calculated using the standard **annuity amortization formula**:
+For a traditional fixed-rate mortgage, the monthly Principal & Interest payment is calculated using the standard **annuity amortization formula**:
 
-$$M = P \cdot \frac{r(1 + r)^n}{(1 + r)^n - 1}$$
+> **Monthly Payment (P&I)** = Loan Principal × [ Monthly Rate × (1 + Monthly Rate)ⁿ ] ÷ [ (1 + Monthly Rate)ⁿ − 1 ]
 
 Where:
-* $P$ = Loan principal (purchase price minus down payment)
-* $r$ = Monthly interest rate ($\text{annual rate} \div 12$)
-* $n$ = Total number of monthly payments ($\text{term in years} \times 12$)
+* **Loan Principal:** Home purchase price minus down payment
+* **Monthly Rate:** Annual interest rate ÷ 12
+* **n (Total Payments):** Loan term in years × 12
 
 #### Practical Example:
 Suppose you borrow **$320,000** on a 30-year fixed loan at **6.5% interest**:
-* $r = 0.065 / 12 = 0.0054167$
-* $n = 30 \times 12 = 360$
-* Monthly P&I ($M$) = **$2,022.62**
+* **Monthly Rate:** 0.065 ÷ 12 = 0.0054167 (0.5417% per month)
+* **Total Payments:** 30 × 12 = 360 months
+* **Monthly P&I Payment:** **$2,022.62**
 
 To find your true monthly housing outlay, you must add **PITI**:
-$$\text{Total Monthly Housing Payment} = M + \text{Property Taxes} + \text{Hazard Insurance} + \text{HOA} + \text{PMI}$$
+
+> **Total Monthly Housing Payment** = Monthly P&I + Property Taxes + Hazard Insurance + HOA + PMI
 
 If property taxes are $400/month and insurance is $125/month, your total payment is **$2,547.62/month**.
 
@@ -83,7 +84,7 @@ A reverse mortgage operates in reverse through **negative amortization**. Instea
 #### Step 1: Calculating the Principal Limit (How Much You Can Borrow)
 You cannot borrow 100% of your home equity. HUD uses a strict formula to determine your **Principal Limit**:
 
-$$\text{Principal Limit} = \text{Maximum Claim Amount (MCA)} \times \text{Principal Limit Factor (PLF)}$$
+> **Principal Limit** = Maximum Claim Amount (MCA) × Principal Limit Factor (PLF)
 
 1. **Maximum Claim Amount (MCA):** The lesser of your home's appraised market value or the federal FHA maximum lending ceiling.
 2. **Principal Limit Factor (PLF):** A percentage dictated by HUD tables based on two variables:
@@ -104,11 +105,11 @@ $$\text{Principal Limit} = \text{Maximum Claim Amount (MCA)} \times \text{Princi
 #### Step 2: How the Reverse Mortgage Loan Balance Grows
 Because you make no monthly payments, the interest and mortgage insurance charges compound onto the principal balance:
 
-$$B_t = B_{t-1} \times (1 + r_{\text{total}}) + \text{Monthly Draw}$$
+> **New Month Balance** = Prior Month Balance × (1 + Total Monthly Accrual Rate) + Monthly Cash Draw
 
-Where the total monthly growth rate $r_{\text{total}}$ includes:
-* The loan's interest rate (e.g., 6.5% annually)
-* The annual FHA Mortgage Insurance Premium (0.5% annually)
+Where the total monthly accrual rate includes:
+* The loan's interest rate (e.g., 6.5% annually ÷ 12)
+* The annual FHA Mortgage Insurance Premium (0.5% annually ÷ 12)
 * Monthly loan servicing fees (typically $25 to $35)
 
 As time passes, your loan balance accelerates upward while remaining equity contracts.

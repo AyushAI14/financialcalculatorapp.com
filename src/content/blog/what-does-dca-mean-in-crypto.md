@@ -24,7 +24,7 @@ Here is the complete guide: what DCA actually means, the mathematical proof of w
 
 In cryptocurrency investing, DCA is an accumulation strategy where you **invest a fixed amount of fiat currency (such as $50, $100, or $500) into a specific cryptocurrency at regular, predetermined intervals—regardless of whether the market is pumping, dumping, or moving sideways.**
 
-Instead of trying to guess whether Bitcoin ($BTC$) is at the top or bottom of a cycle, you automate your purchases on a consistent schedule:
+Instead of trying to guess whether Bitcoin (BTC) is at the top or bottom of a cycle, you automate your purchases on a consistent schedule:
 * **Weekly:** e.g., $50 every Monday morning.
 * **Bi-Weekly:** e.g., $150 every payday.
 * **Monthly:** e.g., $300 on the 1st of every month.
@@ -37,7 +37,7 @@ When you invest a fixed dollar amount rather than buying a fixed quantity of coi
 
 Over time, this mechanical dynamic automatically pulls your **average purchase price per coin lower than the simple arithmetic average of market prices**.
 
-$$\text{Average Cost Basis} = \frac{\text{Total Fiat Invested}}{\text{Total Coins Acquired}}$$
+> **Average Cost Basis** = Total Cash Invested ÷ Total Coins Acquired
 
 ---
 
@@ -54,8 +54,8 @@ Two investors, **Alice (Lump Sum)** and **Bob (DCA)**, each have **$4,000** to i
 
 ### Alice: The Lump-Sum Investor
 Alice invests all **$4,000 at once** in Month 1 when Bitcoin is $60,000:
-* **Coins Acquired:** $\$4,000 / \$60,000 = \mathbf{0.0667\text{ BTC}}$
-* **Portfolio Value at Month 4 ($45,000 price):** $0.0667 \times \$45,000 = \mathbf{\$3,000}$
+* **Coins Acquired:** $4,000 ÷ $60,000 = **0.0667 BTC**
+* **Portfolio Value at Month 4 ($45,000 price):** 0.0667 × $45,000 = **$3,000**
 * **Net Return:** **-$1,000 (-25.0%)** (Alice is still deeply in the red).
 
 ### Bob: The DCA Investor
@@ -69,12 +69,11 @@ Bob divides his $4,000 into **four equal monthly purchases of $1,000**:
 | **Month 4** | $45,000 | $1,000 | 0.0222 BTC | 0.1055 BTC | $4,000 |
 
 * **Total BTC Acquired:** **0.1055 BTC** (58% more Bitcoin than Alice!)
-* **Bob's Average Cost Basis:** $\$4,000 / 0.1055\text{ BTC} = \mathbf{\$37,915}$
-* **Portfolio Value at Month 4 ($45,000 price):** $0.1055 \times \$45,000 = \mathbf{\$4,748}$
+* **Bob's Average Cost Basis:** $4,000 ÷ 0.1055 BTC = **$37,915**
+* **Portfolio Value at Month 4 ($45,000 price):** 0.1055 × $45,000 = **$4,748**
 * **Net Return:** **+$748 (+18.7%)**
 
-> [!TIP]
-> Notice the staggering difference: Even though Bitcoin's market price is **down 25% from its starting peak**, Bob's DCA portfolio is **UP +18.7%**, while Alice's lump sum is **DOWN -25%**. By accumulating aggressively during the crash at $30,000, Bob reduced his average cost basis to $37,915.
+> **Key Takeaway:** Even though Bitcoin's market price is **down 25% from its starting peak**, Bob's DCA portfolio is **UP +18.7%**, while Alice's lump sum is **DOWN -25%**. By accumulating aggressively during the crash at $30,000, Bob reduced his average cost basis to $37,915.
 
 ---
 
@@ -100,7 +99,7 @@ While DCA is mathematically powerful, executing it blindly in cryptocurrency car
 ### Trap 1: DCAing into the Wrong Coin (The "Altcoin Graveyard")
 DCA only works if the underlying asset **has long-term staying power and eventually recovers to new highs**. 
 
-In the crypto world, over 95% of alternative cryptocurrencies (altcoins) from previous cycles (such as 2017 or 2021) never reclaim their all-time highs against Bitcoin or the US Dollar. **DCAing into a dying altcoin is simply averaging your cost basis down to zero.** DCA should primarily be reserved for proven blue-chip assets like Bitcoin ($BTC$) and Ethereum ($ETH$).
+In the crypto world, over 95% of alternative cryptocurrencies (altcoins) from previous cycles (such as 2017 or 2021) never reclaim their all-time highs against Bitcoin or the US Dollar. **DCAing into a dying altcoin is simply averaging your cost basis down to zero.** DCA should primarily be reserved for proven blue-chip assets like Bitcoin (BTC) and Ethereum (ETH).
 
 ### Trap 2: Exchange & Withdrawal Fee Drag
 If you set up an automated daily buy of $10 on a retail platform that charges a $0.99 minimum transaction fee, you are paying a **9.9% fee on every single purchase**. 

@@ -31,7 +31,7 @@ The Federal Reserve does not directly set the interest rates on your savings acc
 
 Although this is strictly an interbank wholesale rate, it triggers an immediate domino effect:
 
-1. **The Prime Rate Moves in Lockstep:** Commercial banks establish the **Wall Street Journal Prime Rate**, which is historically set at $\text{Federal Funds Target Rate} + 3.00\%$. If the Fed funds rate is 5.00%, the Prime Rate is 8.00%.
+1. **The Prime Rate Moves in Lockstep:** Commercial banks establish the **Wall Street Journal Prime Rate**, which is historically set at **Federal Funds Target Rate + 3.00%**. If the Fed funds rate is 5.00%, the Prime Rate is 8.00%.
 2. **Consumer Borrowing Adjusts Rapidly:** Credit card APRs, Home Equity Lines of Credit (HELOCs), auto loans, and adjustable-rate mortgages (ARMs) are directly tied to the Prime Rate. When the Fed hikes rates, borrowing costs jump almost immediately on your next billing statement.
 3. **Deposit Rates Adjust with Asymmetry:** Banks compete for depositor cash. However, banks operate with **rate asymmetry**: they raise lending rates instantly to maximize profit margins, but adjust deposit savings rates selectively and with a delay. Digital online banks with low overhead pass rate increases through rapidly via High-Yield Savings Accounts, while brick-and-mortar mega-banks often keep standard savings rates anchored near 0.01%.
 
@@ -79,18 +79,18 @@ Rate decisions ripple into productive assets and long-term investments in distin
 ### 1. Bonds and Fixed Income: The Seesaw Rule
 Bonds and interest rates share an **inverse mathematical relationship**:
 
-$$\text{When Interest Rates Rise} \implies \text{Existing Bond Prices Fall}$$
-$$\text{When Interest Rates Fall} \implies \text{Existing Bond Prices Rise}$$
+> **When Interest Rates Rise** → Existing bond prices fall.  
+> **When Interest Rates Fall** → Existing bond prices rise.
 
 * **Why?** If you own an existing 10-year Treasury bond paying 3.0%, and newly issued bonds start paying 5.0%, no investor will buy your 3.0% bond at face value. Its market price must drop until its effective yield matches current market conditions.
 * **The Opportunity in Rate Cuts:** When the Fed begins cutting rates, existing intermediate and long-term bonds gain substantial **capital appreciation** in addition to regular coupon yield.
 
 ### 2. The Stock Market: Growth vs. Value
-Equities are valued using **Discounted Cash Flow (DCF)** models. Corporate valuations represent the present value of all expected future cash flows, discounted by a risk-free interest rate ($r$):
+Equities are valued using **Discounted Cash Flow (DCF)** models. Corporate valuations represent the present value of all expected future cash flows, discounted by a risk-free interest rate:
 
-$$\text{Present Value} = \sum \frac{\text{Cash Flow}_t}{(1 + r)^t}$$
+> **Present Value** = Sum of each future Cash Flow ÷ (1 + Discount Rate)ᵗ
 
-* **High Fed Rates:** When the discount rate ($r$) rises, cash flows projected 5, 10, or 20 years into the future become worth significantly less in today's dollars. This hits high-growth technology companies hardest, while value stocks with immediate dividends and cash flow hold up better.
+* **High Fed Rates:** When the discount rate rises, cash flows projected 5, 10, or 20 years into the future become worth significantly less in today's dollars. This hits high-growth technology companies hardest, while value stocks with immediate dividends and cash flow hold up better.
 * **Fed Rate Cuts:** Lower borrowing costs reduce corporate interest expenses, boost profit margins, stimulate consumer spending, and reduce the discount rate—historically acting as rocket fuel for broad equity indexes.
 
 ---
@@ -99,21 +99,21 @@ $$\text{Present Value} = \sum \frac{\text{Cash Flow}_t}{(1 + r)^t}$$
 
 To understand why relying solely on cash or miscalculating interest rates permanently stunts your wealth, look at the mathematics of compounding.
 
-The standard compound interest formula with regular monthly deposits is:
+The standard compound interest formula with regular monthly deposits combines lump-sum compounding with recurring contributions:
 
-$$A = P(1 + r/n)^{nt} + \text{PMT} \times \frac{(1 + r/n)^{nt} - 1}{r/n}$$
+> **Formula — Compound Interest with Monthly Deposits**  
+> **Future Balance** = Starting Principal × (1 + Annual Rate ÷ n)<sup>n × Years</sup> + Monthly Deposit × [ (1 + Annual Rate ÷ 12)<sup>Total Months</sup> − 1 ] ÷ (Annual Rate ÷ 12)
 
-Where:
-* $P$ = Starting principal balance
-* $r$ = Annual interest rate
-* $n$ = Compounding periods per year ($12$ for monthly)
-* $t$ = Total years
-* $\text{PMT}$ = Monthly recurring contribution
+* **Starting Principal:** Initial lump sum invested on Day 1.
+* **Annual Rate:** Expected annual return as a decimal (e.g., 0.075 for 7.5%).
+* **Compoundings per Year:** 12 for monthly compounding.
+* **Total Months:** Years × 12.
+* **Monthly Contribution:** Recurring deposit added every month.
 
 ### The 10-, 20-, and 30-Year Compounding Comparison Table
 Here is how an initial **$10,000 investment** with a disciplined **$500 monthly deposit** multiplies across different return environments:
 
-| Annual Return Rate ($r$) | Asset Class / Environment | 10-Year Balance | 20-Year Balance | 30-Year Balance | Total 30-Year Interest Earned |
+| Annual Return Rate | Asset Class / Environment | 10-Year Balance | 20-Year Balance | 30-Year Balance | Total 30-Year Interest Earned |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **1.5%** | Traditional Bank Savings | $77,532 | $156,066 | $247,288 | **$57,288** |
 | **3.5%** | Average Post-Cut Cash / T-Bills | $89,147 | $202,328 | $364,570 | **$174,570** |

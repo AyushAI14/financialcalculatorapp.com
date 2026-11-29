@@ -88,7 +88,7 @@ No topo da HP 12C estão as 5 teclas de ouro da matemática financeira (Time Val
 6. **Resultado: 70 meses** *(a HP 12C sempre arredonda para cima frações de prazo ao calcular n)*.
 
 ### Como Calcular Taxas Equivalentes (Ano para Mês)
-No Brasil, a taxa de juros básica (Selic) é divulgada em base anual (ex.: 13,25% ao ano). No regime de juros compostos, você **não pode** simplesmente dividir 13,25 por 12! A fórmula correta é `(1 + i_ano) = (1 + i_mês)¹²`.
+No Brasil, a taxa de juros básica (Selic) é divulgada em base anual (ex.: 13,25% ao ano). No regime de juros compostos, você **não pode** simplesmente dividir 13,25 por 12! A fórmula correta é **(1 + Taxa Anual) = (1 + Taxa Mensal)¹²**.
 
 Para achar a taxa mensal na HP 12C:
 1. Digite `1` `ENTER` `13.25` `ENTER` `100` `÷` `+` (resulta 1,1325)

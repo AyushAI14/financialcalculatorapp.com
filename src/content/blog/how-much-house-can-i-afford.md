@@ -27,23 +27,23 @@ Mortgage underwriters at major lenders (Fannie Mae, Freddie Mac, FHA) evaluate a
 ### 1. Front-End DTI Ratio (28% Rule)
 Your total monthly housing expense—including **PITI** (Principal, Interest, Property Taxes, and Homeowners Insurance), plus HOA dues and Private Mortgage Insurance (PMI)—should **not exceed 28% of your gross monthly income**.
 
-$$\text{Front-End Budget} = \text{Gross Monthly Income} \times 0.28$$
+> **Front-End Budget** = Gross Monthly Income × 0.28
 
 *Example:* If your household gross salary is **$100,000/year** ($8,333/month), your maximum total housing payment under the front-end guideline is **$2,333/month**.
 
 ### 2. Back-End DTI Ratio (36% Rule)
 The sum of your monthly housing costs **plus all recurring personal debt payments** (car loans, student loans, minimum credit card payments, personal loans) should **not exceed 36% of your gross monthly income**.
 
-$$\text{Back-End Housing Budget} = (\text{Gross Monthly Income} \times 0.36) - \text{Monthly Personal Debts}$$
+> **Back-End Housing Budget** = (Gross Monthly Income × 0.36) − Monthly Personal Debts
 
 *Example:* With that same $100,000 salary, your 36% ceiling is **$3,000/month** for all debts combined. If you pay **$700/month** in student loans and car financing:
 
-$$\text{Max Housing Payment} = \$3,000 - \$700 = \$2,300/\text{month}$$
+> **Max Housing Payment** = $3,000 − $700 = **$2,300/month**
 
 ### The Binding Constraint Principle
 Your true maximum monthly housing budget is **the lower of the Front-End and Back-End numbers**:
 
-$$\text{Affordable Housing Payment} = \min(\text{Front-End Limit}, \text{Back-End Limit})$$
+> **Affordable Housing Payment** = Minimum of (Front-End Limit, Back-End Limit)
 
 If you carry significant personal debt, the back-end ratio will choke off your home affordability long before the front-end ratio does.
 
@@ -51,11 +51,9 @@ If you carry significant personal debt, the back-end ratio will choke off your h
 
 ## The True Anatomy of a Housing Payment: PITI + HOA + PMI
 
-First-time homebuyers frequently make the costly mistake of calculating affordability using a basic loan payment formula ($\text{Principal} + \text{Interest}$). In reality, your monthly mortgage payment is an umbrella that encompasses up to six separate expenses:
+First-time homebuyers frequently make the costly mistake of calculating affordability using a basic loan payment formula (Principal + Interest). In reality, your monthly mortgage payment is an umbrella that encompasses up to six separate expenses:
 
-```
-Total Monthly Housing Cost = Principal + Interest + Taxes + Hazard Insurance + PMI + HOA
-```
+> **Total Monthly Housing Cost** = Principal + Interest + Taxes + Hazard Insurance + PMI + HOA
 
 | Component | What It Covers | Typical Cost Impact |
 | :--- | :--- | :--- |
@@ -66,8 +64,7 @@ Total Monthly Housing Cost = Principal + Interest + Taxes + Hazard Insurance + P
 | **PMI** | Private Mortgage Insurance (if down payment < 20%) | 0.3% to 1.5% of loan value per year ($80–$350/mo) |
 | **HOA Dues** | Neighborhood / Condominium maintenance fees | $0 to $600+/mo (non-equity fee) |
 
-> [!WARNING]
-> In high-tax jurisdictions (such as Texas, New Jersey, Illinois, or parts of Florida), property taxes and insurance alone can account for **35% to 45% of your total monthly housing expenditure**. Failing to account for taxes will severely distort your affordability budget.
+> **Warning — High Property Tax States:** In high-tax jurisdictions (such as Texas, New Jersey, Illinois, or parts of Florida), property taxes and insurance alone can account for **35% to 45% of your total monthly housing expenditure**. Failing to account for taxes will severely distort your affordability budget.
 
 ---
 
@@ -111,7 +108,6 @@ Consider a fixed monthly housing payment budget of **$2,500/month** (Principal +
 | **7.25%** | **$366,400** | -$99,300 (-21.3%) | $107,100 |
 | **8.00%** | **$340,700** | -$125,000 (-26.8%) | $107,100 |
 
-> [!TIP]
 > **The 1% Rule of Thumb:** Every **1.00% increase in mortgage interest rates** erodes your purchasing power by approximately **9% to 11%** for the exact same monthly budget. A borrower who could afford a $465,000 mortgage at 5% can only finance $395,000 at 6.5%.
 
 ---

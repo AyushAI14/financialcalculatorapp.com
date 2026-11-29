@@ -68,8 +68,8 @@ Einstein relied primarily on **slide rules** (analog mechanical calculators usin
 
 He famously conducted **"Gedankenexperimenten"** (mental thought experiments)—visualizing what it would look like to ride alongside a beam of light—before translating those concepts into complex differential geometry and tensor calculus.
 
-### 2. His Most Famous Equation: $E = mc^2$
-The mass-energy equivalence formula proves that energy ($E$) equals mass ($m$) multiplied by the speed of light squared ($c^2$). Because the speed of light is approximately $300{,}000\text{ km/s}$, squaring it ($9 \times 10^{16}$) reveals that a tiny amount of matter contains an incomprehensible reservoir of energy.
+### 2. His Most Famous Equation: E = mc²
+The mass-energy equivalence formula proves that energy (E) equals mass (m) multiplied by the speed of light squared (c²). Because the speed of light is approximately 300,000 km/s, squaring it (9 × 10¹⁶) reveals that a tiny amount of matter contains an incomprehensible reservoir of energy.
 
 ### 3. Einstein's Take on Compound Interest
 Einstein is famously credited with observing the power of exponential growth in finance:
@@ -86,14 +86,18 @@ If you are opening up your calculator app—whether you feel like Einstein or ju
 
 ### 1. The Rule of 72 (Doubling Your Money)
 Want to know how fast your savings or investments will double? Divide 72 by your annual interest rate:
-$$\text{Years to Double} = \frac{72}{\text{Annual Return %}}$$
-* At **7% annual stock market return**: $72 \div 7 \approx 10.3\text{ years}$ to double your money.
-* At **10% return** (historical S&P 500 average): $72 \div 10 = 7.2\text{ years}$ to double.
+
+> **Years to Double** = 72 ÷ Annual Return (%)
+
+* At **7% annual stock market return**: 72 ÷ 7 ≈ **10.3 years** to double your money.
+* At **10% return** (historical S&P 500 average): 72 ÷ 10 = **7.2 years** to double.
 
 ### 2. Safe Retirement Payout (The 4% Rule)
 Wondering how big a nest egg you need to retire comfortably without running out of money?
-$$\text{Annual Retirement Budget} \times 25 = \text{Target Retirement Nest Egg}$$
-* If you need **$60,000/year** in retirement: $60{,}000 \times 25 = \mathbf{\$1{,}500{,}000}$.
+
+> **Target Retirement Nest Egg** = Annual Retirement Budget × 25
+
+* If you need **$60,000/year** in retirement: $60,000 × 25 = **$1,500,000**.
 * That $1,500,000 portfolio generates **$5,000/month** in sustainable income using the 4% safe withdrawal rule.
 
 ### 3. Sinking Debt: Snowball vs. Avalanche
