@@ -210,7 +210,7 @@ A **mortgage recast** keeps your existing loan contract, original interest rate,
 ## Next Steps: Optimize Your Mortgage Payoff & Cash Flow
 
 Run your exact balance, lump sum, and interest tradeoffs across our interconnected suite:
-* Model your **post-recast monthly payment**, **lump-sum curtailment**, and **full CSV payoff ledger** in the **[Amortization Schedule Calculator](/loan/amortization-schedule/)**.
+* Model your **post-recast monthly payment**, **lump-sum curtailment**, and **full CSV payoff ledger** in the **[Amortization Schedule Calculator](/loan/amortization-schedule/)**—or study the underlying principal-vs-interest crossover and 365/360 day-count formulas in our **[Fixed-Payment Amortization Schedule Guide](/blog/amortization-schedule-with-fixed-monthly-payment-math/)**.
 * Check **PMI cancellation thresholds** and full PITI housing costs in our **[Mortgage Calculator](/loan/mortgage/)** and **[How to Calculate PMI Guide](/blog/understanding-mortgage-pmi/)**.
 * Compare **recasting vs. refinancing** closing-cost break-even dates in the **[Loan Refinance Calculator](/loan/refinance/)**.
 * Audit how lowering your required monthly housing payment improves your debt ratios in our **[Home Affordability & 28/36 DTI Guide](/blog/how-much-house-can-i-afford/)** and **[Rent vs. Buy Calculator](/loan/rent-vs-buy/)**.

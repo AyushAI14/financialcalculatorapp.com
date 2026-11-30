@@ -208,7 +208,7 @@ On a **TI BA II Plus**, confirm P/Y = 12 and C/Y = 12, then enter `600` `[N]` (f
 ## Next Steps: Stress-Test Your Mortgage Term & Amortization Curve
 
 Run your exact home price, interest rate spread, and payoff horizon across our free, 100% browser-based tools:
-* Generate a full **600-month (50-year) or 480-month (40-year) amortization table**, model extra monthly principal, and export CSV schedules in our **[Amortization Schedule Calculator](/loan/amortization-schedule/)**.
+* Generate a full **600-month (50-year) or 480-month (40-year) amortization table**, model extra monthly principal, and export CSV schedules in our **[Amortization Schedule Calculator](/loan/amortization-schedule/)**, and audit every period-by-period formula in our **[Fixed-Payment Amortization Schedule Guide](/blog/amortization-schedule-with-fixed-monthly-payment-math/)**.
 * Evaluate full **PITI housing payments** including taxes, insurance, HOA, and PMI in our **[Mortgage Calculator](/loan/mortgage/)**.
 * Check your **28/36 DTI limits** and true borrowing capacity in our **[Home Affordability Calculator](/loan/home-affordability/)** and **[DTI Ratio Calculator](/loan/dti/)**.
 * Compare **building equity slowly vs. investing the difference** over 10–30 years in our **[Rent vs. Buy Calculator](/loan/rent-vs-buy/)** and **[Refinance Break-Even Calculator](/loan/refinance/)**.
