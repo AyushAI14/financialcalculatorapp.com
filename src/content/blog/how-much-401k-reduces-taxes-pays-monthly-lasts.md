@@ -96,7 +96,7 @@ How long your retirement money lasts depends on three critical factors:
 ### 3 Strategies to Ensure Your 401(k) Never Runs Out
 1. **The Dynamic Spending Rule:** In years when the stock market is down, skip your annual inflation raise. Studies show this single adjustment increases portfolio survival rates above 98%.
 2. **The 2-Year Cash Buffer:** Keep 18 to 24 months of living expenses in high-yield cash or Treasury bills. When the market dips, spend from cash instead of selling depressed stock assets.
-3. **Plan for Required Minimum Distributions (RMDs):** Under the SECURE 2.0 Act, you must begin taking mandatory annual taxable distributions from Traditional 401(k) accounts starting at **age 73** (rising to **age 75 in 2033**).
+3. **Plan for Required Minimum Distributions (RMDs):** Under the SECURE 2.0 Act, you must begin taking mandatory annual taxable distributions from Traditional 401(k) accounts starting at **age 73** (rising to **age 75** for those born in 1960 or later). See our [RMD Calculator & IRS Life Expectancy Table Guide](/blog/rmd-calculator-formula-irs-life-expectancy-table-math/) for the exact Uniform Lifetime Table III factors and April 1 double-RMD rules.
 
 ---
 
@@ -106,6 +106,7 @@ Don't rely on guesswork. Model your exact salary, employer match, tax rate, and 
 
 * Calculate your employer match, balance, and tax savings on our [401(k) Calculator with Match](/retirement/401k/)
 * Test custom withdrawal rates and portfolio survival on our [Retirement Planner](/retirement/planner/)
+* Project mandatory IRS withdrawals by age on our [RMD Calculator](/retirement/rmd-calculator/) and [IRS Life Expectancy Table Guide](/blog/rmd-calculator-formula-irs-life-expectancy-table-math/)
 * Compare tax-free growth vs upfront deductions with our [Roth vs. Traditional IRA Comparison](/retirement/ira-comparison/)
 * Estimate your guaranteed government pension on our [Social Security Calculator](/retirement/social-security/)
 * Check if your existing 401(k) balance can already coast to full retirement in our [Coast FIRE Calculator & Inflation Formula Guide](/blog/coast-fire-calculator-formula-and-inflation-math/)

@@ -37,9 +37,9 @@ It comes down to a comparison of your **Current Tax Bracket** versus your **Reti
 
 * **Current Tax Rate > Future Tax Rate:** Choose **Traditional**. You save more by avoiding high taxes today.
 * **Current Tax Rate < Future Tax Rate:** Choose **Roth**. You pay lower taxes today to avoid higher taxes tomorrow.
-* **Current Tax Rate = Future Tax Rate:** Mathematically, the two plans are identical! However, Roth IRAs have additional benefits, like no Required Minimum Distributions (RMDs).
+* **Current Tax Rate = Future Tax Rate:** Mathematically, the two plans are identical! However, Roth IRAs have additional benefits, like zero lifetime [Required Minimum Distributions (RMDs)](/blog/rmd-calculator-formula-irs-life-expectancy-table-math/).
 
 ---
 
 ## Compare Your Scenarios
-To run a personalized tax projection and see exactly which plan leaves you with more cash at retirement, try our [Roth vs Traditional IRA Calculator](/retirement/ira-comparison/).
+To run a personalized tax projection and see exactly which plan leaves you with more cash at retirement, try our [Roth vs Traditional IRA Calculator](/retirement/ira-comparison/), or project how mandatory Traditional IRA withdrawals scale after age 73 in our [RMD Calculator](/retirement/rmd-calculator/) and [IRS Life Expectancy Table Guide](/blog/rmd-calculator-formula-irs-life-expectancy-table-math/).
