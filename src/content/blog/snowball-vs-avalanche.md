@@ -36,3 +36,5 @@ The **Debt Avalanche** method focuses strictly on **interest rates**:
 Mathematically, the Avalanche method wins every single time because it minimizes interest paid. However, human psychology is not always driven by math. Many savers fail to stay motivated during the long periods it takes to pay off a large, high-rate balance first. If you need behavioral reinforcement, the Snowball is a great fit. If you want to optimize your savings, choose the Avalanche.
 
 Run your own scenarios on our [Debt Payoff Calculator](/loan/debt-payoff/) to compare timelines and total interest paid under both models!
+
+For a deeper mathematical breakdown of single-card minimum payment decay traps, Average Daily Balance (ADB) daily compounding, trailing residual interest, and fixed-payment payoff formulas, read our [Credit Card Payoff Calculator: Minimum Payment Formula & Daily Interest Math Guide](/blog/credit-card-payoff-calculator-minimum-payment-math/) or test your balance in the [Credit Card Payoff Calculator](/credit-card/payoff/).
