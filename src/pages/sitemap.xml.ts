@@ -24,7 +24,7 @@ export async function GET(context: any) {
   const usOnlyPaths = new Set([
     'compare/standard-vs-itemized',
     'finance/college-savings',
-    'retirement/rmd-calculator',
+    'retirement/rmd-calculator-2026',
   ]);
   
   // Add static page paths
@@ -136,6 +136,7 @@ export async function GET(context: any) {
 
   const lastmod = new Date().toISOString().split('T')[0];
   const sitemapContent = `<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${entries.map(entry => `  <url>
     <loc>${entry.loc}</loc>
