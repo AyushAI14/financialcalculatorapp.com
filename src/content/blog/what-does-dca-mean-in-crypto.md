@@ -131,7 +131,6 @@ This locks in generational profits gradually without leaving you regretting that
 
 Put mathematical modeling to work with our free, private financial calculators:
 
-* **[Crypto DCA Calculator](/finance/crypto-dca/):** Backtest and project recurring weekly and monthly DCA schedules into Bitcoin and crypto.
 * **[Investment Calculator](/finance/investment/):** Compare initial lump-sum contributions vs. recurring monthly deposits across various compounding rates.
-* **[Compound Interest Calculator](/finance/compound-interest/):** Calculate exponential growth and interest over 1 to 30 years.
-* **[Stock Return Calculator](/finance/stock-return/):** Analyze total capital gains and annualized ROI.
+* **[Compound Interest Calculator](/finance/continuous-compounding-calculator/):** Calculate exponential growth and interest over 1 to 30 years.
+* **[ROI Calculator](/finance/roi/):** Analyze total capital gains and annualized ROI.

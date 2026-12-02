@@ -404,7 +404,7 @@ const organizationSchema = {
               <a href={translatePath('/glossary')} class="px-3 py-2 rounded-lg bg-canvas/40 hover:bg-soft text-ink/90 border border-line/15 flex items-center gap-1.5 transition-colors min-h-[40px]">
                 <span>📖</span><span>{t('sitemap.glossary', 'Glossary')}</span>
               </a>
-              <a href={translatePath('/compare/snowball-vs-avalanche')} class="px-3 py-2 rounded-lg bg-canvas/40 hover:bg-soft text-ink/90 border border-line/15 flex items-center gap-1.5 transition-colors min-h-[40px]">
+              <a href={translatePath('/loan/debt-payoff')} class="px-3 py-2 rounded-lg bg-canvas/40 hover:bg-soft text-ink/90 border border-line/15 flex items-center gap-1.5 transition-colors min-h-[40px]">
                 <span>⚖️</span><span>{t('footer.comparisons', 'Comparisons')}</span>
               </a>
             </div>
@@ -493,12 +493,14 @@ const organizationSchema = {
         <div class="space-y-3">
           <h4 class="text-[11px] font-mono text-ink font-bold uppercase tracking-wider">{t('nav.calculators')}</h4>
           <ul class="space-y-2 text-xs font-sans text-muted">
-            <li><a href={translatePath('/finance/compound-interest')} class="hover:text-ink transition-colors">{t('calc.compound.name')}</a></li>
+            <li><a href={translatePath('/finance/continuous-compounding-calculator')} class="hover:text-ink transition-colors">{t('calc.compound.name')}</a></li>
             <li><a href={translatePath('/finance/paycheck')} class="hover:text-ink transition-colors">{t('calc.paycheck.name')}</a></li>
             <li><a href={translatePath('/finance/net-worth')} class="hover:text-ink transition-colors">{t('calc.networth.name', 'Net Worth Tracker')}</a></li>
-            <li><a href={translatePath('/loan/mortgage')} class="hover:text-ink transition-colors">{t('calc.mortgage.name')}</a></li>
-            <li><a href={translatePath('/finance/college-savings')} class="hover:text-ink transition-colors">{t('calc.collegesavings.name', 'College Savings (529)')}</a></li>
-            <li><a href={translatePath('/calculators')} class="font-bold text-ink hover:underline transition-colors">{t('footer.allCalculators', 'All 38 Calculators →')}</a></li>
+            <li><a href={translatePath('/loan/biweekly-mortgage-payoff')} class="hover:text-ink transition-colors">{t('calc.mortgage.name')}</a></li>
+            {lang === 'en' && (
+              <li><a href={translatePath('/finance/college-savings')} class="hover:text-ink transition-colors">{t('calc.collegesavings.name', 'College Savings (529)')}</a></li>
+            )}
+            <li><a href={translatePath('/calculators')} class="font-bold text-ink hover:underline transition-colors">{t('footer.allCalculators', 'All Calculators →')}</a></li>
           </ul>
         </div>
 
@@ -506,10 +508,12 @@ const organizationSchema = {
         <div class="space-y-3">
           <h4 class="text-[11px] font-mono text-ink font-bold uppercase tracking-wider">{t('footer.comparisons')}</h4>
           <ul class="space-y-2 text-xs font-sans text-muted">
-            <li><a href={translatePath('/compare/snowball-vs-avalanche')} class="hover:text-ink transition-colors">{t('compare.snowball.short', 'Snowball vs Avalanche')}</a></li>
-            <li><a href={translatePath('/compare/standard-vs-itemized')} class="hover:text-ink transition-colors">Standard vs Itemized</a></li>
+            <li><a href={translatePath('/loan/debt-payoff')} class="hover:text-ink transition-colors">{t('compare.snowball.short', 'Snowball vs Avalanche')}</a></li>
+            {lang === 'en' && (
+              <li><a href={translatePath('/compare/standard-vs-itemized')} class="hover:text-ink transition-colors">Standard vs Itemized</a></li>
+            )}
             <li><a href={translatePath('/compare/roth-vs-traditional-ira')} class="hover:text-ink transition-colors">{t('compare.ira.short', 'Roth vs Traditional IRA')}</a></li>
-            <li><a href={translatePath('/compare/apr-vs-nominal')} class="hover:text-ink transition-colors">{t('compare.apr.short', 'APR vs Nominal Interest')}</a></li>
+            <li><a href={translatePath('/loan/apr')} class="hover:text-ink transition-colors">{t('calc.apr.name', 'APR Calculator')}</a></li>
             <li><a href={translatePath('/loan/rent-vs-buy')} class="hover:text-ink transition-colors">{t('calc.rentvsbuy.name', 'Rent vs Buy Decision')}</a></li>
           </ul>
         </div>

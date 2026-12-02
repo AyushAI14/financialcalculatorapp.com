@@ -77,7 +77,7 @@ Notice an important difference between U.S. and international lending convention
 * **U.S. Truth in Lending Act (Regulation Z)** defines Mortgage APR as the **nominal annual rate**: Monthly APR Rate × 12 (**6.453%** for Lender A).
 * **EU Mortgage Credit Directive (APRC)** and **U.S. Truth in Savings (APY)** compound the monthly rate annually: (1 + Monthly Rate)¹² − 1 (**6.648%** for Lender A).
 
-That single convention difference creates a **+19.5 basis-point gap (6.453% vs. 6.648%)** on the exact same loan cash flows. Whenever you compare a U.S. Loan Estimate against an international calculator or our [Nominal vs. APR Comparison Guide](/compare/apr-vs-nominal/), confirm whether the tool reports simple annualized APR or compounded effective rate.
+That single convention difference creates a **+19.5 basis-point gap (6.453% vs. 6.648%)** on the exact same loan cash flows. Whenever you compare a U.S. Loan Estimate against an international calculator or our [APR Calculator](/loan/apr/), confirm whether the tool reports simple annualized APR or compounded effective rate.
 
 ### Mechanics 2: TILA Prepaid Finance Charges vs. Non-Finance Closing Costs
 
@@ -141,7 +141,7 @@ Two more TILA inputs routinely break manual APR estimates:
 ---
 
 > ### Test Your Exact Mortgage APR, Points & Closing Fee Impact Now (100% Private)
-> Stop guessing whether a lender's lower interest rate actually beats a zero-point offer after closing fees. Plug your exact loan principal, nominal rate, term, and TILA prepaid finance charges into our zero-tracking, in-browser **[APR Calculator](/loan/apr/)** to compute your exact Regulation Z Effective APR and Net Principal side by side—or run your full payment schedule inside the **[Mortgage Calculator](/loan/mortgage/)** and **[Amortization Schedule Calculator](/loan/amortization-schedule/)**.
+> Stop guessing whether a lender's lower interest rate actually beats a zero-point offer after closing fees. Plug your exact loan principal, nominal rate, term, and TILA prepaid finance charges into our zero-tracking, in-browser **[APR Calculator](/loan/apr/)** to compute your exact Regulation Z Effective APR and Net Principal side by side—or run your full payment schedule inside the **[Mortgage Calculator](/loan/biweekly-mortgage-payoff/)** and **[Amortization Schedule Calculator](/loan/amortization-extra-payments/)**.
 
 ---
 
@@ -162,7 +162,7 @@ Subtract TILA Prepaid Finance Charges from your contractual loan amount:
 * Calculate exact monthly P&I on the **full** $400,000 at the 6.250% note rate (**$2,462.87/month**).
 
 ### Step 3: Verify Exact Mortgage APR on a TI BA II Plus or HP 12C
-You can reproduce a bank compliance engine's Regulation Z APR to the hundredth of a percent on our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/) or [HP 12C Emulator](/emulators/hp-12c/).
+You can reproduce a bank compliance engine's Regulation Z APR to the hundredth of a percent on our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus-cfa-online/) or [HP 12C Emulator](/emulators/hp-12c-rpn-online/).
 
 **TI BA II Plus Keystrokes (Lender A: $400k at 6.250%, $8,450 TILA Fees, 30 Years):**
 1. Press `[2nd]` `[CLR TVM]`. Confirm `[2nd]` `[P/Y]` is set to `12` `[ENTER]` and `C/Y` = 12 *(check our [P/Y vs. C/Y setup guide](/blog/what-is-p-y-on-financial-calculator/) so your calculator does not mis-scale annual vs. monthly periods)*. Press `[2nd]` `[QUIT]`.
@@ -209,6 +209,6 @@ Divide the annual nominal APR by 12 (**Monthly Rate = APR ÷ 12**). For example,
 ## Next Steps: Audit Your Exact Loan Numbers
 
 Run your own Loan Estimate through our private, client-side financial modeling tools:
-* Compute Regulation Z Effective APR and Net Principal side by side in the **[APR Calculator](/loan/apr/)** and **[Nominal Rate vs. APR Guide](/compare/apr-vs-nominal/)**.
-* Model exact monthly P&I payments, escrow taxes, and total interest in the **[Mortgage Calculator](/loan/mortgage/)** and **[Amortization Schedule Calculator](/loan/amortization-schedule/)**.
-* Evaluate whether paying points or refinancing makes sense over your expected holding period in the **[Loan Refinance Calculator](/loan/refinance/)**, **[TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/)**, and **[Time Value of Money (TVM) Calculator](/finance/tvm/)**.
+* Compute Regulation Z Effective APR and Net Principal side by side in the **[APR Calculator](/loan/apr/)** and **[Loan Amortization Calculator](/loan/amortization-extra-payments/)**.
+* Model exact monthly P&I payments, escrow taxes, and total interest in the **[Mortgage Calculator](/loan/biweekly-mortgage-payoff/)** and **[Amortization Schedule Calculator](/loan/amortization-extra-payments/)**.
+* Evaluate whether paying points or refinancing makes sense over your expected holding period in the **[Loan Refinance Calculator](/loan/refinance/)**, **[TI BA II Plus Emulator](/emulators/ti-ba-ii-plus-cfa-online/)**, and **[Time Value of Money (TVM) Calculator](/finance/tvm/)**.

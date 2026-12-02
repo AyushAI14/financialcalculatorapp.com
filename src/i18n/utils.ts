@@ -31,7 +31,7 @@ export function isRtl(lang: Lang | string): boolean {
 
 /**
  * Strips any locale prefix from the pathname.
- * e.g. /es/loan/mortgage -> /loan/mortgage
+ * e.g. /es/loan/biweekly-mortgage-payoff -> /loan/biweekly-mortgage-payoff
  */
 export function getPathWithoutLocale(pathname: string): string {
   const segments = pathname.split('/').filter(Boolean);
@@ -128,20 +128,20 @@ export interface HreflangItem {
 export function getHreflangList(currentUrl: URL, siteUrl = 'https://financialcalculatorapp.com'): HreflangItem[] {
   const baseUrl = siteUrl.replace(/\/+$/, '');
   const cleanPath = getPathWithoutLocale(currentUrl.pathname);
-  const pathSuffix = cleanPath === '/' ? '' : (cleanPath.endsWith('/') ? cleanPath : `${cleanPath}/`);
+  const pathSuffix = cleanPath === '/' ? '/' : (cleanPath.endsWith('/') ? cleanPath : `${cleanPath}/`);
   
   const list: HreflangItem[] = [];
 
   // x-default points to default language (English)
   list.push({
     code: 'x-default',
-    href: `${baseUrl}${pathSuffix || '/'}`
+    href: `${baseUrl}${pathSuffix}`
   });
 
   // Each language
   for (const [langKey, codes] of Object.entries(hreflangMap) as [Lang, string[]][]) {
     const href = langKey === defaultLang && !showDefaultLang
-      ? `${baseUrl}${pathSuffix || '/'}`
+      ? `${baseUrl}${pathSuffix}`
       : `${baseUrl}/${langKey}${pathSuffix}`;
 
     for (const code of codes) {

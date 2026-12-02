@@ -91,7 +91,7 @@ Both strategies commit the exact same **$3,000/year** in extra cash, yet **month
 If your goal is to **lower your required monthly payment** rather than shorten your payoff date, extra principal alone will not do it—you must request a formal re-amortization, which we detail in our [Mortgage Recast Calculator & Re-Amortization Guide](/blog/mortgage-recast-calculator-formula-and-refinance-math/).
 
 > ### Test Your Exact Numbers in Seconds
-> Stop guessing how much interest your extra payments will erase or when your loan crosses the 50% principal threshold. Run your exact loan amount, rate, term, and monthly, annual, or one-time extra payments in our **[Interactive Amortization Schedule Calculator](/loan/amortization-schedule/)**—100% private, instant charts, and one-click CSV export for Excel or Google Sheets.
+> Stop guessing how much interest your extra payments will erase or when your loan crosses the 50% principal threshold. Run your exact loan amount, rate, term, and monthly, annual, or one-time extra payments in our **[Interactive Amortization Schedule Calculator](/loan/amortization-extra-payments/)**—100% private, instant charts, and one-click CSV export for Excel or Google Sheets.
 
 ---
 
@@ -100,13 +100,13 @@ If your goal is to **lower your required monthly payment** rather than shorten y
 Follow this exact 4-step workflow to build, audit, or verify an amortization schedule by hand, in our web calculator, or on a CFA/finance exam calculator.
 
 ### Method A: Using the Interactive Web Calculator (Fastest + CSV Export)
-1. Open the [Amortization Schedule Calculator](/loan/amortization-schedule/).
+1. Open the [Amortization Schedule Calculator](/loan/amortization-extra-payments/).
 2. Enter your **Loan Amount** (e.g., $300,000), **Annual Interest Rate** (6.50%), and **Loan Term** (30 years).
 3. Under **Extra Payments**, test your curtailment plan—Monthly Extra ($250), Annual Extra ($3,000), or a One-Time Lump Sum—and inspect the **Months Saved** and **Interest Saved** KPIs.
 4. Click **Export CSV** to download the full 360-row month-by-month ledger for your records or tax prep.
 
 ### Method B: TI BA II Plus Keystrokes (`[2nd] [AMORT]`)
-Verify any single month or multi-year range on the [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/) (ensure `P/Y = 12`, `C/Y = 12`—see our [P/Y and C/Y Guide](/blog/what-is-p-y-on-financial-calculator/) if your numbers look off):
+Verify any single month or multi-year range on the [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus-cfa-online/) (ensure `P/Y = 12`, `C/Y = 12`—see our [P/Y and C/Y Guide](/blog/what-is-p-y-on-financial-calculator/) if your numbers look off):
 1. `[2nd] [CLR TVM]`
 2. `360` `[N]` | `6.5` `[I/Y]` | `300000` `[PV]` | `0` `[FV]`
 3. `[CPT] [PMT]` → Displays **`-1,896.20`**
@@ -117,7 +117,7 @@ Verify any single month or multi-year range on the [TI BA II Plus Emulator](/emu
    * `INT = -258,994.77`
 
 ### Method C: HP 12C RPN Keystrokes (`[f] [AMORT]`)
-Verify the exact same Year-15 snapshot on the [HP 12C Emulator](/emulators/hp-12c/):
+Verify the exact same Year-15 snapshot on the [HP 12C Emulator](/emulators/hp-12c-rpn-online/):
 1. `[f] [FIN]` `[f] [REG]`
 2. `300000` `[PV]` | `6.5` `[g] [12÷]` | `30` `[g] [12×]` | `0` `[FV]`
 3. `[PMT]` → Displays **`-1,896.20`**
@@ -129,11 +129,11 @@ Verify the exact same Year-15 snapshot on the [HP 12C Emulator](/emulators/hp-12
 
 | Symptom / Discrepancy | Root Cause | Mathematical Fix | Relevant Calculator |
 | :--- | :--- | :--- | :--- |
-| **Extra payment didn't lower next month's bill** | Servicer applied funds as **curtailment** (shortens term) or **paid-ahead suspense** | Instruct servicer: *"Apply to principal only"* or request a **recast** | [Amortization Schedule](/loan/amortization-schedule/) |
+| **Extra payment didn't lower next month's bill** | Servicer applied funds as **curtailment** (shortens term) or **paid-ahead suspense** | Instruct servicer: *"Apply to principal only"* or request a **recast** | [Amortization Schedule](/loan/amortization-extra-payments/) |
 | **Monthly interest is higher in 31-day months** | Loan uses **Actual/365** or **365/360** simple daily interest instead of `30/360` | Replace `Rate ÷ 12` with `Rate × (Actual Days ÷ 360 or 365)` | [Loan Calculator](/loan/calculator/) |
-| **Escrow bill rose even on a "fixed" mortgage** | Property taxes and homeowners insurance are **variable**, not part of P&I | Separate P&I ($1,896.20) from monthly T&I escrow | [Mortgage Calculator](/loan/mortgage/) |
-| **Final payment differs by $1 to $10** | Cumulative **cent-rounding residual** from rounding PMT to $0.01 | Set final month's principal equal to `Prior Balance` | [Amortization Schedule](/loan/amortization-schedule/) |
-| **TI BA II Plus gives wrong PMT** | `P/Y` or `C/Y` left at `1` instead of `12`, or calculator in `BGN` mode | Set `[2nd] [P/Y] 12 [ENTER]` and verify `END` mode | [TI BA II Plus](/emulators/ti-ba-ii-plus/) |
+| **Escrow bill rose even on a "fixed" mortgage** | Property taxes and homeowners insurance are **variable**, not part of P&I | Separate P&I ($1,896.20) from monthly T&I escrow | [Mortgage Calculator](/loan/biweekly-mortgage-payoff/) |
+| **Final payment differs by $1 to $10** | Cumulative **cent-rounding residual** from rounding PMT to $0.01 | Set final month's principal equal to `Prior Balance` | [Amortization Schedule](/loan/amortization-extra-payments/) |
+| **TI BA II Plus gives wrong PMT** | `P/Y` or `C/Y` left at `1` instead of `12`, or calculator in `BGN` mode | Set `[2nd] [P/Y] 12 [ENTER]` and verify `END` mode | [TI BA II Plus](/emulators/ti-ba-ii-plus-cfa-online/) |
 
 ---
 

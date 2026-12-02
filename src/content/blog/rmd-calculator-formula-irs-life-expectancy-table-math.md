@@ -52,7 +52,7 @@ Your birth year determines the exact calendar year in which your first RMD oblig
 
 For virtually all unmarried account owners, married owners whose spouse is within 10 years of their age, and married owners whose spouse is older, the IRS mandates **Uniform Lifetime Table III** (updated under Treasury Regulations effective 2022 and retained under SECURE Act 2.0).
 
-Below is the **IRS RMD factor table** from Age 72 to Age 100 paired with our live **[RMD Calculator](/retirement/rmd-calculator/)** default simulation: **$500,000** starting balance at **Age 73**, **5.0% annual portfolio return**, and a **22% marginal tax bracket**.
+Below is the **IRS RMD factor table** from Age 72 to Age 100 paired with our live **[RMD Calculator](/retirement/rmd-calculator-2026/)** default simulation: **$500,000** starting balance at **Age 73**, **5.0% annual portfolio return**, and a **22% marginal tax bracket**.
 
 | Owner Age | IRS Table III Divisor | Implied Withdrawal % (1 ÷ Divisor) | Benchmark Start Balance (5% Growth) | Mandatory Annual RMD | Est. Federal Tax (22%) | Net After-Tax Payout | Ending Balance |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -80,7 +80,7 @@ Notice a counterintuitive mathematical pattern in that schedule: even while taki
 
 Why? Because `(1 − Withdrawal Rate) × (1 + Growth Rate)` exceeds `1.0` until the implied withdrawal rate crosses the net inflection threshold of `Growth ÷ (1 + Growth)` = `0.05 ÷ 1.05` = **4.7619%**. At Age 79, the Table III withdrawal rate is **4.74%** (`1 ÷ 21.1`), so the portfolio still inches higher; at **Age 80**, the divisor tightens to **20.2** (**4.95%**), finally tipping the account into net principal drawdown. Yet because the divisor continues shrinking faster than the balance declines, your **mandatory taxable RMD more than doubles**—climbing from **$18,867.92** at Age 73 to **$39,257.93** at Age 95 (**+108.1%**), delivering **$766,205.98** in cumulative taxable distributions by Age 97.
 
-That escalating tax wave in your 80s is precisely why retirees model partial [Roth vs. Traditional IRA Conversions](/retirement/ira-comparison/) between retirement and Age 73—moving money out of the 22%–24% bracket early shrinks the denominator-driven RMD surge later.
+That escalating tax wave in your 80s is precisely why retirees model partial [Roth vs. Traditional IRA Conversions](/compare/roth-vs-traditional-ira/) between retirement and Age 73—moving money out of the 22%–24% bracket early shrinks the denominator-driven RMD surge later.
 
 ---
 
@@ -136,7 +136,7 @@ Taking only the bare minimum triggers a **$634,721.38 taxable lump-sum cliff** i
 
 > ### Test Your Exact RMD & Multi-Year Tax Schedule Now (100% Private)
 >
-> Stop estimating your December 31 withdrawal with static age charts or risking a 25% IRS shortfall penalty. Enter your prior December 31 balance, birth year, account type, estimated portfolio return, and tax bracket into our **[Interactive RMD Calculator](/retirement/rmd-calculator/)**—100% private in-browser math, SECURE Act 2.0 age rules, lifetime charts, and one-click CSV export.
+> Stop estimating your December 31 withdrawal with static age charts or risking a 25% IRS shortfall penalty. Enter your prior December 31 balance, birth year, account type, estimated portfolio return, and tax bracket into our **[Interactive RMD Calculator](/retirement/rmd-calculator-2026/)**—100% private in-browser math, SECURE Act 2.0 age rules, lifetime charts, and one-click CSV export.
 
 ---
 
@@ -145,21 +145,21 @@ Taking only the bare minimum triggers a **$634,721.38 taxable lump-sum cliff** i
 Follow these exact methods to compute your own RMD, verify your custodian's number, or engineer a level 10-year Inherited IRA liquidation schedule.
 
 ### Method A: Compute Your Multi-Year Schedule in Our RMD Calculator
-1. Open the **[RMD Calculator](/retirement/rmd-calculator/)**.
+1. Open the **[RMD Calculator](/retirement/rmd-calculator-2026/)**.
 2. Enter your **Account Balance (Prior Dec 31)** exactly as shown on last year's December 31 Form 5498 or year-end statement (e.g., $500,000).
 3. Enter your **Birth Year** (to lock in SECURE Act 2.0 Age 73 vs. Age 75 eligibility) and **Your Age (End of Year)**.
 4. Select your **Retirement Account Type** (Traditional IRA, 401(k)/403(b), SEP/SIMPLE IRA, or Inherited IRA) and toggle **Spouse Beneficiary Status** if your sole spouse is more than 10 years younger.
 5. Set **Est. Annual Growth** (e.g., 5.0%) and **Est. Tax Bracket** (e.g., 22%), then click **Export Schedule to CSV** to archive your year-by-year ledger.
 
 ### Method B: TI BA II Plus Keystrokes (Level 10-Year Inherited IRA Drawdown)
-To find the exact level annual end-of-year withdrawal that empties a **$500,000** Inherited IRA over 10 years at **6.0%** growth on the **[TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/)** (make sure `P/Y = 1` and `C/Y = 1`—review our **[P/Y and C/Y Setup Guide](/blog/what-is-p-y-on-financial-calculator/)** if your numbers diverge):
+To find the exact level annual end-of-year withdrawal that empties a **$500,000** Inherited IRA over 10 years at **6.0%** growth on the **[TI BA II Plus Emulator](/emulators/ti-ba-ii-plus-cfa-online/)** (make sure `P/Y = 1` and `C/Y = 1`—review our **[P/Y and C/Y Setup Guide](/blog/what-is-p-y-on-financial-calculator/)** if your numbers diverge):
 1. `[2nd]` `[P/Y]` `1` `[ENTER]` `[2nd]` `[QUIT]` (enforces annual compounding).
 2. `[2nd]` `[CLR TVM]` (clears stale registers).
 3. `10` `[N]` | `6` `[I/Y]` | `500000` `[PV]` | `0` `[FV]`
 4. `[CPT]` `[PMT]` → Displays **`-67,933.98`** (withdraw **$67,933.98** each December 31 for 10 years to smoothly empty the account and beat the Year-10 cliff).
 
 ### Method C: HP 12C RPN Keystrokes (Level 10-Year Inherited IRA Drawdown)
-Verify the exact same smoothed liquidation schedule on the **[HP 12C Emulator](/emulators/hp-12c/)**:
+Verify the exact same smoothed liquidation schedule on the **[HP 12C Emulator](/emulators/hp-12c-rpn-online/)**:
 1. `[f]` `[FIN]` `[f]` `[REG]` (clears financial registers and ensures `END` mode).
 2. `10` `[n]` | `6` `[i]` | `500000` `[PV]` | `0` `[FV]`
 3. `[PMT]` → Displays **`-67,933.98`**.
@@ -172,11 +172,11 @@ Verify the exact same smoothed liquidation schedule on the **[HP 12C Emulator](/
 
 | Symptom / Edge Case | Root Cause | Exact IRS Rule & Fix | Companion Tool |
 | :--- | :--- | :--- | :--- |
-| **Still working at age 73 with an active 401(k)** | **Still-Working Exception** (IRC §401(a)(9)(C)) | If you do **not** own >5% of the company, you can delay 401(k) RMDs from your *current* employer until April 1 after retiring—but **Traditional IRAs and old 401(k)s still require RMDs** at 73 | [401(k) Calculator](/retirement/401k/) |
-| **Multiple Traditional IRAs + one old 401(k)** | **Asymmetric Aggregation Rules** | Compute each Traditional/SEP/SIMPLE IRA RMD separately and withdraw the **combined total from any one IRA**; **401(k) RMDs cannot be aggregated** with IRAs and must come out of each plan | [RMD Calculator](/retirement/rmd-calculator/) |
+| **Still working at age 73 with an active 401(k)** | **Still-Working Exception** (IRC §401(a)(9)(C)) | If you do **not** own >5% of the company, you can delay 401(k) RMDs from your *current* employer until April 1 after retiring—but **Traditional IRAs and old 401(k)s still require RMDs** at 73 | [401(k) Calculator](/retirement/401k-paycheck-impact/) |
+| **Multiple Traditional IRAs + one old 401(k)** | **Asymmetric Aggregation Rules** | Compute each Traditional/SEP/SIMPLE IRA RMD separately and withdraw the **combined total from any one IRA**; **401(k) RMDs cannot be aggregated** with IRAs and must come out of each plan | [RMD Calculator](/retirement/rmd-calculator-2026/) |
 | **Rollover check was in transit on Dec 31** | **Outstanding Rollover Rule** | If a 60-day rollover or transfer left Account A on Dec 28 and hit Account B on Jan 4, **add the in-transit amount back** to Account B's Dec 31 balance | [TVM Calculator](/finance/tvm/) |
 | **Missed RMD deadline by mistake** | **IRC §4974 Shortfall Penalty** | Take the missed RMD immediately, file **Form 5329** within the 2-year correction window to cut the penalty from **25% to 10%**, and attach a reasonable-cause letter requesting a full waiver | [Retirement Planner](/retirement/planner/) |
-| **Want to shrink future RMDs at age 70+** | **Qualified Charitable Distribution (QCD)** | Starting at age **70½**, transfer up to the annual IRS QCD limit directly from an IRA to a qualified 501(c)(3) charity—satisfying your RMD **with $0 added to AGI or IRMAA** | [IRA Comparison](/retirement/ira-comparison/) |
+| **Want to shrink future RMDs at age 70+** | **Qualified Charitable Distribution (QCD)** | Starting at age **70½**, transfer up to the annual IRS QCD limit directly from an IRA to a qualified 501(c)(3) charity—satisfying your RMD **with $0 added to AGI or IRMAA** | [IRA Comparison](/compare/roth-vs-traditional-ira/) |
 
 ---
 
@@ -202,6 +202,6 @@ Under SECURE Act 2.0, failing to withdraw your full RMD by **December 31** trigg
 ## Next Steps: Build Your Distribution & Tax Strategy
 
 Use our interconnected retirement suite to lock in your exact numbers before the December 31 deadline:
-* Model your current RMD, younger-spouse Table II adjustment, and 25-year drawdown curve in the **[RMD Calculator](/retirement/rmd-calculator/)**.
-* Compare how pre-tax 401(k) compounding interacts with future mandatory withdrawals in our **[401(k) Tax Savings & Longevity Guide](/blog/how-much-401k-reduces-taxes-pays-monthly-lasts/)** and **[401(k) Calculator](/retirement/401k/)**.
-* Stress-test early retirement withdrawal horizons and inflation-adjusted targets in our **[Coast FIRE Formula & Inflation Guide](/blog/coast-fire-calculator-formula-and-inflation-math/)** and **[Traditional vs. Roth IRA Comparison](/retirement/ira-comparison/)**.
+* Model your current RMD, younger-spouse Table II adjustment, and 25-year drawdown curve in the **[RMD Calculator](/retirement/rmd-calculator-2026/)**.
+* Compare how pre-tax 401(k) compounding interacts with future mandatory withdrawals in our **[401(k) Tax Savings & Longevity Guide](/blog/how-much-401k-reduces-taxes-pays-monthly-lasts/)** and **[401(k) Calculator](/retirement/401k-paycheck-impact/)**.
+* Stress-test early retirement withdrawal horizons and inflation-adjusted targets in our **[Coast FIRE Formula & Inflation Guide](/blog/coast-fire-calculator-formula-and-inflation-math/)** and **[Traditional vs. Roth IRA Comparison](/compare/roth-vs-traditional-ira/)**.

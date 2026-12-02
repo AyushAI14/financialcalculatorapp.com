@@ -1,8 +1,6 @@
 import type { Lang } from './ui';
 import { titlesAndIntros } from './calculator-content-titles-intros';
 import { calcContentBatch1 } from './calculator-content-batch1';
-import { calcContentBatch2 } from './calculator-content-batch2';
-import { calcContentJaExtra } from './calculator-content-ja-extra';
 import { calcContentPtExtra } from './calculator-content-pt-extra';
 
 export const calculatorContent: Record<Lang, Record<string, string>> = {
@@ -480,126 +478,6 @@ export const calculatorContent: Record<Lang, Record<string, string>> = {
     "Formula Breakdown": "Formel-Aufschlüsselung",
     "Download Results CSV": "CSV-Ergebnisse herunterladen"
   },
-  ja: {
-    "Student Loan IDR Calculator": "奨学金・教育ローン所得連動返済計算機",
-    "Estimate your monthly student loan payments under Income-Driven Repayment (IDR) plans like SAVE, PAYE, and IBR based on your income, loan type, and family size.": "年収・扶養家族数・借入種別に基づき、SAVE・PAYE・IBRなどの所得連動返済プランにおける毎月の返済額を試算します。",
-    "Loan & Income Details": "借入残高および収入情報",
-    "Presets:": "サンプル条件：",
-    "Undergrad Single": "学部卒・単身",
-    "Grad Family of 3": "大学院卒・3人世帯",
-    "Total Student Loan Balance": "奨学金借入残高の合計",
-    "The total amount of outstanding federal student loans.": "現在残っている教育ローン・奨学金の元利残高合計。",
-    "Average Interest Rate": "平均借入利率（年利）",
-    "The weighted average annual interest rate of your loans.": "借入金の加重平均年間金利。",
-    "Adjusted Gross Income (AGI)": "課税対象総所得金額",
-    "Your annual Adjusted Gross Income from your tax return.": "確定申告または源泉徴収票に基づく年間所得金額。",
-    "Family Size": "扶養世帯人数",
-    "Number of members in your household.": "生計を同一にする世帯の総人数。",
-    "Repayment Plan": "返済プラン選択",
-    "SAVE (5%-10% discretionary)": "SAVEプラン（可処分所得の5〜10%）",
-    "PAYE (10% discretionary)": "PAYEプラン（可処分所得の10%）",
-    "IBR (10% discretionary)": "IBRプラン（可処分所得の10%）",
-    "Loan Type": "修学区分",
-    "Undergraduate Loans Only": "大学学部のみ",
-    "Graduate Loans Only": "大学院・専門課程のみ",
-    "Mixed Undergrad & Grad": "学部および大学院の混合",
-    "Calculate Repayment": "毎月の返済額を計算",
-    "IDR Monthly Payment": "所得連動月々返済額",
-    "Estimated monthly payment under the selected income-driven plan.": "選択した所得連動プランに基づく推定月額返済額。",
-    "Discretionary Income": "年間可処分所得",
-    "Annual income above the poverty guideline multiplier.": "基礎生活費控除を超える年間の実質可処分所得。",
-    "Standard 10-Year Payment": "標準10年均等返済額",
-    "Base payment under the standard amortized 10-year repayment schedule.": "通常の10年均等分割払いで返済した場合の月々返済額。",
-    "Plan Guideline Estimates": "公的控除基準値",
-    "Federal Poverty Line": "基礎生活費基準額",
-    "Income Shield Limit": "生活保護免除限度額",
-    "Formula Breakdown": "計算計算式と内訳",
-    "Download Results CSV": "CSV形式でダウンロード"
-  },
-  fr: {
-    "Student Loan IDR Calculator": "Simulateur de Remboursement de Prêt Étudiant (IDR)",
-    "Estimate your monthly student loan payments under Income-Driven Repayment (IDR) plans like SAVE, PAYE, and IBR based on your income, loan type, and family size.": "Calculez vos mensualités selon votre revenu et situation familiale pour les plans indexés (SAVE, PAYE, IBR).",
-    "Loan & Income Details": "Détails du Prêt et Revenus",
-    "Presets:": "Exemples :",
-    "Undergrad Single": "Licence Célibataire",
-    "Grad Family of 3": "Master Foyer 3 personnes",
-    "Total Student Loan Balance": "Solde Total du Prêt Étudiant",
-    "The total amount of outstanding federal student loans.": "Montant restant dû sur le prêt.",
-    "Average Interest Rate": "Taux d'Intérêt Moyen",
-    "The weighted average annual interest rate of your loans.": "Taux annuel moyen pondéré.",
-    "Adjusted Gross Income (AGI)": "Revenu Brut Ajusté",
-    "Your annual Adjusted Gross Income from your tax return.": "Revenu fiscal annuel de référence.",
-    "Family Size": "Nombre de Personnes au Foyer",
-    "Number of members in your household.": "Nombre de personnes à charge.",
-    "Repayment Plan": "Plan de Remboursement",
-    "SAVE (5%-10% discretionary)": "SAVE (5% à 10% du revenu disponible)",
-    "PAYE (10% discretionary)": "PAYE (10% du revenu disponible)",
-    "IBR (10% discretionary)": "IBR (10% du revenu disponible)",
-    "Loan Type": "Type d'Études",
-    "Undergraduate Loans Only": "Licence Uniquement",
-    "Graduate Loans Only": "Master et Doctorat Uniquement",
-    "Mixed Undergrad & Grad": "Mixte Licence & Master",
-    "Calculate Repayment": "Calculer la Mensualité",
-    "IDR Monthly Payment": "Mensualité Indexée IDR",
-    "Estimated monthly payment under the selected income-driven plan.": "Mensualité estimée avec le plan sélectionné.",
-    "Discretionary Income": "Revenu Disponible",
-    "Annual income above the poverty guideline multiplier.": "Revenu annuel au-dessus du bouclier de subsistance.",
-    "Standard 10-Year Payment": "Mensualité Standard sur 10 Ans",
-    "Base payment under the standard amortized 10-year repayment schedule.": "Mensualité standard d'amortissement sur 10 ans.",
-    "Plan Guideline Estimates": "Seuils Réglementaires",
-    "Federal Poverty Line": "Seuil de Pauvreté de Référence",
-    "Income Shield Limit": "Revenu Minimum Garanti",
-    "Formula Breakdown": "Détail de la Formule",
-    "Download Results CSV": "Télécharger en CSV",
-    "APR Rate": "Taux TAEG",
-    "Annual Return": "Rendement annuel",
-    "Annualized Return (CAGR)": "Rendement annualisé (TCAM)",
-    "Avg Weighted APR": "TAEG moyen pondéré",
-    "Beginning (BGN) Mode": "Mode début de période (BGN)",
-    "Breadcrumb": "Fil d'Ariane",
-    "Calculate daily compound interest with daily, weekly, or monthly additions. See your balance grow day-by-day with interactive charts and growth schedules.": "Calculez les intérêts composés quotidiens avec des versements journaliers, hebdomadaires ou mensuels. Suivez votre solde jour après jour avec des graphiques interactifs et des échéanciers de croissance.",
-    "Calculate how much interest and money you can save by consolidating multiple credit cards and personal loans into a single low-interest loan.": "Calculez combien d'intérêts et d'argent vous pouvez économiser en regroupant plusieurs cartes bancaires et prêts personnels en un seul prêt à taux réduit.",
-    "Calculate your exact FIRE number and retirement date. Model Lean, Standard, and Fat FIRE milestones with inflation-adjusted safe withdrawal rates.": "Calculez votre objectif FIRE exact et votre date de départ en retraite. Simulez les étapes Lean, Standard et Fat FIRE avec des taux de retrait prudents ajustés de l'inflation.",
-    "Calculator directory search": "Recherche dans l'annuaire des calculateurs",
-    "Calculator search": "Recherche de calculateur",
-    "Calculators by category": "Calculateurs par catégorie",
-    "Calculators directory list": "Liste de l'annuaire des calculateurs",
-    "Calculators list": "Liste des calculateurs",
-    "Capital Outlay": "Mise de fonds initiale",
-    "Clear search": "Effacer la recherche",
-    "Computed Periodic PMT": "Mensualité périodique calculée",
-    "Consolidation APR": "TAEG du regroupement",
-    "Current Tax Rate": "Taux d'imposition actuel",
-    "Debt 1 (e.g. Credit Card)": "Dette 1 (ex. carte bancaire)",
-    "Debt 2 (e.g. Car Loan)": "Dette 2 (ex. crédit auto)",
-    "Debt 3 (e.g. Student Loan)": "Dette 3 (ex. prêt étudiant)",
-    "Estimate your monthly and lifetime Social Security retirement benefits. Compare early claiming at age 62, full retirement age (67), and delayed retirement at 70.": "Estimez vos prestations de retraite mensuelles et viagères de la Sécurité sociale américaine. Comparez un départ anticipé à 62 ans, l'âge du taux plein (67 ans) et un départ différé à 70 ans.",
-    "Filter calculator categories": "Filtrer les catégories de calculateurs",
-    "Forecast your Australian Super balance at retirement. Compare employer SG contributions, voluntary salary sacrifice, fees, and post-retirement drawdown.": "Prévoyez le solde de votre Super australien au départ en retraite. Comparez les cotisations patronales, les versements volontaires, les frais et les retraits après la retraite.",
-    "Freedom Metric:": "Indicateur de liberté financière :",
-    "Lifetime Interest": "Intérêts cumulés",
-    "Loan Principal": "Capital emprunté",
-    "NEW CONSOLIDATION LOAN": "NOUVEAU PRÊT REGROUPÉ",
-    "Nominal Rate": "Taux nominal",
-    "Payoff Term": "Durée de remboursement",
-    "Retirement Tax Rate": "Taux d'imposition à la retraite",
-    "Superannuation Calculator - Australia Retirement Fund Forecaster": "Calculateur Superannuation – Prévision du fonds de retraite australien",
-    "Target Age": "Âge cible",
-    "Term Duration Adjustment": "Ajustement de la durée",
-    "The debt with the highest APR interest rate (mathematical prioritization).": "La dette au TAEG le plus élevé (priorité mathématique).",
-    "The debt with the smallest balance (psychological prioritization).": "La dette au solde le plus faible (priorité psychologique).",
-    "Total Lifetime Interest": "Total des intérêts sur la durée",
-    "Total Outflow / Cost": "Coût total",
-    "Total Profit": "Bénéfice total",
-    "Upfront Fees": "Frais initiaux",
-    "Annual Tax Saved (Traditional)": "Économies d'impôt annuelles (traditionnel)",
-    "Calculation Error": "Erreur de calcul",
-    "Cumulative Lifetime Tax Savings": "Économies d'impôt cumulées sur la vie entière",
-    "Enter Valid Details": "Veuillez saisir des données valides",
-    "Insufficient Payment": "Mensualité insuffisante",
-    "Show Detailed Table": "Afficher le tableau détaillé",
-    "Show Yearly Table": "Afficher le tableau annuel"
-  },
   pt: {
     "Student Loan IDR Calculator": "Calculadora de Financiamento Estudantil (IDR)",
     "Estimate your monthly student loan payments under Income-Driven Repayment (IDR) plans like SAVE, PAYE, and IBR based on your income, loan type, and family size.": "Calcule sua parcela mensal nos planos vinculados à renda (SAVE, PAYE, IBR) com base no salário e família.",
@@ -687,7 +565,7 @@ export const calculatorContent: Record<Lang, Record<string, string>> = {
 };
 
 // Merge batch content and titles/intros for all 30 calculators across all 14 languages
-const batches = [calcContentBatch1, calcContentBatch2, titlesAndIntros];
+const batches = [calcContentBatch1, titlesAndIntros];
 for (const batch of batches) {
   for (const lang of Object.keys(batch) as Lang[]) {
     if (!calculatorContent[lang]) {
@@ -698,12 +576,6 @@ for (const batch of batches) {
     }
   }
 }
-
-// Merge Japanese extra calculator content
-if (!calculatorContent.ja) {
-  calculatorContent.ja = {};
-}
-Object.assign(calculatorContent.ja, calcContentJaExtra);
 
 // Merge Portuguese extra calculator content
 if (!calculatorContent.pt) {

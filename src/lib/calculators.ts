@@ -25,7 +25,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
     icon: '⚡',
     calculators: [
       {
-        url: '/emulators/hp-12c',
+        url: '/emulators/hp-12c-rpn-online',
         nameKey: 'calc.hp12c.name',
         defaultName: 'HP 12C Financial Emulator',
         descKey: 'calc.hp12c.desc',
@@ -35,7 +35,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
         keywords: ['hp 12c', 'hp-12c emulator', 'rpn financial calculator', 'online financial calculator']
       },
       {
-        url: '/emulators/ti-ba-ii-plus',
+        url: '/emulators/ti-ba-ii-plus-cfa-online',
         nameKey: 'calc.tiba2.name',
         defaultName: 'TI BA II Plus Simulator',
         descKey: 'calc.tiba2.desc',
@@ -53,7 +53,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
     icon: '📈',
     calculators: [
       {
-        url: '/finance/cd-calculator',
+        url: '/finance/cd-early-withdrawal-penalty',
         nameKey: 'calc.cd.name',
         defaultName: 'CD Calculator & Ladder Simulator',
         descKey: 'calc.cd.desc',
@@ -63,7 +63,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
         keywords: ['certificate of deposit calculator', 'cd calculator', 'cd interest calculator', 'cd rate calculator', 'cd ladder calculator']
       },
       {
-        url: '/finance/compound-interest',
+        url: '/finance/continuous-compounding-calculator',
         nameKey: 'calc.compound.name',
         defaultName: 'Compound Interest Calculator',
         descKey: 'calc.compound.desc',
@@ -127,14 +127,6 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
         calcKey: 'roi'
       },
       {
-        url: '/finance/stock-return',
-        nameKey: 'calc.stockreturn.name',
-        defaultName: 'Stock Return Calculator',
-        descKey: 'calc.stockreturn.desc',
-        defaultDesc: 'Calculate total gains, annualized return (CAGR), and dividend growth for any stock or fund.',
-        calcKey: 'stock-return'
-      },
-      {
         url: '/finance/dividend',
         nameKey: 'calc.dividend.name',
         defaultName: 'Dividend Calculator',
@@ -175,37 +167,12 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
         calcKey: 'emergency-fund'
       },
       {
-        url: '/finance/fee-impact',
-        nameKey: 'calc.feeimpact.name',
-        defaultName: 'Investment Fee Calculator',
-        descKey: 'calc.feeimpact.desc',
-        defaultDesc: 'Reveal how hidden management fees and expense ratios reduce your long-term retirement wealth.',
-        calcKey: 'fee-impact'
-      },
-      {
         url: '/finance/college-savings',
         nameKey: 'calc.collegesavings.name',
         defaultName: 'College Savings (529)',
         descKey: 'calc.collegesavings.desc',
         defaultDesc: 'Project tuition costs and model tax-advantaged 529 savings to fund future education.',
         calcKey: 'college-savings'
-      },
-      {
-        url: '/finance/crypto-dca',
-        nameKey: 'calc.cryptodca.name',
-        defaultName: 'Crypto DCA Calculator',
-        descKey: 'calc.cryptodca.desc',
-        defaultDesc: 'Simulate dollar-cost averaging (DCA) into Bitcoin, Ethereum, and crypto assets with recurring purchases.',
-        calcKey: 'crypto-dca',
-        badge: 'Crypto'
-      },
-      {
-        url: '/finance/capm',
-        nameKey: 'calc.capm.name',
-        defaultName: 'CAPM Calculator',
-        descKey: 'calc.capm.desc',
-        defaultDesc: 'Calculate the expected rate of return for an asset using Capital Asset Pricing Model based on beta.',
-        calcKey: 'capm'
       }
     ]
   },
@@ -216,7 +183,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
     icon: '🏠',
     calculators: [
       {
-        url: '/loan/amortization-schedule',
+        url: '/loan/amortization-extra-payments',
         nameKey: 'calc.amortizationschedule.name',
         defaultName: 'Amortization Schedule Calculator',
         descKey: 'calc.amortizationschedule.desc',
@@ -234,7 +201,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
         calcKey: 'loan'
       },
       {
-        url: '/loan/mortgage',
+        url: '/loan/biweekly-mortgage-payoff',
         nameKey: 'calc.mortgage.name',
         defaultName: 'Mortgage Calculator',
         descKey: 'calc.mortgage.desc',
@@ -314,7 +281,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
     icon: '💳',
     calculators: [
       {
-        url: '/credit-card/payoff',
+        url: '/credit-card/minimum-payment-trap',
         nameKey: 'calc.creditcardpayoff.name',
         defaultName: 'Credit Card Payoff Calculator',
         descKey: 'calc.creditcardpayoff.desc',
@@ -322,7 +289,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
         calcKey: 'credit-card-payoff'
       },
       {
-        url: '/auto/loan',
+        url: '/auto/car-loan-extra-payment',
         nameKey: 'calc.autoloan.name',
         defaultName: 'Auto & Car Finance Calculator',
         descKey: 'calc.autoloan.desc',
@@ -338,7 +305,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
     icon: '⏳',
     calculators: [
       {
-        url: '/retirement/rmd-calculator',
+        url: '/retirement/rmd-calculator-2026',
         nameKey: 'calc.rmd.name',
         defaultName: 'RMD Calculator (SECURE Act 2.0)',
         descKey: 'calc.rmd.desc',
@@ -348,7 +315,7 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
         keywords: ['rmd calculator', 'required minimum distribution calculator', 'inherited ira rmd calculator', 'secure act 2.0 rmd calculator']
       },
       {
-        url: '/retirement/401k',
+        url: '/retirement/401k-paycheck-impact',
         nameKey: 'calc.401k.name',
         defaultName: '401(k) Calculator with Match',
         descKey: 'calc.401k.desc',
@@ -382,14 +349,6 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
         calcKey: 'superannuation'
       },
       {
-        url: '/retirement/ira-comparison',
-        nameKey: 'calc.iracomparison.name',
-        defaultName: 'Roth vs Trad IRA',
-        descKey: 'calc.iracomparison.desc',
-        defaultDesc: 'Compare upfront tax deductions versus tax-free retirement withdrawals to choose the right IRA.',
-        calcKey: 'ira-comparison'
-      },
-      {
         url: '/retirement/planner',
         nameKey: 'calc.retirement.name',
         defaultName: 'Retirement Planner',
@@ -406,14 +365,6 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
     icon: '⚖️',
     calculators: [
       {
-        url: '/compare/snowball-vs-avalanche',
-        nameKey: 'compare.snowball.name',
-        defaultName: 'Snowball vs Avalanche Decision',
-        descKey: 'compare.snowball.desc',
-        defaultDesc: 'Compare Debt Snowball vs. Avalanche strategies side-by-side to minimize total interest or maximize motivation.',
-        badge: 'Comparison'
-      },
-      {
         url: '/compare/standard-vs-itemized',
         nameKey: 'compare.standard.name',
         defaultName: 'Standard vs Itemized Deduction',
@@ -428,14 +379,6 @@ export const CATEGORIES_DATA: CategoryDefinition[] = [
         defaultName: 'Roth vs Traditional IRA Guide',
         descKey: 'compare.ira.desc',
         defaultDesc: 'Compare tax deductions, income limits, and tax-free retirement growth between Roth and Traditional IRAs.',
-        badge: 'Comparison'
-      },
-      {
-        url: '/compare/apr-vs-nominal',
-        nameKey: 'compare.apr.name',
-        defaultName: 'APR vs Nominal Rate Analysis',
-        descKey: 'compare.apr.desc',
-        defaultDesc: 'Understand how upfront fees, points, and compounding frequency separate nominal rates from true APR.',
         badge: 'Comparison'
       }
     ]
@@ -464,21 +407,29 @@ export interface LocalizedCategory {
   calculators: LocalizedCalculatorItem[];
 }
 
-export function getLocalizedCategories(t: (key: string, fallback?: string) => string): LocalizedCategory[] {
+export const US_ONLY_TOOL_PATHS = new Set<string>([
+  '/compare/standard-vs-itemized',
+  '/finance/college-savings',
+  '/retirement/rmd-calculator-2026',
+]);
+
+export function getLocalizedCategories(t: (key: string, fallback?: string) => string, lang = 'en'): LocalizedCategory[] {
   return CATEGORIES_DATA.map(cat => {
     const categoryName = t(cat.nameKey, cat.defaultName);
-    const calculators: LocalizedCalculatorItem[] = cat.calculators.map(c => ({
-      id: c.url.replace(/^\//, '').replace(/\//g, '-'),
-      url: c.url,
-      name: t(c.nameKey, c.defaultName),
-      snippet: t(c.descKey, c.defaultDesc),
-      categoryKey: cat.key,
-      categoryName,
-      icon: cat.icon,
-      badge: c.badge,
-      calcKey: c.calcKey,
-      keywords: c.keywords
-    }));
+    const calculators: LocalizedCalculatorItem[] = cat.calculators
+      .filter(c => lang === 'en' || !US_ONLY_TOOL_PATHS.has(c.url))
+      .map(c => ({
+        id: c.url.replace(/^\//, '').replace(/\//g, '-'),
+        url: c.url,
+        name: t(c.nameKey, c.defaultName),
+        snippet: t(c.descKey, c.defaultDesc),
+        categoryKey: cat.key,
+        categoryName,
+        icon: cat.icon,
+        badge: c.badge,
+        calcKey: c.calcKey,
+        keywords: c.keywords
+      }));
 
     return {
       key: cat.key,
@@ -488,11 +439,11 @@ export function getLocalizedCategories(t: (key: string, fallback?: string) => st
       links: calculators.map(c => ({ name: c.name, url: c.url, badge: c.badge })),
       calculators
     };
-  });
+  }).filter(cat => cat.calculators.length > 0);
 }
 
-export function getAllCalculatorsFlat(t: (key: string, fallback?: string) => string): LocalizedCalculatorItem[] {
-  const categories = getLocalizedCategories(t);
+export function getAllCalculatorsFlat(t: (key: string, fallback?: string) => string, lang = 'en'): LocalizedCalculatorItem[] {
+  const categories = getLocalizedCategories(t, lang);
   return categories.flatMap(cat => cat.calculators);
 }
 

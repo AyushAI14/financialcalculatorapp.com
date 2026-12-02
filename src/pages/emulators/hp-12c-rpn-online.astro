@@ -5,7 +5,6 @@ import { getLangFromUrl } from '../../i18n/utils';
 const lang = getLangFromUrl(Astro.url, Astro.currentLocale);
 const isEs = lang === 'es';
 const isDe = lang === 'de';
-const isJa = lang === 'ja';
 const isPt = lang === 'pt';
 
 const faqsEn = [
@@ -62,25 +61,6 @@ const faqsDe = [
   {
     question: "Kann ich meine Tastatur mit diesem Emulator verwenden?",
     answer: "Ja! Nutzen Sie den Nummernblock oder die Zifferntasten 0–9, Enter für den Stack-Eintrag (ENTER), die Standard-Rechenzeichen (+, -, *, /) und die Rücktaste (Backspace) zum Löschen."
-  }
-];
-
-const faqsJa = [
-  {
-    question: "HP 12C金融電卓とは何ですか？なぜ選ばれるのですか？",
-    answer: "HP 12Cは、1981年にヒューレット・パッカード社が開発したプログラム可能な金融電卓の世界的スタンダードです。高い堅牢性と逆ポーランド記法（RPN）による計算の高速性が特徴で、米国証券アナリスト（CFA）やファイナンシャルプランナー（CFP）、不動産鑑定士試験での持ち込みが公式認定されています。"
-  },
-  {
-    question: "HP 12Cの逆ポーランド記法（RPN）はどのように操作しますか？",
-    answer: "RPN記法ではカッコや等号［＝］キーが不要です。まず4段スタック（X, Y, Z, T）に数値を入力し、その後に演算子キーを押します。例えば25＋15を計算する場合、［2］［5］［ENTER］［1］［5］［＋］と入力すると即座に40が表示されます。"
-  },
-  {
-    question: "このエミュレータで貨幣の時間価値（TVM）を計算する方法は？",
-    answer: "判明している数値を各TVMレジスタ（期間 n、年利 i、現在価値 PV、毎月支払額 PMT、将来価値 FV）に代入し、求めたい変数のキーを押すだけで算出されます。金融計算の符号規約に従い、現金の流出（支払い）は［CHS］キーでマイナス値にして入力してください。"
-  },
-  {
-    question: "パソコンのキーボードでエミュレータを操作できますか？",
-    answer: "はい！テンキーや数字キー［0-9］、スタック入力の［Enter］、四則演算キー［＋, －, ＊, ／］、入力取り消しの［Backspace］など、PCキーボードショートカットで実機同様に快適に操作できます。"
   }
 ];
 
@@ -143,13 +123,13 @@ const faqsPt = [
   }
 ];
 
-const faqs = isEs ? faqsEs : (isDe ? faqsDe : (isJa ? faqsJa : (isPt ? faqsPt : faqsEn)));
+const faqs = isEs ? faqsEs : (isDe ? faqsDe : ((isPt ? faqsPt : faqsEn)));
 ---
 
 <CalculatorLayout 
-  title={isPt ? "calc.hp12c.name" : (isEs ? "calc.hp12c.name" : (isDe ? "HP 12C Rechner Online - Interaktiver Finanz-Emulator" : (isJa ? "HP 12C 金融電卓 オンライン - インタラクティブRPNエミュレーター" : "calc.hp12c.name")))} 
-  seoTitle={isPt ? "calc.hp12c.seoTitle" : (isEs ? "calc.hp12c.seoTitle" : (isDe ? "HP 12C Rechner Online: Interaktiver UPN-Emulator" : (isJa ? "HP 12C 金融電卓 オンライン: 無料のRPNエミュレーター" : "calc.hp12c.seoTitle")))}
-  description={isPt ? "calc.hp12c.desc" : (isEs ? "calc.hp12c.desc" : (isDe ? "Kostenloser Online-Emulator des Finanzrechners HP 12C: Umgekehrte Polnische Notation (UPN/RPN), TVM-Löser, Tilgung und Cashflow-Analyse mit Tastaturkürzeln." : (isJa ? "無料のHP 12C金融電卓オンラインエミュレーター。本物の逆ポーランド記法（RPN）、TVMレジスタ、元利均等償還表、キャッシュフロー分析をブラウザ上で完全再現。" : "calc.hp12c.desc")))}
+  title={isPt ? "calc.hp12c.name" : (isEs ? "calc.hp12c.name" : (isDe ? "HP 12C Rechner Online - Interaktiver Finanz-Emulator" : ("calc.hp12c.name")))} 
+  seoTitle={isPt ? "calc.hp12c.seoTitle" : (isEs ? "calc.hp12c.seoTitle" : (isDe ? "HP 12C Rechner Online: Interaktiver UPN-Emulator" : "HP 12C RPN Emulator Online — No Download, No Login"))}
+  description={isPt ? "calc.hp12c.desc" : (isEs ? "calc.hp12c.desc" : (isDe ? "Kostenloser Online-Emulator des Finanzrechners HP 12C: Umgekehrte Polnische Notation (UPN/RPN), TVM-Löser, Tilgung und Cashflow-Analyse mit Tastaturkürzeln." : ("calc.hp12c.desc")))}
   faqs={faqs}
   calcKey="hp-12c"
 >
@@ -157,13 +137,13 @@ const faqs = isEs ? faqsEs : (isDe ? faqsDe : (isJa ? faqsJa : (isPt ? faqsPt : 
     <!-- Emulator Header & Mode Selector -->
     <div class="flex flex-col sm:flex-row items-center justify-between gap-4 p-4 bg-canvas border border-hairline rounded-lg shadow-sm">
       <div>
-        <h2 class="text-base font-semibold text-ink">{isEs ? "Emulador Web Hewlett-Packard HP 12C Platinum" : (isDe ? "Hewlett-Packard HP 12C Platinum Web-Emulator" : (isJa ? "Hewlett-Packard HP 12C Platinum Webエミュレーター" : (isPt ? "Emulador Web Hewlett-Packard HP 12C Platinum & Gold" : "Hewlett-Packard HP 12C Platinum Web Emulator")))}</h2>
-        <p class="text-xs text-mute">{isEs ? "Pila RPN y Motor Financiero TVM con Soporte Completo de Atajos de Teclado" : (isDe ? "UPN/RPN-Stack und TVM-Finanzrechenwerk mit voller Tastaturunterstützung" : (isJa ? "RPNスタック＆TVM金融演算エンジン（フルキーボードショートカット対応）" : (isPt ? "Pilha RPN e Motor Financeiro TVM com Suporte Completo a Atalhos de Teclado Físico" : "RPN Stack & TVM Financial Engine with Full Keyboard Hotkey Support")))}</p>
+        <h2 class="text-base font-semibold text-ink">{isEs ? "Emulador Web Hewlett-Packard HP 12C Platinum" : (isDe ? "Hewlett-Packard HP 12C Platinum Web-Emulator" : ((isPt ? "Emulador Web Hewlett-Packard HP 12C Platinum & Gold" : "Hewlett-Packard HP 12C Platinum Web Emulator")))}</h2>
+        <p class="text-xs text-mute">{isEs ? "Pila RPN y Motor Financiero TVM con Soporte Completo de Atajos de Teclado" : (isDe ? "UPN/RPN-Stack und TVM-Finanzrechenwerk mit voller Tastaturunterstützung" : ((isPt ? "Pilha RPN e Motor Financeiro TVM com Suporte Completo a Atalhos de Teclado Físico" : "RPN Stack & TVM Financial Engine with Full Keyboard Hotkey Support")))}</p>
       </div>
       <div class="flex items-center gap-2">
-        <span class="text-xs font-mono text-mute">{isEs ? "Modo:" : (isDe ? "Modus:" : (isJa ? "モード:" : (isPt ? "Modo:" : "Mode:")))}</span>
+        <span class="text-xs font-mono text-mute">{isEs ? "Modo:" : (isDe ? "Modus:" : ((isPt ? "Modo:" : "Mode:")))}</span>
         <button id="mode-toggle-btn" class="px-3 py-1 bg-primary text-on-primary text-xs font-mono rounded-full font-medium shadow-sm transition-colors cursor-pointer">
-          {isEs ? "Modo RPN" : (isDe ? "RPN/UPN-Modus" : (isJa ? "RPNモード" : (isPt ? "Modo RPN" : "RPN Mode")))}
+          {isEs ? "Modo RPN" : (isDe ? "RPN/UPN-Modus" : ((isPt ? "Modo RPN" : "RPN Mode")))}
         </button>
       </div>
     </div>
@@ -271,14 +251,14 @@ const faqs = isEs ? faqsEs : (isDe ? faqsDe : (isJa ? faqsJa : (isPt ? faqsPt : 
 
       <!-- Quick Numpad Helper Hint -->
       <div class="mt-4 text-center text-[10px] text-neutral-400 font-mono">
-        {isEs ? "Atajos de teclado: [0-9] Números • [Enter] Entrada en pila • [+ - * /] Operadores • [N, I, P, M, V] TVM • [F, G] Shift • [C] CHS • [X] x≷y • [Retroceso/Esc] Limpiar" : (isDe ? "Tastenkombinationen: [0-9] Ziffern • [Enter] Stack-Eingabe • [+ - * /] Rechenzeichen • [N, I, P, M, V] TVM • [F, G] Shift • [C] CHS • [X] x≷y • [Rücktaste/Esc] Löschen" : (isJa ? "キーボードショートカット: [0-9] 数字 • [Enter] スタック入力 • [+ - * /] 演算子 • [N, I, P, M, V] TVM • [F, G] シフト • [C] 符号反転(CHS) • [X] レジスタ交換(x≷y) • [Backspace/Esc] クリア" : (isPt ? "Atalhos de teclado: [0-9] Números • [Enter] Entrada na pilha • [+ - * /] Operadores • [N, I, P, M, V] TVM • [F, G] Shift • [C] CHS • [X] x≷y • [Backspace/Esc] Limpar" : "Keyboard Shortcuts: [0-9] Numbers • [Enter] Stack Push • [+ - * /] Operators • [N, I, P, M, V] TVM • [F, G] Shift • [C] CHS • [X] x≷y • [Backspace/Esc] Clear")))}
+        {isEs ? "Atajos de teclado: [0-9] Números • [Enter] Entrada en pila • [+ - * /] Operadores • [N, I, P, M, V] TVM • [F, G] Shift • [C] CHS • [X] x≷y • [Retroceso/Esc] Limpiar" : (isDe ? "Tastenkombinationen: [0-9] Ziffern • [Enter] Stack-Eingabe • [+ - * /] Rechenzeichen • [N, I, P, M, V] TVM • [F, G] Shift • [C] CHS • [X] x≷y • [Rücktaste/Esc] Löschen" : ((isPt ? "Atalhos de teclado: [0-9] Números • [Enter] Entrada na pilha • [+ - * /] Operadores • [N, I, P, M, V] TVM • [F, G] Shift • [C] CHS • [X] x≷y • [Backspace/Esc] Limpar" : "Keyboard Shortcuts: [0-9] Numbers • [Enter] Stack Push • [+ - * /] Operators • [N, I, P, M, V] TVM • [F, G] Shift • [C] CHS • [X] x≷y • [Backspace/Esc] Clear")))}
       </div>
     </div>
 
     <!-- Active Registers & TVM Status Table -->
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
       <div class="bg-canvas border border-hairline p-5 rounded-lg shadow-sm space-y-3">
-        <h3 class="text-xs font-mono uppercase tracking-wider text-mute border-b border-hairline pb-2 font-semibold">{isEs ? "Registros de la pila RPN" : (isDe ? "UPN/RPN-Stack-Register" : (isJa ? "RPNスタックレジスタ" : (isPt ? "Registradores da Pilha RPN" : "RPN Stack Registers")))}</h3>
+        <h3 class="text-xs font-mono uppercase tracking-wider text-mute border-b border-hairline pb-2 font-semibold">{isEs ? "Registros de la pila RPN" : (isDe ? "UPN/RPN-Stack-Register" : ((isPt ? "Registradores da Pilha RPN" : "RPN Stack Registers")))}</h3>
         <div class="grid grid-cols-4 gap-2 text-center font-mono text-xs">
           <div class="p-2.5 bg-canvas-soft border border-hairline rounded">
             <span class="text-[10px] text-mute block">T</span>
@@ -293,7 +273,7 @@ const faqs = isEs ? faqsEs : (isDe ? faqsDe : (isJa ? faqsJa : (isPt ? faqsPt : 
             <span id="reg-y" class="font-bold text-ink">0.00</span>
           </div>
           <div class="p-2.5 bg-primary/10 border border-primary/20 rounded">
-            <span class="text-[10px] text-primary block">{isEs ? "X (Pantalla)" : (isDe ? "X (Anzeige)" : (isJa ? "X（ディスプレイ表示）" : (isPt ? "X (Visor)" : "X (Display)")))}</span>
+            <span class="text-[10px] text-primary block">{isEs ? "X (Pantalla)" : (isDe ? "X (Anzeige)" : ((isPt ? "X (Visor)" : "X (Display)")))}</span>
             <span id="reg-x" class="font-bold text-primary">0.00</span>
           </div>
         </div>
@@ -301,9 +281,9 @@ const faqs = isEs ? faqsEs : (isDe ? faqsDe : (isJa ? faqsJa : (isPt ? faqsPt : 
 
       <div class="bg-canvas border border-hairline p-5 rounded-lg shadow-sm space-y-3">
         <div class="flex items-center justify-between border-b border-hairline pb-2">
-          <h3 class="text-xs font-mono uppercase tracking-wider text-mute font-semibold">{isEs ? "Valores TVM almacenados" : (isDe ? "Gespeicherte TVM-Werte" : (isJa ? "TVM保存値" : (isPt ? "Valores TVM Armazenados" : "Stored TVM Values")))}</h3>
+          <h3 class="text-xs font-mono uppercase tracking-wider text-mute font-semibold">{isEs ? "Valores TVM almacenados" : (isDe ? "Gespeicherte TVM-Werte" : ((isPt ? "Valores TVM Armazenados" : "Stored TVM Values")))}</h3>
           <button id="clear-tvm-btn" type="button" class="text-[10px] font-mono text-link hover:underline cursor-pointer">
-            {isEs ? "Limpiar TVM" : (isDe ? "TVM leeren" : (isJa ? "TVMクリア" : (isPt ? "Limpar TVM" : "Clear TVM")))}
+            {isEs ? "Limpiar TVM" : (isDe ? "TVM leeren" : ((isPt ? "Limpar TVM" : "Clear TVM")))}
           </button>
         </div>
         <div class="grid grid-cols-5 gap-2 text-center font-mono text-xs">
@@ -335,17 +315,17 @@ const faqs = isEs ? faqsEs : (isDe ? faqsDe : (isJa ? faqsJa : (isPt ? faqsPt : 
     <div class="bg-canvas border border-hairline p-5 rounded-lg shadow-sm space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
         <div>
-          <h3 class="text-xs font-mono uppercase tracking-wider text-mute font-semibold">{isEs ? "Tabla de Amortización TVM" : (isDe ? "TVM-Tilgungsplan" : (isJa ? "TVM元利均等償還表" : (isPt ? "Tabela de Amortização TVM" : "TVM Amortization Schedule")))}</h3>
-          <p class="text-xs text-mute">{isEs ? "Generado dinámicamente con las variables TVM activas" : (isDe ? "Dynamisch generiert aus den aktiven TVM-Werten" : (isJa ? "現在のTVM設定値から動的に生成" : (isPt ? "Gerado dinamicamente com as variáveis TVM ativas" : "Dynamically generated from current TVM values")))}</p>
+          <h3 class="text-xs font-mono uppercase tracking-wider text-mute font-semibold">{isEs ? "Tabla de Amortización TVM" : (isDe ? "TVM-Tilgungsplan" : ((isPt ? "Tabela de Amortização TVM" : "TVM Amortization Schedule")))}</h3>
+          <p class="text-xs text-mute">{isEs ? "Generado dinámicamente con las variables TVM activas" : (isDe ? "Dynamisch generiert aus den aktiven TVM-Werten" : ((isPt ? "Gerado dinamicamente com as variáveis TVM ativas" : "Dynamically generated from current TVM values")))}</p>
         </div>
         <button 
           id="toggle-amort-btn" 
           type="button" 
           class="px-3 py-1.5 border border-hairline rounded text-xs font-mono bg-canvas-soft hover:bg-canvas text-ink transition-colors cursor-pointer w-fit"
-          data-show-label={isEs ? "Ver desglose de pagos" : (isDe ? "Tilgungstabelle anzeigen" : (isJa ? "返済明細スケジュールを表示" : (isPt ? "Ver cronograma de pagamentos" : "View Payment Schedule")))}
-          data-hide-label={isEs ? "Ocultar desglose" : (isDe ? "Tabelle ausblenden" : (isJa ? "スケジュールを閉じる" : (isPt ? "Ocultar cronograma" : "Hide Payment Schedule")))}
+          data-show-label={isEs ? "Ver desglose de pagos" : (isDe ? "Tilgungstabelle anzeigen" : ((isPt ? "Ver cronograma de pagamentos" : "View Payment Schedule")))}
+          data-hide-label={isEs ? "Ocultar desglose" : (isDe ? "Tabelle ausblenden" : ((isPt ? "Ocultar cronograma" : "Hide Payment Schedule")))}
         >
-          {isEs ? "Ver desglose de pagos" : (isDe ? "Tilgungstabelle anzeigen" : (isJa ? "返済明細スケジュールを表示" : (isPt ? "Ver cronograma de pagamentos" : "View Payment Schedule")))}
+          {isEs ? "Ver desglose de pagos" : (isDe ? "Tilgungstabelle anzeigen" : ((isPt ? "Ver cronograma de pagamentos" : "View Payment Schedule")))}
         </button>
       </div>
       <div id="amort-table-wrapper" class="hidden overflow-x-auto max-h-80 border border-hairline rounded">
@@ -353,16 +333,16 @@ const faqs = isEs ? faqsEs : (isDe ? faqsDe : (isJa ? faqsJa : (isPt ? faqsPt : 
           <thead class="sticky top-0 bg-canvas-soft border-b border-hairline text-mute uppercase text-[10px]">
             <tr>
               <th class="p-2.5">#</th>
-              <th class="p-2.5 text-right">{isEs ? "Saldo Inicial" : (isDe ? "Anfangsbestand" : (isJa ? "期首残高" : (isPt ? "Saldo Inicial" : "Starting Bal")))}</th>
-              <th class="p-2.5 text-right">{isEs ? "Pago" : (isDe ? "Rate" : (isJa ? "返済額" : (isPt ? "Parcela" : "Payment")))}</th>
-              <th class="p-2.5 text-right">{isEs ? "Interés" : (isDe ? "Zinsen" : (isJa ? "利息" : (isPt ? "Juros" : "Interest")))}</th>
-              <th class="p-2.5 text-right">{isEs ? "Saldo Final" : (isDe ? "Endbestand" : (isJa ? "期末残高" : (isPt ? "Saldo Final" : "Ending Bal")))}</th>
+              <th class="p-2.5 text-right">{isEs ? "Saldo Inicial" : (isDe ? "Anfangsbestand" : ((isPt ? "Saldo Inicial" : "Starting Bal")))}</th>
+              <th class="p-2.5 text-right">{isEs ? "Pago" : (isDe ? "Rate" : ((isPt ? "Parcela" : "Payment")))}</th>
+              <th class="p-2.5 text-right">{isEs ? "Interés" : (isDe ? "Zinsen" : ((isPt ? "Juros" : "Interest")))}</th>
+              <th class="p-2.5 text-right">{isEs ? "Saldo Final" : (isDe ? "Endbestand" : ((isPt ? "Saldo Final" : "Ending Bal")))}</th>
             </tr>
           </thead>
           <tbody id="amort-table-body" class="divide-y divide-hairline">
             <tr>
               <td colspan="5" class="p-4 text-center text-mute font-mono">
-                {isEs ? "Guarde valores en los registros TVM (n, i, PV, PMT) para visualizar la amortización." : (isDe ? "Geben Sie TVM-Werte ein (n, i, PV, PMT), um den Tilgungsplan zu berechnen." : (isJa ? "償還表を表示するには、TVMレジスタ（n, i, PV, PMT）に数値を設定してください。" : (isPt ? "Preencha os registradores TVM (n, i, PV, PMT) para visualizar a tabela de amortização." : "Populate TVM registers (n, i, PV, PMT) to generate schedule.")))}
+                {isEs ? "Guarde valores en los registros TVM (n, i, PV, PMT) para visualizar la amortización." : (isDe ? "Geben Sie TVM-Werte ein (n, i, PV, PMT), um den Tilgungsplan zu berechnen." : ((isPt ? "Preencha os registradores TVM (n, i, PV, PMT) para visualizar a tabela de amortização." : "Populate TVM registers (n, i, PV, PMT) to generate schedule.")))}
               </td>
             </tr>
           </tbody>

@@ -35,7 +35,7 @@ Plug APY = 0.0475 into the inversion equation across the three standard bank com
 2. **Monthly Compounding (n = 12):** 12 × (1.0475¹/¹² − 1) = **4.6496% nominal rate**
 3. **Quarterly Compounding (n = 4):** 4 × (1.0475¹/⁴ − 1) = **4.6677% nominal rate**
 
-If you type 4.75% directly into a standard [Compound Interest Calculator](/finance/compound-interest/) with daily compounding (n = 365), the formula evaluates $100,000 × (1 + 0.0475 ÷ 365)³⁶⁵, generating **$4,864.30** (4.8643% effective yield). Because 4.75% already baked in daily compounding, entering it as a nominal rate **double-compounds** your yield and overstates 1-year interest by **$114.30**.
+If you type 4.75% directly into a standard [Compound Interest Calculator](/finance/continuous-compounding-calculator/) with daily compounding (n = 365), the formula evaluates $100,000 × (1 + 0.0475 ÷ 365)³⁶⁵, generating **$4,864.30** (4.8643% effective yield). Because 4.75% already baked in daily compounding, entering it as a nominal rate **double-compounds** your yield and overstates 1-year interest by **$114.30**.
 
 ---
 
@@ -126,9 +126,9 @@ Even in an FDIC-insured CD, breaking the contract before Day 90 guarantees a **n
 >
 > Stop guessing with generic savings widgets that confuse nominal rates with APY. Run your exact deposit amount, rate, compounding basis, and liquidity risk in our free, zero-tracking in-browser tools:
 >
-> 1. **[Certificate of Deposit (CD) Calculator & Ladder Builder](/finance/cd-calculator/):** Toggle between **Daily (365)**, **Daily (360 commercial)**, **Monthly**, **Quarterly**, **Semiannual**, **Annual**, and **Simple Interest At Maturity**; simulate **30- to 365-day early withdrawal penalties**; or build a **5-Tranche Rolling CD Ladder**.
-> 2. **[Daily Compound Interest Calculator](/finance/daily-compound-interest/):** Inspect exact day-by-day accrual and monthly sweeps with 365 vs. 360 compounding bases.
-> 3. **[Time Value of Money (TVM) & Emulator Suite](/finance/tvm/):** Verify APY and Nominal APR conversions step-by-step on our [TI BA II Plus Online Simulator](/emulators/ti-ba-ii-plus/) or [HP 12C RPN Emulator](/emulators/hp-12c/).
+> 1. **[Certificate of Deposit (CD) Calculator & Ladder Builder](/finance/cd-early-withdrawal-penalty/):** Toggle between **Daily (365)**, **Daily (360 commercial)**, **Monthly**, **Quarterly**, **Semiannual**, **Annual**, and **Simple Interest At Maturity**; simulate **30- to 365-day early withdrawal penalties**; or build a **5-Tranche Rolling CD Ladder**.
+> 2. **[Compound Interest Calculator](/finance/continuous-compounding-calculator/):** Inspect exact compounding intervals (daily, monthly, annual) alongside CD yields.
+> 3. **[Time Value of Money (TVM) & Emulator Suite](/finance/tvm/):** Verify APY and Nominal APR conversions step-by-step on our [TI BA II Plus Online Simulator](/emulators/ti-ba-ii-plus-cfa-online/) or [HP 12C RPN Emulator](/emulators/hp-12c-rpn-online/).
 
 ---
 
@@ -148,7 +148,7 @@ Use the formula that matches your payout election:
   *(For an 11-month CD, compute term = 11 ÷ 12 = 0.91667 years—never assume an 11-month CD pays a full year's APY dollar return!)*
 
 ### Step 3: Verify Using TI BA II Plus (ICONV) or HP 12C Keystrokes
-You can cross-check APY-to-nominal conversions and maturity values directly on our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/) or [HP 12C Emulator](/emulators/hp-12c/):
+You can cross-check APY-to-nominal conversions and maturity values directly on our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus-cfa-online/) or [HP 12C Emulator](/emulators/hp-12c-rpn-online/):
 
 **TI BA II Plus (ICONV Worksheet — Converting 4.75% APY to Daily Nominal Rate):**
 1. Press `[2nd]` `[2]` to open the ICONV (Interest Conversion) worksheet.
@@ -176,7 +176,7 @@ On **$100,000** earning **4.75% ($4,750/yr)** for a saver in the **24% federal**
 In high-tax states (California 9.3%–13.3%, New York 6%–10.9%, New Jersey 6.37%–10.75%), a CD must beat a Treasury Bill's quoted yield by **45 to 70 basis points** just to break even after taxes.
 
 ### Step 5: Eliminate Early Withdrawal Risk with a 5-Year CD Ladder
-Instead of locking **$50,000** into one illiquid 5-year CD (which carries a 365-day penalty), split the capital evenly (**$10,000** per tranche) across 1-year, 2-year, 3-year, 4-year, and 5-year maturities using the **CD Ladder Simulator** tab inside our [CD Calculator](/finance/cd-calculator/):
+Instead of locking **$50,000** into one illiquid 5-year CD (which carries a 365-day penalty), split the capital evenly (**$10,000** per tranche) across 1-year, 2-year, 3-year, 4-year, and 5-year maturities using the **CD Ladder Simulator** tab inside our [CD Calculator](/finance/cd-early-withdrawal-penalty/):
 
 | Ladder Tranche | Principal | Term | Nominal Rate | Effective APY (Monthly) | Cumulative Interest Earned | Maturity Value |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -215,6 +215,6 @@ The **interest rate (nominal APR)** is the base annual percentage applied to you
 ## Next Steps: Optimize Your Cash & Fixed-Income Strategy
 
 Verify your exact numbers across our interconnected modeling suite:
-* Model single-CD compounding, 365 vs. 360 conventions, early exit penalties, and 5-tranche rolling ladders in the **[Certificate of Deposit (CD) Calculator](/finance/cd-calculator/)**.
-* Compare high-yield savings vs. CD compounding intervals in the **[Daily Compound Interest Calculator](/finance/daily-compound-interest/)** and **[Compound Interest Calculator](/finance/compound-interest/)**.
+* Model single-CD compounding, 365 vs. 360 conventions, early exit penalties, and 5-tranche rolling ladders in the **[Certificate of Deposit (CD) Calculator](/finance/cd-early-withdrawal-penalty/)**.
+* Compare high-yield savings vs. CD compounding intervals in the **[Compound Interest Calculator](/finance/continuous-compounding-calculator/)** and **[CD Calculator](/finance/cd-early-withdrawal-penalty/)**.
 * See how FOMC rate cuts affect CD rollover yields vs. equity compounding in our **[How Fed Rate Decisions Affect Savings & Investments Guide](/blog/how-fed-rate-decisions-affect-savings-investments/)** and **[Coast FIRE Inflation Math Guide](/blog/coast-fire-calculator-formula-and-inflation-math/)**.

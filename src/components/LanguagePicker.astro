@@ -1,5 +1,6 @@
 ---
-import { getLangFromUrl, getLanguageOptions } from '../i18n/utils';
+import { getLangFromUrl, getLanguageOptions, getPathWithoutLocale } from '../i18n/utils';
+import { US_ONLY_TOOL_PATHS } from '../lib/calculators';
 import type { Lang } from '../i18n/ui';
 
 interface Props {
@@ -10,7 +11,9 @@ interface Props {
 
 const { class: className = '', id = 'language-select' } = Astro.props;
 const currentLang = (Astro.props.lang || Astro.currentLocale || getLangFromUrl(Astro.url)) as Lang;
-const languageOptions = getLanguageOptions(Astro.url, currentLang);
+const cleanPath = getPathWithoutLocale(Astro.url.pathname).replace(/\/+$/, '') || '/';
+const isUsOnly = US_ONLY_TOOL_PATHS.has(cleanPath);
+const languageOptions = getLanguageOptions(Astro.url, currentLang).filter(opt => !isUsOnly || opt.code === 'en');
 ---
 
 <div class={`relative flex items-center ${className}`}>

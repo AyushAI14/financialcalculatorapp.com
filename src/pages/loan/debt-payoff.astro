@@ -180,21 +180,6 @@ const faqs = [
                   <li>Sobald die Fokusschuld vollständig abbezahlt ist, wird deren Mindestrate auf das nächste Ziel übertragen.</li>
                 </ol>
               </>
-            ) : lang === 'ja' ? (
-              <>
-                <p>シミュレーターは毎月、以下の手順で計算を実行します：</p>
-                <ol class="list-decimal pl-4 space-y-1">
-                  <li>すべての有効な債務残高に月利息が発生します：<code>利息 ＝ 残高 × (実質年率 ÷ 12)</code>。</li>
-                  <li>毎月の返済予算から各債務の最低返済額がまず充当されます。</li>
-                  <li>残りの余剰返済予算はすべて<strong>優先返済対象（ターゲット債務）</strong>に集中的に繰り上げ返済されます：
-                    <ul class="list-disc pl-4 mt-1">
-                      <li><strong>スノーボール法（雪だるま方式）:</strong> 最も残高が少ない債務を優先（早期の完済体験による心理的モチベーション重視）。</li>
-                      <li><strong>アバランチ法（雪崩方式）:</strong> 最も金利（実質年率）が高い債務を優先（支払利息を最小化する数学的最適化）。</li>
-                    </ul>
-                  </li>
-                  <li>ターゲット債務が完済されると、それまで支払っていた返済額が次の優先返済債務へと上乗せ（ロールオーバー）されます。</li>
-                </ol>
-              </>
             ) : lang === 'pt' ? (
               <>
                 <p>Todos os meses, o simulador executa as seguintes operações:</p>

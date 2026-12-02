@@ -8,7 +8,7 @@
 - **100% Client-Side Execution**: All mathematical logic (amortization, compound interest, RPN stack, TVM solvers, tax estimations) is evaluated locally in JavaScript within the browser runtime.
 - **Zero Data Collection**: No user tracking, no session persistence of financial inputs, and no remote database storage.
 - **Zero Gatekeeping**: Unrestricted, free access. Does not require email addresses, phone numbers, account registration, or lead-generation forms.
-- **Internationalization (i18n)**: Fully localized across English (`/`), Spanish (`/es/`), German (`/de/`), Japanese (`/ja/`), French (`/fr/`), and Portuguese (`/pt/`).
+- **Internationalization (i18n)**: Fully localized across English (`/`), Spanish (`/es/`), German (`/de/`), and Portuguese (`/pt/`).
 - **Multi-Currency Support**: Supports USD, EUR, GBP, JPY, CAD, AUD, CHF, BRL, INR, and MXN with live FX scaling and 1:1 nominal evaluation.
 
 ---
@@ -16,13 +16,13 @@
 ## 2. Hardware Financial Calculator Emulators
 
 ### HP 12C Financial Calculator Emulator
-- **URL**: https://financialcalculatorapp.com/emulators/hp-12c
+- **URL**: https://financialcalculatorapp.com/emulators/hp-12c-rpn-online
 - **Capabilities**: Authentic emulation of the classic HP 12C financial calculator. Features real 4-level Reverse Polish Notation (RPN) stack registers (X, Y, Z, T), financial keys (`n`, `i`, `PV`, `PMT`, `FV`), amortization schedules (`AMORT`), and physical laptop/desktop numpad keyboard bindings.
 - **Key Use Cases**: Commercial real estate analysis, bond pricing, CFA exam preparation, banking arithmetic.
 - **Core Keyboard Mappings**: Enter (`Enter` or `Space`), arithmetic operators (`+`, `-`, `*`, `/`), gold prefix (`f`), blue prefix (`g`), register exchange (`x<>y`), roll down (`R↓`).
 
 ### Texas Instruments TI BA II Plus Financial Simulator
-- **URL**: https://financialcalculatorapp.com/emulators/ti-ba-ii-plus
+- **URL**: https://financialcalculatorapp.com/emulators/ti-ba-ii-plus-cfa-online
 - **Capabilities**: Complete browser simulation of the Texas Instruments BA II Plus financial calculator for CFA Level 1, CFA Level 2, and CFP candidates.
 - **Functions Supported**: Time Value of Money (TVM) register block (`N`, `I/Y`, `PV`, `PMT`, `FV`), Cash Flow worksheet (`CF`, `C01`, `F01`), Net Present Value (`NPV`), and Internal Rate of Return (`IRR`).
 - **Key Use Cases**: CFA Institute exam problem sets, bond valuation, uneven project cash flows, corporate capital budgeting.
@@ -32,13 +32,13 @@
 ## 3. Loan & Mortgage Calculation Engines
 
 ### Amortization Schedule Calculator
-- **URL**: https://financialcalculatorapp.com/loan/amortization-schedule
+- **URL**: https://financialcalculatorapp.com/loan/amortization-extra-payments
 - **Formulas**: Standard fixed-rate amortization: $PMT = P \times \frac{r(1+r)^n}{(1+r)^n - 1}$. Extra payments reduce remaining principal balance directly, accelerating payoff dates.
 - **Inputs**: Loan principal, annual interest rate, loan term (years/months), extra monthly payment, one-time lump-sum payment, start date.
 - **Outputs**: Monthly payment, total interest paid, total payment, loan payoff date, interest saved, month-by-month and annual amortization table, CSV export.
 
 ### Mortgage Calculator
-- **URL**: https://financialcalculatorapp.com/loan/mortgage
+- **URL**: https://financialcalculatorapp.com/loan/biweekly-mortgage-payoff
 - **Inputs**: Home purchase price, down payment (amount or %), loan duration, interest rate, annual property taxes, annual home insurance, HOA dues, monthly Private Mortgage Insurance (PMI).
 - **Outputs**: PITI (Principal, Interest, Taxes, Insurance) total monthly obligation, loan-to-value (LTV) ratio, full amortization schedule, PMI termination date (at 80% LTV).
 
@@ -87,13 +87,13 @@
 ## 4. Credit Card & Auto Finance Engines
 
 ### Auto Loan Calculator
-- **URL**: https://financialcalculatorapp.com/auto/loan
+- **URL**: https://financialcalculatorapp.com/auto/car-loan-extra-payment
 - **Inputs**: Vehicle purchase price, down payment, trade-in allowance, remaining trade-in loan balance, state/local sales tax rate, interest rate, loan term (24–84 months).
 - **Features**: Deducts trade-in value from vehicle taxable basis in eligible states; rolls negative trade-in equity into principal.
 - **Outputs**: Monthly auto payment, total sales tax, total financing charges, total vehicle cost.
 
 ### Credit Card Payoff Calculator
-- **URL**: https://financialcalculatorapp.com/credit-card/payoff
+- **URL**: https://financialcalculatorapp.com/credit-card/minimum-payment-trap
 - **Inputs**: Credit card balance, APR, minimum monthly payment policy (% of balance or fixed floor), optional fixed monthly contribution.
 - **Outputs**: Payoff timeline (years/months), total interest under minimum payments vs. fixed payments, interest saved.
 
@@ -102,7 +102,7 @@
 ## 5. Retirement & Wealth Accumulation Engines
 
 ### 401(k) Calculator with Match
-- **URL**: https://financialcalculatorapp.com/retirement/401k
+- **URL**: https://financialcalculatorapp.com/retirement/401k-paycheck-impact
 - **Formulas**: Projects tax-deferred compounding of employee contributions plus tiered employer matching formulas (e.g., 100% match on first 3%, 50% on next 2%) up to statutory IRS limits.
 - **Outputs**: Portfolio balance at retirement, cumulative employer match contributions, total employee contributions, growth charts.
 
@@ -112,7 +112,7 @@
 - **Outputs**: FIRE number, years remaining until financial independence, LeanFIRE, Standard FIRE, and FatFIRE milestones.
 
 ### RMD Calculator (SECURE Act 2.0)
-- **URL**: https://financialcalculatorapp.com/retirement/rmd-calculator
+- **URL**: https://financialcalculatorapp.com/retirement/rmd-calculator-2026
 - **IRS Tables**: Incorporates IRS Uniform Lifetime Table III and Single Life Table updated for SECURE Act 2.0 age thresholds (age 73 for births 1951-1959, age 75 for births 1960+).
 - **Outputs**: Annual required minimum distribution amount, remaining balance projection.
 
@@ -120,11 +120,6 @@
 - **URL**: https://financialcalculatorapp.com/retirement/social-security
 - **Methodology**: Evaluates benefit scaling based on Primary Insurance Amount (PIA) from early claiming at age 62 (up to 30% reduction) to Full Retirement Age (67) and delayed retirement credits at age 70 (+8% per year).
 - **Outputs**: Monthly benefit estimates at ages 62, 67, and 70; breakeven age analysis.
-
-### Roth vs. Traditional IRA Comparison
-- **URL**: https://financialcalculatorapp.com/retirement/ira-comparison
-- **Methodology**: Compares upfront tax deductions (Traditional IRA) compounding with taxable distributions against post-tax contributions (Roth IRA) compounding 100% tax-free.
-- **Outputs**: Estimated wealth at retirement based on current tax bracket vs. projected retirement tax bracket.
 
 ### Retirement Planner
 - **URL**: https://financialcalculatorapp.com/retirement/planner
@@ -140,17 +135,13 @@
 ## 6. Finance, Investment & Valuation Engines
 
 ### Compound Interest Calculator
-- **URL**: https://financialcalculatorapp.com/finance/compound-interest
+- **URL**: https://financialcalculatorapp.com/finance/continuous-compounding-calculator
 - **Formula**: $A = P(1 + \frac{r}{n})^{nt} + PMT \times \frac{(1 + \frac{r}{n})^{nt} - 1}{\frac{r}{n}}$
 - **Inputs**: Initial principal, recurring monthly/annual deposits, annual interest rate, compounding frequency (daily, monthly, quarterly, semi-annually, annually), investment time horizon.
 - **Outputs**: Future value, total principal deposited, total compound interest earned.
 
-### Daily Compound Interest Calculator
-- **URL**: https://financialcalculatorapp.com/finance/daily-compound-interest
-- **Methodology**: Precision $n=365$ compounding model designed for High-Yield Savings Accounts (HYSA), Treasury Bills, and money market funds.
-
 ### CD Calculator & Ladder Simulator
-- **URL**: https://financialcalculatorapp.com/finance/cd-calculator
+- **URL**: https://financialcalculatorapp.com/finance/cd-early-withdrawal-penalty
 - **Capabilities**: Fixed-term Certificate of Deposit interest calculations, APY conversions, early withdrawal penalty modeling, and 5-tranche CD ladder structuring (rolling maturities to preserve liquidity while capturing higher yields).
 
 ### TVM (Time Value of Money) Calculator
@@ -182,10 +173,6 @@
 - **Methodology**: Simulates dividend cash flows and models Dividend Reinvestment Plans (DRIP), where cash dividends purchase additional shares that yield further dividends in subsequent quarters.
 - **Outputs**: Annual dividend income, share count growth, total portfolio value with and without DRIP.
 
-### Stock Return & CAGR Calculator
-- **URL**: https://financialcalculatorapp.com/finance/stock-return
-- **Formulas**: $CAGR = (\frac{\text{Ending Value}}{\text{Beginning Value}})^{\frac{1}{t}} - 1$; Total Return = $\frac{\text{Ending Value} - \text{Beginning Value} + \text{Dividends}}{\text{Beginning Value}} \times 100$.
-
 ### Savings Goal Calculator
 - **URL**: https://financialcalculatorapp.com/finance/savings-goal
 - **Methodology**: Reverse annuity formula computing the required monthly deposit ($PMT$) to accumulate a target future sum given an interest rate and timeline.
@@ -198,11 +185,6 @@
 - **URL**: https://financialcalculatorapp.com/finance/net-worth
 - **Structure**: Personal balance sheet calculating Net Worth = Total Assets (cash, investments, real estate, personal property) - Total Liabilities (mortgages, auto loans, student loans, credit cards).
 
-### Investment Fee Impact Calculator
-- **URL**: https://financialcalculatorapp.com/finance/fee-impact
-- **Methodology**: Compares two investment trajectories with identical gross returns but different expense ratios (e.g., 0.03% low-cost index fund vs. 1.00% actively managed fund / advisor fee).
-- **Outputs**: Total dollar drag lost to fees and lost compound earnings over 10 to 40 years.
-
 ### Inflation Calculator
 - **URL**: https://financialcalculatorapp.com/finance/inflation
 - **Formulas**: Uses historical Consumer Price Index (CPI) datasets to compute historical dollar deflation and projects future purchasing power decay under user-specified inflation rates.
@@ -211,27 +193,17 @@
 - **URL**: https://financialcalculatorapp.com/finance/roi
 - **Formulas**: Simple ROI = $\frac{\text{Net Profit}}{\text{Cost of Investment}} \times 100$; Annualized ROI taking into account investment duration.
 
-### CAPM (Capital Asset Pricing Model) Calculator
-- **URL**: https://financialcalculatorapp.com/finance/capm
-- **Formula**: $E(R_i) = R_f + \beta_i [E(R_m) - R_f]$
-- **Inputs**: Risk-free rate ($R_f$), stock beta ($\beta$), expected market return ($E(R_m)$).
-- **Outputs**: Required rate of return and equity risk premium.
-
 ### College Savings (529) Calculator
 - **URL**: https://financialcalculatorapp.com/finance/college-savings
 - **Inputs**: Child's current age, college entry age, projected 4-year tuition, college tuition inflation rate, current 529 savings, monthly deposits.
 - **Outputs**: Projected tuition shortfall or surplus, required monthly contribution.
-
-### Crypto DCA (Dollar-Cost Averaging) Calculator
-- **URL**: https://financialcalculatorapp.com/finance/crypto-dca
-- **Methodology**: Models historical or simulated recurring purchases of digital assets (Bitcoin, Ethereum) smoothing volatility across market cycles.
 
 ---
 
 ## 7. Comparative Decision Engines
 
 ### Debt Snowball vs. Debt Avalanche Calculator
-- **URL**: https://financialcalculatorapp.com/compare/snowball-vs-avalanche
+- **URL**: https://financialcalculatorapp.com/loan/debt-payoff
 - **Methodology**: Evaluates multiple debt accounts under both payoff methodologies:
   - **Snowball**: Debts ordered from smallest balance to largest balance to deliver quick psychological wins.
   - **Avalanche**: Debts ordered from highest APR to lowest APR to minimize total interest paid.
@@ -244,7 +216,3 @@
 ### Roth vs. Traditional IRA Decision Guide
 - **URL**: https://financialcalculatorapp.com/compare/roth-vs-traditional-ira
 - **Methodology**: Decision matrix analyzing marginal tax bracket differentials between working years and distribution years, factoring modified adjusted gross income (MAGI) phaseout limits.
-
-### APR vs. Nominal Interest Rate Analysis
-- **URL**: https://financialcalculatorapp.com/compare/apr-vs-nominal
-- **Methodology**: Demonstrates why Annual Percentage Rate (APR) exceeds the nominal interest rate on loans with upfront points, application fees, and monthly compounding.

@@ -85,54 +85,6 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Nutzen Sie unseren <a href="/de/loan/apr/">Effektivzins-Rechner</a>, um die tatsächlichen Kosten Ihres nächsten Kredits zu prüfen!</p>
 `
     },
-    ja: {
-      title: "実質年率（APR）とは？表面金利との違いと借入総コストの算出",
-      description: "表面利率と実質年率（APR）の違いを理解し、事務手数料や保証料が実際の借入金利に与える影響を正しく把握しましょう。",
-      content: `
-<p>住宅ローンやマイカーローン、カードローンを検討する際、広告には<strong>「表面金利（名義金利）」</strong>と<strong>「実質年率（APR）」</strong>の2つの金利が表記されます。</p>
-<p>この2つの違いを理解することは、余計な利息負担を避けるための重要な基礎知識です。</p>
-<h2>表面金利（名義金利）とは？</h2>
-<p>表面金利とは、借入元金に対して課される基本金利のことです。金融機関はこの割合に基づいて毎月の利息額を算出します。例えば3,000万円の住宅ローンで年利1.5%の場合、1ヶ月目の利息はこの1.5%を元に直接計算されます。</p>
-<p>しかし、表面金利には<strong>諸費用や事務手数料は一切含まれていません</strong>。</p>
-<h2>実質年率（APR）とは？</h2>
-<p>実質年率（APR: Annual Percentage Rate）とは、借入にかかる<strong>すべての年間総合コストをパーセンテージで表した指標</strong>です。名義金利だけでなく、契約時に必要な各種手数料や保証料を含めて計算されます。</p>
-<p>代表的な諸費用には以下があります：</p>
-<ul>
-  <li>融資事務手数料</li>
-  <li>保証会社への保証料</li>
-  <li>抵当権設定費用や印紙税</li>
-  <li>団信（団体信用生命保険）特約料</li>
-</ul>
-<p>これらの費用が上乗せされるため、<strong>実質年率はほぼ必ず表面金利よりも高くなります</strong>。</p>
-<h2>実質年率の算出ロジック</h2>
-<p>実質年率は、毎月の返済額と「実際に手元に入った金額（元金から初期費用を引いた額）」を比較し、真の利回りを逆算して求めます。</p>
-<p>当サイトの <a href="/ja/loan/apr/">実質年率（APR）計算機</a> を使って、ローンの本当のコストをシミュレーションしてみましょう！</p>
-`
-    },
-    fr: {
-      title: "Comprendre le TAEG : Taux Nominal vs. Taux Effectif Global",
-      description: "Découvrez en quoi le Taux Annuel Effectif Global (TAEG) diffère du taux d'intérêt de base et pourquoi les frais annexes reflètent le coût réel de votre crédit.",
-      content: `
-<p>Lors de la souscription d'un crédit immobilier, d'un prêt auto ou d'un crédit à la consommation, deux taux sont obligatoirement présentés : le <strong>Taux Nominal (taux débiteur)</strong> et le <strong>TAEG (Taux Annuel Effectif Global)</strong>.</p>
-<p>Comprendre la nuance entre ces deux chiffres est essentiel pour comparer objectivement les offres bancaires.</p>
-<h2>Qu'est-ce que le Taux Nominal ?</h2>
-<p>Le taux nominal est le taux brut appliqué directement sur le capital emprunté pour calculer les intérêts mensuels. Par exemple, sur un emprunt de 200 000 € à 3,5 % nominal, la banque calcule vos intérêts initiaux uniquement à partir de ces 3,5 % annuels.</p>
-<p>Ce taux <strong>n'intègre aucun frais annexe ni assurance obligatoire</strong>.</p>
-<h2>Qu'est-ce que le TAEG ?</h2>
-<p>Le TAEG représente le <strong>coût total annuel de l'emprunt</strong>, exprimé en pourcentage. Il intègre le taux nominal ainsi que tous les frais obligatoires exigés pour l'obtention du prêt.</p>
-<p>Parmi ces frais figurent :</p>
-<ul>
-  <li>Les frais de dossier bancaire</li>
-  <li>L'assurance emprunteur obligatoire (décès, invalidité)</li>
-  <li>Les frais de garantie (cautionnement, hypothèque)</li>
-  <li>Les frais d'ouverture de compte obligatoire</li>
-</ul>
-<p>Puisque ces éléments sont comptabilisés, <strong>le TAEG est systématiquement supérieur au taux nominal</strong>.</p>
-<h2>Comment est calculé le TAEG ?</h2>
-<p>Le calcul compare l'échéance mensuelle globale au montant net réellement perçu après déduction des frais initiaux, afin de déterminer le rendement actuariel réel.</p>
-<p>Testez dès maintenant notre <a href="/fr/loan/apr/">Calculateur de TAEG</a> pour obtenir le coût exact de votre futur crédit !</p>
-`
-    },
     pt: {
       title: "Entendendo o CET e APR: Taxa Nominal vs. Taxa Efetiva de Juros",
       description: "Saiba como o Custo Efetivo Total (CET / APR) difere da taxa de juros nominal e por que as tarifas e seguros revelam o custo real do seu financiamento.",
@@ -265,76 +217,6 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Nutzen Sie unseren interaktiven <a href="/de/loan/debt-payoff/">Schuldentilgungs-Rechner</a>, um beide Wege direkt mit Ihren eigenen Zahlen zu vergleichen!</p>
 `
     },
-    ja: {
-      title: "借金返済の二大戦略：スノーボール方式 vs. アバランチ方式の徹底比較",
-      description: "心理的達成感を重視する「スノーボール方式」と、支払利息を最小限に抑える「アバランチ方式」の違いを解説します。",
-      content: `
-<p>リボ払い、マイカーローン、消費者金融など複数の債務を抱えている場合、早期完済を目指す上で知っておくべき2つの代表的戦略が<strong>「スノーボール方式（雪だるま式）」</strong>と<strong>「アバランチ方式（雪崩式）」</strong>です。</p>
-<p>両戦略ともに、すべての借入に対して毎月の最低返済額を維持しつつ、余剰資金を特定の「ターゲット」に集中投下する手法ですが、その優先順位の付け方が異なります。</p>
-<h2>スノーボール方式（残高が小さい順）</h2>
-<p>スノーボール方式では、金利の高低にかかわらず<strong>借入残高の小ささ</strong>を最優先します：</p>
-<ol>
-  <li>すべての負債を残高の少ない順に並べ替えます。</li>
-  <li>余剰資金をすべて<strong>最も残高が少ない借入の返済</strong>に充てます。</li>
-  <li>完済したら、その返済枠を次の残高の借入へ雪だるま式に上乗せしていきます。</li>
-</ol>
-<h3>メリット</h3>
-<ul>
-  <li><strong>心理的モチベーション：</strong> 早い段階で「完済」という成功体験が得られ、返済の継続が容易になります。</li>
-  <li><strong>管理の単純化：</strong> 返済先口座の数が迅速に減少し、管理の煩わしさが軽減します。</li>
-</ul>
-<h2>アバランチ方式（金利が高い順）</h2>
-<p>アバランチ方式は、純粋に<strong>金利（実質年率）の高さ</strong>に着目します：</p>
-<ol>
-  <li>すべての負債を金利が高い順に並べ替えます。</li>
-  <li>余剰資金を<strong>最も金利負担が重い借入</strong>に全額集中させます。</li>
-  <li>完済後、浮いた資金を次に金利の高い負債へ繰り越します。</li>
-</ol>
-<h3>メリット</h3>
-<ul>
-  <li><strong>数学的な最適解：</strong> 高金利の元金を最優先で削減するため、総支払利息を最も少なく抑えられます。</li>
-  <li><strong>完済期間の短縮：</strong> 無駄な利息に消えるお金が減る分、元金の減りが早くなります。</li>
-</ul>
-<h2>どちらを選ぶべきか？</h2>
-<p>数字上はアバランチ方式が常に勝利します。しかし、何ヶ月も成果が見えないと挫折しやすい性格の方には、目に見える進捗が得られるスノーボール方式が適しています。</p>
-<p>当サイトの <a href="/ja/loan/debt-payoff/">借金返済シミュレーター</a> で、自分にとって最適なプランを試算してみましょう！</p>
-`
-    },
-    fr: {
-      title: "Remboursement de dettes : Boule de Neige vs. Avalanche, quelle méthode choisir ?",
-      description: "Comparatif complet entre la méthode de la Boule de Neige (victoires rapides) et la méthode Avalanche (économie maximale d'intérêts).",
-      content: `
-<p>Lorsque vous cumulez plusieurs emprunts — crédits renouvelables, prêt automobile ou crédit personnel —, deux méthodes de remboursement font référence : la méthode de la <strong>Boule de Neige</strong> et la méthode de l'<strong>Avalanche</strong>.</p>
-<p>Dans les deux cas, vous assurez les mensualités minimales sur chaque crédit, et consacrez la totalité de votre épargne résiduelle à un emprunt cible unique.</p>
-<h2>La Méthode Boule de Neige</h2>
-<p>Cette approche classe vos dettes en fonction du <strong>montant du capital restant dû</strong>, du plus petit au plus grand :</p>
-<ol>
-  <li>Listez vos emprunts du solde le plus faible au plus élevé.</li>
-  <li>Affectez toute votre capacité de remboursement supplémentaire au <strong>plus petit solde en priorité</strong>.</li>
-  <li>Une fois remboursé, reportez la totalité de la mensualité libérée sur la dette suivante.</li>
-</ol>
-<h3>Pourquoi elle séduit</h3>
-<ul>
-  <li><strong>Motivation psychologique :</strong> Voir disparaître rapidement une première ligne de crédit renforce l'engagement.</li>
-  <li><strong>Simplification :</strong> Moins de prélèvements bancaires mensuels à suivre.</li>
-</ul>
-<h2>La Méthode Avalanche</h2>
-<p>La méthode Avalanche cible exclusivement le <strong>taux d'intérêt (TAEG)</strong> :</p>
-<ol>
-  <li>Classez vos emprunts du taux le plus élevé au plus bas.</li>
-  <li>Remboursez en priorité absolue <strong>le prêt qui vous coûte le plus cher en intérêts</strong>.</li>
-  <li>Basculez ensuite la force de frappe financière sur le taux immédiatement inférieur.</li>
-</ol>
-<h3>Ses atouts majeurs</h3>
-<ul>
-  <li><strong>Efficacité financière pure :</strong> En étouffant les taux usuraires en premier, vous réduisez le coût global du crédit au minimum.</li>
-  <li><strong>Désendettement accéléré :</strong> Chaque euro supplémentaire amortit directement le capital le plus coûteux.</li>
-</ul>
-<h2>Laquelle est faite pour vous ?</h2>
-<p>Sur le plan comptable, l'Avalanche bat la Boule de Neige à tous les coups. Mais la finance personnelle est avant tout comportementale : si vous avez besoin de victoires rapides pour garder le cap, la Boule de Neige est idéale. Si vous voulez économiser le plus d'argent possible, foncez sur l'Avalanche.</p>
-<p>Calculez vos gains avec notre <a href="/fr/loan/debt-payoff/">Calculateur Boule de Neige vs. Avalanche</a> !</p>
-`
-    },
     pt: {
       title: "Método Bola de Neve vs. Avalanche: Qual a melhor estratégia para quitar dívidas?",
       description: "Compare o impacto motivacional do método Bola de Neve com a economia financeira de juros do método Avalanche.",
@@ -400,7 +282,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
   <li><strong>Current Rate < Future Rate:</strong> Roth wins. You pay low taxes now and enjoy tax-free withdrawals later.</li>
   <li><strong>Current Rate = Future Rate:</strong> Mathematically identical, though Roth offers perks like no Required Minimum Distributions (RMDs).</li>
 </ul>
-<p>Run your personalized tax projections with our <a href="/retirement/ira-comparison/">Roth vs Traditional IRA Calculator</a>!</p>
+<p>Run your personalized tax projections with our <a href="/compare/roth-vs-traditional-ira/">Roth vs Traditional IRA Calculator</a>!</p>
 `
     },
     es: {
@@ -429,7 +311,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
   <li><strong>Tipo Actual > Tipo Futuro:</strong> Conviene el modelo Tradicional para ahorrar hoy en el tramo más caro.</li>
   <li><strong>Tipo Actual < Tipo Futuro:</strong> Conviene el modelo tipo Roth para evitar una carga tributaria mayor en el futuro.</li>
 </ul>
-<p>¡Proyecta tu pensión neta con nuestra <a href="/es/retirement/ira-comparison/">Calculadora de Comparación Fiscal de Jubilación</a>!</p>
+<p>¡Proyecta tu pensión neta con nuestra <a href="/es/compare/roth-vs-traditional-ira/">Calculadora de Comparación Fiscal de Jubilación</a>!</p>
 `
     },
     de: {
@@ -451,46 +333,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
   <li><strong>Vorteil:</strong> Sämtliche Kursgewinne und Dividenden wachsen über Jahrzehnte ohne steuerliche Einbußen heran.</li>
 </ul>
 <p><strong>Ideal für:</strong> Jüngere Sparer und Berufseinsteiger in niedrigeren Steuerklassen.</p>
-<p>Prüfen Sie Ihre persönliche Steuerersparnis mit unserem <a href="/de/retirement/ira-comparison/">Vorsorge-Steuer-Rechner</a>!</p>
-`
-    },
-    ja: {
-      title: "確定拠出年金と非課税制度の比較：所得控除 vs. 運用益非課税どちらが得か？",
-      description: "掛金の所得控除による現時点での節税と、将来の運用益・受取時非課税のどちらが有利かを徹底検証します。",
-      content: `
-<p>老後資金の形成にあたり、多くの投資家が直面するのが<strong>「今すぐ所得控除で節税するか、将来の受取時に非課税にするか」</strong>という選択です。</p>
-<p>これは税制優遇を活用した資産形成において最も重要な分岐点です。</p>
-<h2>1. 掛金が全額所得控除になる仕組み（伝統的年金型）</h2>
-<p>拠出した掛金がその年の課税所得から差し引かれます。</p>
-<ul>
-  <li><strong>メリット：</strong> 今年の所得税・住民税が直接軽減されます。</li>
-  <li><strong>受取時：</strong> 運用期間中は非課税で増えますが、老後の受取時に課税対象（退職所得または公的年金等控除の枠内）となります。</li>
-</ul>
-<p><strong>向いている人：</strong> 現在の年収が高く、高い所得税率が適用されている現役世代。</p>
-<h2>2. 運用益が完全非課税になる仕組み（NISA・Roth型）</h2>
-<p>手取り（課税済み資金）から投資を行い、将来の利益に税金がかからない設計です。</p>
-<ul>
-  <li><strong>メリット：</strong> 何十年もの間に生まれた複利運用益・配当金が<strong>100%非課税</strong>で手に入ります。</li>
-</ul>
-<p><strong>向いている人：</strong> 20代〜30代の若年層や、現在の税率が低めで長期の運用期間を確保できる方。</p>
-<p>当サイトの <a href="/ja/retirement/ira-comparison/">老後資金・年金税制比較計算機</a> でシミュレーションしてみましょう！</p>
-`
-    },
-    fr: {
-      title: "Épargne Retraite : Déduction fiscale immédiate ou exonération à la sortie ?",
-      description: "Comparez l'avantage d'une déduction d'impôt immédiate (type PER) avec une sortie en capital totalement défiscalisée.",
-      content: `
-<p>Pour préparer sa retraite, une question fiscale majeure s'impose : <strong>faut-il réduire ses impôts tout de suite ou bénéficier d'une rente exonérée plus tard ?</strong></p>
-<h2>1. L'avantage fiscal à l'entrée (Déduction du revenu imposable)</h2>
-<p>Les versements effectués réduisent directement votre assiette imposable sur le revenu de l'année.</p>
-<ul>
-  <li><strong>Fonctionnement :</strong> Une économie d'impôt immédiate proportionnelle à votre tranche marginale d'imposition (TMI).</li>
-  <li><strong>À la sortie :</strong> Le capital ou la rente est soumis à l'impôt au moment de la retraite.</li>
-</ul>
-<p><strong>Recommandé pour :</strong> Les contribuables fortement imposés (TMI à 30%, 41% ou 45%).</p>
-<h2>2. L'exonération totale des plus-values à la sortie</h2>
-<p>Vous investissez des sommes déjà fiscalisées, mais profitez d'une exonération d'impôt sur les plus-values au moment du rachat.</p>
-<p>Comparez vos gains nets avec notre <a href="/fr/retirement/ira-comparison/">Calculateur Fiscal Épargne Retraite</a> !</p>
+<p>Prüfen Sie Ihre persönliche Steuerersparnis mit unserem <a href="/de/compare/roth-vs-traditional-ira/">Vorsorge-Steuer-Rechner</a>!</p>
 `
     },
     pt: {
@@ -499,7 +342,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
       content: `
 <p>Ao planejar a previdência privada, a dúvida crucial é: <strong>escolher dedução tributária agora ou isenção sobre o principal lá na frente?</strong></p>
 <p>A escolha depende da sua declaração do Imposto de Renda (Completa ou Simplificada) e da sua faixa de renda atual versus futura.</p>
-<p>Calcule o saldo líquido com a nossa <a href="/pt/retirement/ira-comparison/">Calculadora Tributária de Aposentadoria</a>!</p>
+<p>Calcule o saldo líquido com a nossa <a href="/pt/compare/roth-vs-traditional-ira/">Calculadora Tributária de Aposentadoria</a>!</p>
 `
     },
   },
@@ -533,7 +376,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 </ol>
 
 <h2>Run Your Numbers with Our Mortgage Tools</h2>
-<p>To see your exact monthly PITI breakdown and calculate the month your PMI drops off, use our interactive <a href="/loan/mortgage/">Mortgage Calculator</a> and check your borrowing power with the <a href="/loan/home-affordability/">Home Affordability Calculator</a>.</p>
+<p>To see your exact monthly PITI breakdown and calculate the month your PMI drops off, use our interactive <a href="/loan/biweekly-mortgage-payoff/">Mortgage Calculator</a> and check your borrowing power with the <a href="/loan/home-affordability/">Home Affordability Calculator</a>.</p>
 `
     },
     es: {
@@ -551,7 +394,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
   <li><strong>Petición formal (80% LTV):</strong> Puedes solicitar la eliminación tan pronto amortices el 20% del valor de la vivienda.</li>
   <li><strong>Nueva tasación:</strong> Si el mercado inmobiliario ha subido y tu vivienda vale más, una nueva tasación puede certificar que ya cuentas con más del 20% de patrimonio neto.</li>
 </ul>
-<p>¡Consulta las cuotas exactas y el ahorro en nuestra <a href="/es/loan/mortgage/">Calculadora de Hipotecas</a>!</p>
+<p>¡Consulta las cuotas exactas y el ahorro en nuestra <a href="/es/loan/biweekly-mortgage-payoff/">Calculadora de Hipotecas</a>!</p>
 `
     },
     de: {
@@ -563,29 +406,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Sie schützt die finanzierende Bank vor Mietausfall oder Zahlungsunfähigkeit des Darlehensnehmers.</p>
 <h2>2. Höhe der Kosten</h2>
 <p>Je nach Beleihungsauslauf betragen die Aufschläge 0,5 % bis 1,5 % der Darlehenssumme pro Jahr.</p>
-<p>Prüfen Sie Ihre Konditionen mit unserem <a href="/de/loan/mortgage/">Baufinanzierungs-Rechner</a>!</p>
-`
-    },
-    ja: {
-      title: "住宅ローンの保証料・保険料とは？自己資金割合と総支払額への影響",
-      description: "頭金が少ない場合に発生する住宅ローン保証料の仕組みと、繰り上げ返済による負担軽減策を分かりやすく解説します。",
-      content: `
-<p>頭金（自己資金）が物件価格の20%未満の場合、住宅ローンには追加の<strong>保証料や保険料（PMI相当）</strong>が上乗せされるのが一般的です。</p>
-<h2>1. 保証料の役割</h2>
-<p>保証料は借入人ではなく、万が一の債務不履行時に金融機関を保護するための費用です。</p>
-<h2>2. 負担を減らすには</h2>
-<p>繰り上げ返済によって元金を減らし、担保評価額に対する借入比率を下げることで、保証料の戻しや金利優遇を得られるケースがあります。</p>
-<p>当サイトの <a href="/ja/loan/mortgage/">住宅ローン返済計算機</a> で最適な頭金プランを比較してください！</p>
-`
-    },
-    fr: {
-      title: "Assurance Emprunteur et Prêt Immobilier : Coût et démarches de résiliation",
-      description: "Comprendre le coût de l'assurance de prêt immobilier et les conditions pour réduire ou renégocier vos mensualités.",
-      content: `
-<p>Lors d'un achat immobilier avec un apport personnel faible, l'assurance de prêt représente une part majeure de votre mensualité globale.</p>
-<h2>1. Rôle de l'assurance</h2>
-<p>Elle garantit à l'établissement bancaire le remboursement du capital restant dû en cas d'aléa de la vie.</p>
-<p>Faites vos calculs avec notre <a href="/fr/loan/mortgage/">Calculateur de Prêt Immobilier</a> !</p>
+<p>Prüfen Sie Ihre Konditionen mit unserem <a href="/de/loan/biweekly-mortgage-payoff/">Baufinanzierungs-Rechner</a>!</p>
 `
     },
     pt: {
@@ -593,7 +414,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
       description: "Entenda a cobrança do seguro obrigatório (MIP/DFI) e como o valor da entrada reduz o custo total do imóvel.",
       content: `
 <p>Ao financiar um imóvel com entrada inferior a 20%, o valor das apólices e taxas adicionais encarece a parcela mensal.</p>
-<p>Faça a simulação completa na nossa <a href="/pt/loan/mortgage/">Calculadora de Financiamento Imobiliário</a>!</p>
+<p>Faça a simulação completa na nossa <a href="/pt/loan/biweekly-mortgage-payoff/">Calculadora de Financiamento Imobiliário</a>!</p>
 `
     },
   },
@@ -640,22 +461,6 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Prüfen Sie Ihre Raten in unserem <a href="/de/loan/student-loan/">Studienkredit-Rechner</a>!</p>
 `
     },
-    ja: {
-      title: "所得連動型奨学金・教育ローンの返済プラン：負担軽減と免除の仕組み",
-      description: "卒業後の収入水準に合わせて月々の返済額が変動する所得連動返済方式のメリットと計算方法を解説します。",
-      content: `
-<p>所得連動型返済方式は、新社会人の生活を圧迫しないよう、手取り収入から最低生活費を控除した可処分所得に応じて月々の返済額を決定する仕組みです。</p>
-<p>無理のない返済スケジュールを当サイトの <a href="/ja/loan/student-loan/">奨学金返済計算機</a> でシミュレーションしてください。</p>
-`
-    },
-    fr: {
-      title: "Remboursement des Prêts Étudiants proportionnel aux revenus",
-      description: "Comprendre les dispositifs de modulation des mensualités de crédit étudiant selon votre salaire de début de carrière.",
-      content: `
-<p>Les plans de remboursement liés aux revenus ajustent automatiquement les échéances mensuelles au salaire net réellement perçu.</p>
-<p>Estimez vos mensualités sur notre <a href="/fr/loan/student-loan/">Calculateur de Prêt Étudiant</a> !</p>
-`
-    },
     pt: {
       title: "Financiamento Estudantil com parcelas proporcionais à renda",
       description: "Entenda como funcionam os modelos de amortização vinculados ao salário dos recém-formados.",
@@ -674,7 +479,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 
 <p>Se você está começando a usar a HP 12C pela primeira vez ou precisa revisar os cálculos para uma prova ou simulação de financiamento, este guia traz tudo o que você precisa saber com exemplos práticos resolvidos passo a passo.</p>
 
-<p>Você pode testar todos os exemplos deste tutorial diretamente no nosso <a href="/pt/emulators/hp-12c/">Emulador da Calculadora HP 12C Online</a>, 100% grátis no seu navegador com suporte ao teclado físico do computador.</p>
+<p>Você pode testar todos os exemplos deste tutorial diretamente no nosso <a href="/pt/emulators/hp-12c-rpn-online/">Emulador da Calculadora HP 12C Online</a>, 100% grátis no seu navegador com suporte ao teclado físico do computador.</p>
 
 <h2>1. Por que a HP 12C Não Tem Tecla de Igual (=)? A Lógica RPN</h2>
 <p>A primeira grande surpresa de quem pega uma HP 12C pela primeira vez é a ausência da tecla de igual (<strong>=</strong>) e de parênteses.</p>
@@ -789,7 +594,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>O <strong>Pr Error</strong> significa <em>Programming Error</em>. Ocorre quando a tecla <code>f P/R</code> foi acionada sem querer, travando a máquina no modo de programação. Para destravar imediatamente, pressione qualquer tecla (como <code>CLX</code> ou <code>f P/R</code>). Se a calculadora física travar de vez, retire as pilhas ou segure a tecla <code>-</code> e aperte <code>ON</code> para efetuar o reset de fábrica.</p>
 
 <h2>5. Experimente Gratuitamente no Navegador</h2>
-<p>Você não precisa gastar centenas de reais nem arriscar baixar emuladores com vírus no computador. Acesse a nossa <a href="/pt/emulators/hp-12c/">Calculadora HP 12C Online Grátis</a> e faça suas simulações agora mesmo com cronograma de amortização automático e total privacidade!</p>
+<p>Você não precisa gastar centenas de reais nem arriscar baixar emuladores com vírus no computador. Acesse a nossa <a href="/pt/emulators/hp-12c-rpn-online/">Calculadora HP 12C Online Grátis</a> e faça suas simulações agora mesmo com cronograma de amortização automático e total privacidade!</p>
 `
     },
     en: {
@@ -798,7 +603,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
       content: `
 <p>The <strong>HP 12C financial calculator</strong> is the gold standard for investment bankers, real estate appraisers, and students preparing for the CFA or CFP examinations. First introduced by Hewlett-Packard in 1981, its legendary durability, mathematical precision, and Reverse Polish Notation (RPN) make it a fixture on trading desks worldwide.</p>
 
-<p>You can practice all the tutorials below directly on our free interactive <a href="/emulators/hp-12c/">HP 12C Calculator Online Emulator</a> with full computer keyboard support.</p>
+<p>You can practice all the tutorials below directly on our free interactive <a href="/emulators/hp-12c-rpn-online/">HP 12C Calculator Online Emulator</a> with full computer keyboard support.</p>
 
 <h2>1. Why Doesn't the HP 12C Have an Equals (=) Key? RPN Explained</h2>
 <p>Traditional algebraic calculators evaluate formulas as entered (e.g., <code>2 + 3 =</code>). The HP 12C uses <strong>Reverse Polish Notation (RPN)</strong>, which evaluates calculations using an automatic 4-level memory stack (X, Y, Z, and T registers).</p>
@@ -858,7 +663,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h3>How to Fix "Pr Error"</h3>
 <p><strong>Pr Error</strong> indicates a Programming Error, typically triggered when <code>f P/R</code> was pressed accidentally. Press any key like <code>CLX</code> or <code>f P/R</code> to return to normal calculation mode immediately.</p>
 
-<p>Experience the authentic HP 12C right in your browser with our <a href="/emulators/hp-12c/">Free Online HP 12C Calculator Emulator</a>!</p>
+<p>Experience the authentic HP 12C right in your browser with our <a href="/emulators/hp-12c-rpn-online/">Free Online HP 12C Calculator Emulator</a>!</p>
 `
     }
   },
@@ -1013,10 +818,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Test It Online Without Buying Hardware</h2>
 <p>Want to practice changing P/Y and testing TVM keystrokes without risking exam errors?</p>
 <ul>
-  <li>Practice on our authentic <a href="/emulators/ti-ba-ii-plus/">TI BA II Plus Online Simulator</a> with real-time worksheet synchronization.</li>
+  <li>Practice on our authentic <a href="/emulators/ti-ba-ii-plus-cfa-online/">TI BA II Plus Online Simulator</a> with real-time worksheet synchronization.</li>
   <li>Run instant multi-variable scenarios on our <a href="/finance/tvm/">TVM Calculator</a>.</li>
   <li>Compare loan options on our <a href="/loan/calculator/">Loan Payment Calculator</a> with complete amortization breakdowns.</li>
-  <li>If you prefer RPN keystrokes, try our free <a href="/emulators/hp-12c/">HP 12C Calculator Emulator</a>.</li>
+  <li>If you prefer RPN keystrokes, try our free <a href="/emulators/hp-12c-rpn-online/">HP 12C Calculator Emulator</a>.</li>
   <li>Auditing Certificate of Deposit yields? Read our <a href="/blog/cd-monthly-interest-calculator-apy-vs-rate-math/">CD Monthly Interest Calculator &amp; APY Math Guide</a> to see how <code>C/Y = 365</code> vs. <code>12</code> changes APY-to-nominal conversions.</li>
 </ul>
 `
@@ -1115,10 +920,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Prueba tus cálculos online gratis</h2>
 <p>¿Quieres practicar cambios de P/Y y funciones de TVM sin depender de un dispositivo físico?</p>
 <ul>
-  <li>Prueba nuestro <a href="/es/emulators/ti-ba-ii-plus/">Simulador TI BA II Plus Online</a> con sincronización en tiempo real.</li>
+  <li>Prueba nuestro <a href="/es/emulators/ti-ba-ii-plus-cfa-online/">Simulador TI BA II Plus Online</a> con sincronización en tiempo real.</li>
   <li>Resuelve incógnitas de capital y ahorro con la <a href="/es/finance/tvm/">Calculadora TVM (Valor del Dinero en el Tiempo)</a>.</li>
   <li>Calcula cuotas y amortizaciones completas con la <a href="/es/loan/calculator/">Calculadora de Préstamos</a>.</li>
-  <li>Si prefieres el sistema RPN, utiliza nuestro <a href="/es/emulators/hp-12c/">Emulador Virtual HP 12C</a>.</li>
+  <li>Si prefieres el sistema RPN, utiliza nuestro <a href="/es/emulators/hp-12c-rpn-online/">Emulador Virtual HP 12C</a>.</li>
 </ul>
 `
     },
@@ -1216,178 +1021,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Finanzrechner kostenlos im Browser testen</h2>
 <p>Möchten Sie TVM-Berechnungen und Tastenfolgen ohne teure Hardware üben?</p>
 <ul>
-  <li>Nutzen Sie unseren originalgetreuen <a href="/de/emulators/ti-ba-ii-plus/">Online TI BA II Plus Simulator</a> mit Live-Worksheet-Abgleich.</li>
+  <li>Nutzen Sie unseren originalgetreuen <a href="/de/emulators/ti-ba-ii-plus-cfa-online/">Online TI BA II Plus Simulator</a> mit Live-Worksheet-Abgleich.</li>
   <li>Lösen Sie Zins- und Sparpläne mit unserem <a href="/de/finance/tvm/">TVM-Rechner (Zeitwert des Geldes)</a>.</li>
   <li>Erstellen Sie vollständige Tilgungspläne mit dem <a href="/de/loan/calculator/">Kreditrechner</a>.</li>
-  <li>Für RPN-Liebhaber steht unser <a href="/de/emulators/hp-12c/">Kostenloser HP 12C Simulator</a> bereit.</li>
-</ul>
-`
-    },
-    ja: {
-      title: "金融電卓の「P/Y」とは？意味と設定方法（TI BA II Plus対応）",
-      description: "TI BA II Plusなどの金融電卓にある「P/Y（年間支払回数）」と「C/Y（年間複利回数）」の意味、正しい設定手順、試験や実務で頻発する計算ミスの防ぎ方を徹底解説。",
-      content: `
-<p><strong>Texas Instruments TI BA II Plus</strong>、<strong>TI BA II Plus Professional</strong>、または<strong>HP 10bII+</strong>などの金融電卓を使用する際、必ず遭遇するのが<strong>「P/Y」</strong>という設定項目です。</p>
-<p>CFA（米国証券アナリスト）受験生、ファイナンス専攻の大学生、不動産投資家にとって、<strong>P/Yの設定不一致は金融電卓で最も多い誤答原因</strong>となっています。この設定を誤ると、時間価値（TVM）や元利均等返済の計算がすべて狂ってしまいます。</p>
-<p>ここでは、P/Yの意味、C/Yとの関連性、設定変更のキー操作手順、そして試験で失敗しないためのベストプラクティスを分かりやすく解説します。</p>
-
-<h2>P/Y（Payments per Year）とは？</h2>
-<p><strong>P/Y</strong>とは、<strong>「年間支払回数（Payments per Year）」</strong>の略称です。1年間（12ヶ月）の間にキャッシュフローの支払いや受け取りが何回発生するかを計算機に指示します。</p>
-<ul>
-  <li><strong>P/Y = 12:</strong> 毎月払い（住宅ローン、自動車ローン、クレジットカード返済の標準）。</li>
-  <li><strong>P/Y = 1:</strong> 年1回払い（一括投資、年金積立、大学講義の年次計算問題）。</li>
-  <li><strong>P/Y = 2:</strong> 半年ごと払い（米国債や事業債の利払い）。</li>
-  <li><strong>P/Y = 4:</strong> 四半期ごと払い（配当金受取など）。</li>
-  <li><strong>P/Y = 26 または 52:</strong> 隔週払い・週払い。</li>
-</ul>
-<p>年利率を<strong>［I/Y］</strong>に入力すると、電卓内部でその数値を<strong>P/Y</strong>の値で自動的に割り算し、1期あたりの実質適用金利を算出します。</p>
-
-<h2>C/Y（年間複利回数）との違い</h2>
-<p>P/Yと常にセットになっているのが<strong>C/Y（Compounding Periods per Year: 年間複利計算回数）</strong>です。</p>
-<ul>
-  <li><strong>P/Y:</strong> あなたが「支払う（または受け取る）頻度」。</li>
-  <li><strong>C/Y:</strong> 金融機関が「利息を計算して元本に組み入れる（複利化する）頻度」。</li>
-</ul>
-<p>日米の一般的な個人ローンでは、毎月返済かつ毎月複利となるため<strong>P/Y = 12、C/Y = 12</strong>に設定します。TI BA II Plusでは、P/Yに数値を入力して［ENTER］を押すと、<strong>C/Yも自動的に同じ数値に更新</strong>されます。</p>
-
-<h2>最も危険な落とし穴：初期設定（デフォルト）の罠</h2>
-<p>金融電卓を新品で購入した直後や、電池交換、リセット操作を行った直後は、<strong>自動的に「P/Y = 12、C/Y = 12」に設定</strong>されます。</p>
-<h3>よくある失敗例：</h3>
-<p>問題：<em>「現在500万円を年利8%（年1回複利）で5年間運用した場合の将来価値（FV）はいくらか？」</em></p>
-<p>入力手順：</p>
-<ul>
-  <li><code>N = 5</code>（5年間）</li>
-  <li><code>I/Y = 8</code>（年利8%）</li>
-  <li><code>PV = -5000000</code>（現在価値）</li>
-  <li><code>PMT = 0</code></li>
-  <li><code>FV</code>を計算（CPT FV）</li>
-</ul>
-<p>もし電卓が<strong>P/Y = 12</strong>のままになっていると、電卓は「5」を5年ではなく<strong>「5ヶ月」</strong>と認識し、年利8%を12で割った月利（0.667%）で計算してしまいます。</p>
-<ul>
-  <li><strong>電卓の誤った表示:</strong> 約516.9万円（大間違い）</li>
-  <li><strong>正しい数学的解:</strong> 約734.7万円（正解）</li>
-</ul>
-
-<h2>推奨される2つの運用方針</h2>
-<h3>方針A：「常に P/Y = 1」固定ルール（CFA受験生・学生に推奨）</h3>
-<p>Kaplan Schweserなどの大手CFA受験指導校では、<strong>電卓を常に「P/Y = 1、C/Y = 1」に固定</strong>することを強く推奨しています。</p>
-<ol>
-  <li>P/Yは常に「1」のまま触りません。</li>
-  <li>年次計算の場合：年数をそのまま［N］に、年利を［I/Y］に入力。</li>
-  <li>毎月払いの場合：期間を<code>年数 × 12</code>、金利を<code>年利 ÷ 12</code>と自分で計算して入力。</li>
-</ol>
-<p><strong>メリット:</strong> 内部設定による予期せぬ計算ミスを100%排除できます。画面に入力した数値の通りに数式が実行されます。</p>
-
-<h3>方針B：「P/Y = 12」ルール（住宅ローン・実務担当者向け）</h3>
-<p>日常的に住宅ローンやカーローンを取り扱う実務では、最初から<code>P/Y = 12</code>にしておくことで、金利を毎回12で割る手間を省けます。</p>
-
-<h2>P/Yの確認・変更キー操作手順</h2>
-<h3>Texas Instruments TI BA II Plus の場合：</h3>
-<ol>
-  <li>黄色い［2nd］キーを押してから、［I/Y］キーを押します（P/Yメニューが開きます）。</li>
-  <li>画面に「P/Y = 12.00」のように現在の設定値が表示されます。</li>
-  <li>変更したい数値（例: 「1」または「12」）を入力します。</li>
-  <li><strong>【極めて重要】［ENTER］キーを押します。ENTERを押さないと設定は反映されません！</strong></li>
-  <li>下矢印キー［↓］を押して、C/Yも意図した数値になっているか確認します。</li>
-  <li>［2nd］を押してから［CPT］（QUIT）を押して通常画面に戻ります。</li>
-</ol>
-
-<h3>HP 10bII+ の場合：</h3>
-<ol>
-  <li>設定したい数値（「12」または「1」）を入力。</li>
-  <li>オレンジの［Shift］キーを押す。</li>
-  <li>［PMT］（キーの上にP/YRと記載）を押す。</li>
-</ol>
-
-<h3>名機 HP 12C の場合は？</h3>
-<p>ロングセラーの<strong>HP 12C</strong>にはP/Yメニューが存在しません。RPN（逆ポーランド記法）による月単位計算を採用しているため、月数を直接［n］に入れ、月利を直接［i］に入力（または［g］［12X］、［g］［12÷］キーを利用）します。</p>
-
-<h2>ブラウザ上で今すぐ試せる無料シミュレーター</h2>
-<p>高価な実機を購入しなくても、当サイトで正確な金融計算キー操作をシミュレーションできます：</p>
-<ul>
-  <li>リアルタイムワークシート連動の<a href="/ja/emulators/ti-ba-ii-plus/">TI BA II Plus オンラインシミュレーター</a></li>
-  <li>時間価値と積立利息を可視化する<a href="/ja/finance/tvm/">TVM計算機（Time Value of Money）</a></li>
-  <li>毎月の返済額と元利償還表を算出する<a href="/ja/loan/calculator/">ローン返済計算ツール</a></li>
-  <li>RPN記法に対応した<a href="/ja/emulators/hp-12c/">HP 12C オンラインエミュレーター</a></li>
-</ul>
-`
-    },
-    fr: {
-      title: "Que signifie P/Y sur une calculatrice financière ? Guide et réglages",
-      description: "Comprenez la signification de P/Y (paiements par an) et C/Y (capitalisations par an) sur les calculatrices financières comme la TI BA II Plus, et évitez l'erreur TVM la plus fréquente.",
-      content: `
-<p>Si vous utilisez une calculatrice financière telle que la <strong>Texas Instruments TI BA II Plus</strong>, la <strong>TI BA II Plus Professional</strong> ou la <strong>HP 10bII+</strong>, vous avez obligatoirement rencontré la variable <strong>P/Y</strong>.</p>
-<p>Pour les étudiants en finance, les candidats aux examens du CFA et les professionnels de l'immobilier, <strong>un mauvais réglage de P/Y est la source numéro un de résultats erronés</strong>. Une incohérence dans ce paramètre peut compromettre l'intégralité d'un tableau d'amortissement ou d'un calcul de valeur temporelle de l'argent (TVM).</p>
-<p>Découvrez ce que signifie P/Y, sa relation avec C/Y, la manipulation exacte des touches et la méthode recommandée pour fiabiliser vos calculs.</p>
-
-<h2>Que signifie P/Y ?</h2>
-<p><strong>P/Y</strong> est l'abréviation de <strong>Payments per Year</strong> (Paiements par An). Ce paramètre indique au processeur de la calculatrice combien de flux périodiques ont lieu au cours d'une année civile de 12 mois :</p>
-<ul>
-  <li><strong>P/Y = 12 :</strong> Échéances mensuelles (la norme pour les crédits immobiliers, les prêts automobiles et les cartes bancaires).</li>
-  <li><strong>P/Y = 1 :</strong> Versements annuels (placements forfaitaires, cotisations de retraite annuelles et exercices académiques).</li>
-  <li><strong>P/Y = 2 :</strong> Versements semestriels (obligations d'État et obligations d'entreprises).</li>
-  <li><strong>P/Y = 4 :</strong> Versements trimestriels (dividendes d'actions).</li>
-  <li><strong>P/Y = 26 ou 52 :</strong> Remboursements bimensuels ou hebdomadaires.</li>
-</ul>
-<p>Lorsque vous saisissez un taux d'intérêt annuel sous <strong>I/Y</strong> (Interest per Year), la calculatrice divise automatiquement ce taux par la valeur de <strong>P/Y</strong> pour appliquer l'intérêt exact à chaque échéance.</p>
-
-<h2>Quelle est la différence avec C/Y (Capitalisations par an) ?</h2>
-<p>Étroitement associé à P/Y se trouve <strong>C/Y</strong> (Compounding Periods per Year / Périodes de capitalisation par an).</p>
-<ul>
-  <li><strong>P/Y :</strong> La cadence à laquelle <em>vous payez ou recevez</em> de l'argent.</li>
-  <li><strong>C/Y :</strong> La cadence à laquelle l'établissement financier <em>calcule et intègre les intérêts</em> au capital restant dû.</li>
-</ul>
-<p>Sur la TI BA II Plus, <strong>dès que vous modifiez la valeur de P/Y, la calculatrice synchronise automatiquement C/Y sur le même montant</strong>. Sur la plupart des crédits à la consommation, paiements et capitalisations sont mensuels (P/Y = 12 et C/Y = 12).</p>
-
-<h2>Le piège n° 1 : La configuration d'usine par défaut</h2>
-<p>La source d'erreur la plus fréquente découle de la <strong>réinitialisation par défaut</strong> de l'appareil.</p>
-<p>Lors d'un changement de pile ou d'une remise à zéro (Reset), <strong>la calculatrice se repositionne automatiquement sur P/Y = 12 et C/Y = 12</strong>.</p>
-<h3>Exemple typique d'erreur :</h3>
-<p>Question : <em>« Vous placez 5 000 € au taux annuel de 8 % composé annuellement pendant 5 ans. Quelle est la valeur future (FV) ? »</em></p>
-<p>Si vous saisissez <code>N = 5</code>, <code>I/Y = 8</code>, <code>PV = -5000</code> et <code>PMT = 0</code> alors que votre calculatrice est réglée sur <strong>P/Y = 12</strong>, l'appareil considérera que 5 correspond à <strong>5 mois</strong> et divisera le taux de 8 % par 12 (soit 0,667 % par mois) :</p>
-<ul>
-  <li><strong>Résultat affiché (FAUX) :</strong> 5 168,91 €</li>
-  <li><strong>Valeur mathématique exacte (CORRECT) :</strong> 7 346,64 €</li>
-</ul>
-
-<h2>Les deux méthodes d'utilisation : Laquelle adopter ?</h2>
-<h3>Méthode A : La règle du « P/Y = 1 permanent » (Recommandée pour le CFA et les examens)</h3>
-<p>Les organismes de préparation aux concours financiers préconisent de <strong>conserver P/Y = 1 et C/Y = 1 en permanence</strong>.</p>
-<ol>
-  <li>Vous laissez <code>P/Y = 1</code> en tout temps.</li>
-  <li>Pour les problèmes annuels : vous saisissez directement les années sous <code>N</code> et le taux sous <code>I/Y</code>.</li>
-  <li>Pour les prêts mensuels : vous convertissez manuellement avec <code>N = années × 12</code> et <code>I/Y = taux / 12</code>.</li>
-</ol>
-<p><strong>Avantage :</strong> Aucun paramètre interne caché ne peut altérer votre raisonnement.</p>
-
-<h3>Méthode B : La règle « P/Y = 12 » (Pratique courante en agence de crédit)</h3>
-<p>Les spécialistes du prêt immobilier conservent <code>P/Y = 12</code> pour renseigner directement le taux nominal annuel sans division préalable.</p>
-
-<h2>Comment modifier P/Y pas à pas sur votre calculatrice</h2>
-<h3>Sur la Texas Instruments TI BA II Plus & Professional :</h3>
-<ol>
-  <li>Appuyez sur la touche jaune <code>[2nd]</code> puis sur <code>[I/Y]</code> (ouvre le menu secondaire <code>P/Y</code>).</li>
-  <li>L'écran LCD affiche <code>P/Y = </code> suivi de la valeur actuelle (ex. <code>12.00</code>).</li>
-  <li>Tapez la nouvelle valeur souhaitée (ex. appuyez sur <code>1</code> ou <code>12</code>).</li>
-  <li><strong>ÉTAPE INDISPENSABLE :</strong> Appuyez sur la touche <code>[ENTER]</code>. Si vous oubliez d'appuyer sur ENTER, la modification est ignorée !</li>
-  <li>Appuyez sur la flèche vers le bas <code>[↓]</code> pour vérifier <code>C/Y</code>.</li>
-  <li>Appuyez sur <code>[2nd]</code> puis sur <code>[CPT]</code> (QUIT) pour revenir au mode de calcul normal.</li>
-</ol>
-
-<h3>Sur la HP 10bII+ :</h3>
-<ol>
-  <li>Tapez le chiffre souhaité (ex. <code>12</code> ou <code>1</code>).</li>
-  <li>Appuyez sur la touche orange <code>[Shift]</code>.</li>
-  <li>Appuyez sur <code>[PMT]</code> (portant la mention <code>P/YR</code> en orange).</li>
-</ol>
-
-<h2>Testez vos calculs en ligne sans matériel</h2>
-<p>Entraînez-vous à manipuler les fonctions TVM directement dans votre navigateur :</p>
-<ul>
-  <li>Pratiquez sur notre <a href="/fr/emulators/ti-ba-ii-plus/">Simulateur TI BA II Plus en ligne</a> avec synchronisation de feuille de calcul.</li>
-  <li>Évaluez vos projets d'épargne avec le <a href="/fr/finance/tvm/">Calculateur TVM (Valeur Temporelle de l'Argent)</a>.</li>
-  <li>Simulez vos remboursements avec notre <a href="/fr/loan/calculator/">Calculateur de Prêt et Tableau d'Amortissement</a>.</li>
-  <li>Pour les adeptes de la notation RPN, découvrez l'<a href="/fr/emulators/hp-12c/">Émulateur HP 12C en ligne</a>.</li>
+  <li>Für RPN-Liebhaber steht unser <a href="/de/emulators/hp-12c-rpn-online/">Kostenloser HP 12C Simulator</a> bereit.</li>
 </ul>
 `
     },
@@ -1470,10 +1107,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Pratique online sem precisar comprar o aparelho</h2>
 <p>Quer treinar as teclas financeiras e cálculos de TVM direto no seu navegador?</p>
 <ul>
-  <li>Acesse nosso <a href="/pt/emulators/ti-ba-ii-plus/">Simulador Online TI BA II Plus</a> com sincronização em tempo real.</li>
+  <li>Acesse nosso <a href="/pt/emulators/ti-ba-ii-plus-cfa-online/">Simulador Online TI BA II Plus</a> com sincronização em tempo real.</li>
   <li>Projete seus rendimentos com a <a href="/pt/finance/tvm/">Calculadora TVM (Valor do Dinheiro no Tempo)</a>.</li>
   <li>Simule prestações e cronogramas de amortização na <a href="/pt/loan/calculator/">Calculadora de Financiamentos</a>.</li>
-  <li>Para entusiastas da notação RPN, experimente o <a href="/pt/emulators/hp-12c/">Emulador Virtual HP 12C</a>.</li>
+  <li>Para entusiastas da notação RPN, experimente o <a href="/pt/emulators/hp-12c-rpn-online/">Emulador Virtual HP 12C</a>.</li>
 </ul>
 `
     }
@@ -1647,9 +1284,9 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Every local market and family situation is different. Plug your exact numbers into our free, 100% private financial calculators to see your customized break-even timeline:</p>
 <ul>
   <li>Compare 5- to 30-year wealth trajectories with our <a href="/loan/rent-vs-buy/">Rent vs. Buy Calculator</a>.</li>
-  <li>Calculate principal, interest, taxes, and PMI on our <a href="/loan/mortgage/">Mortgage Calculator</a>.</li>
+  <li>Calculate principal, interest, taxes, and PMI on our <a href="/loan/biweekly-mortgage-payoff/">Mortgage Calculator</a>.</li>
   <li>Determine your safe borrowing limit on our <a href="/loan/home-affordability/">Home Affordability Calculator</a>.</li>
-  <li>See how your invested down payment compounds over time with our <a href="/finance/compound-interest/">Compound Interest Calculator</a>.</li>
+  <li>See how your invested down payment compounds over time with our <a href="/finance/continuous-compounding-calculator/">Compound Interest Calculator</a>.</li>
 </ul>
 `
     },
@@ -1731,9 +1368,9 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Comprueba los números reales de tu ciudad en nuestras calculadoras financieras gratuitas y privadas en tu navegador:</p>
 <ul>
   <li>Simula la comparativa patrimonial con la <a href="/es/loan/rent-vs-buy/">Calculadora de Alquilar vs. Comprar</a>.</li>
-  <li>Calcula cuotas y amortizaciones en la <a href="/es/loan/mortgage/">Calculadora de Hipotecas</a>.</li>
+  <li>Calcula cuotas y amortizaciones en la <a href="/es/loan/biweekly-mortgage-payoff/">Calculadora de Hipotecas</a>.</li>
   <li>Descubre tu presupuesto máximo en la <a href="/es/loan/home-affordability/">Calculadora de Asequibilidad de Vivienda</a>.</li>
-  <li>Comprueba el crecimiento de tus ahorros en la <a href="/es/finance/compound-interest/">Calculadora de Interés Compuesto</a>.</li>
+  <li>Comprueba el crecimiento de tus ahorros en la <a href="/es/finance/continuous-compounding-calculator/">Calculadora de Interés Compuesto</a>.</li>
 </ul>
 `
     },
@@ -1806,157 +1443,9 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Nutzen Sie unsere kostenlosen, datenschutzfreundlichen Online-Rechner direkt im Browser:</p>
 <ul>
   <li>Vergleichen Sie Vermögensverläufe im <a href="/de/loan/rent-vs-buy/">Mieten-oder-Kaufen-Rechner</a>.</li>
-  <li>Ermitteln Sie Monatsrate und Zinsanteil mit dem <a href="/de/loan/mortgage/">Hypothekenrechner</a>.</li>
+  <li>Ermitteln Sie Monatsrate und Zinsanteil mit dem <a href="/de/loan/biweekly-mortgage-payoff/">Hypothekenrechner</a>.</li>
   <li>Prüfen Sie Ihr maximales Budget im <a href="/de/loan/home-affordability/">Budget- & Erschwinglichkeitsrechner</a>.</li>
-  <li>Berechnen Sie langfristiges Zinseszinswachstum mit dem <a href="/de/finance/compound-interest/">Zinseszinsrechner</a>.</li>
-</ul>
-`
-    },
-    ja: {
-      title: "【徹底検証】賃貸 vs 持ち家 どっちが得？損益分岐点と「5%ルール」で導く最適解",
-      description: "「家賃を払うのは現金を捨てるのと同じ」は本当か？固定資産税・修繕積立金・機会費用を踏まえた客観的な数理モデルと損益分岐点をわかりやすく解説。",
-      content: `
-<p><em>「家賃を払い続けるのは大家の住宅ローンを肩代わりしているだけ。」</em><br />
-<em>「どうせ毎月お金を払うなら、資産として手元に残る持ち家を買うべき。」</em></p>
-<p>住宅購入を巡る議論で、誰もが一度は耳にするフレーズです。長年にわたり「持ち家＝一人前の証・確実な資産形成」という固定観念が広く浸透してきました。</p>
-<p><strong>しかし、物件価格が高騰し、金利環境も変動を見せる現代において、その単純な二者択一は非常に危険です。</strong></p>
-<p>都市部では、同水準の住居に住む場合、住宅ローンの返済額や維持管理費の合計が<strong>賃貸物件の家賃を30%〜60%上回るケース</strong>が一般的になっています。「家賃＝掛け捨て」「持ち家＝資産」という素朴な比較は、数理的に正しいとは言えません。</p>
-
-<h2>30秒でわかる判断チェックシート</h2>
-<ol>
-  <li><strong>5〜7年の居住期間ルール:</strong> 今後<strong>5〜7年以内</strong>に転職、転勤、結婚、家族構成の変化などで転居する可能性があるなら、<strong>「賃貸」</strong>が圧倒的に有利です。不動産の売買には仲介手数料、登記費用、不動産取得税など6%〜10%の諸費用（摩擦コスト）が発生するため、早期売却はほぼ確実に元本割れを招きます。</li>
-  <li><strong>5%ルール（サンクコストの比較）:</strong> 物件価格の<strong>5%を12で割った金額</strong>を算出してください。同等クラスの物件がその金額<strong>未満の家賃</strong>で借りられるなら、賃貸を選んで頭金や余剰資金をインデックス投資に回す方が、長期的な純資産は大きくなります。</li>
-  <li><strong>流動性ルール:</strong> 頭金や諸費用の支払いで手元の生活防衛資金が半年分未満に減少してしまうなら、<strong>「賃貸」</strong>を継続すべきです。住宅ローンの返済は毎月支払う「最低額」ですが、家賃は毎月支払う「最高額」です。</li>
-</ol>
-
-<h2>「賃貸は掛け捨て」という誤解の正体</h2>
-<p>持ち家派が掲げる最大論点は「家賃はいくら払っても手元に残らない」という点です。しかし、<strong>持ち家にも手元に残らない「掛け捨てコスト（回収不能コスト）」が大量に存在します：</strong></p>
-<ul>
-  <li><strong>住宅ローンの利息負担:</strong> 30年〜35年の長期ローンでは、当初数年間は毎月の返済額のうち利息部分が大きな割合を占めます。</li>
-  <li><strong>固定資産税・都市計画税:</strong> 所有している限り毎年自治体へ納付する税金であり、1円も資産形成にはなりません。</li>
-  <li><strong>修繕費・リフォーム費用（年1%〜2%）:</strong> 給湯器、外壁、屋根、水回りの老朽化修繕。マンションの場合は管理費と修繕積立金が毎月徴収されます。</li>
-  <li><strong>火災保険・地震保険料:</strong> 建物を保全するための経常的費用。</li>
-</ul>
-
-<h2>誰でも計算できる「5%ルール」とは</h2>
-<p>住宅を保有することに伴う年間コストは、概ね次の3要素に集約されます：</p>
-<ul>
-  <li><strong>固定資産税・公租公課:</strong> 約1.0%</li>
-  <li><strong>修繕・維持管理費:</strong> 約1.0%</li>
-  <li><strong>資本コスト（金利と頭金の機会費用）:</strong> 約3.0%</li>
-</ul>
-<p>合計：<strong>物件価格の約5%が年間の回収不能コスト</strong>となります。</p>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-3">
-  <strong>損益分岐点の月額家賃 ＝（物件価格 × 0.05）÷ 12ヶ月</strong>
-</p>
-
-<h3>計算例（4,000万円の物件の場合）：</h3>
-<ul>
-  <li>4,000万円 × 0.05 ＝ <strong>年間200万円</strong>の回収不能コスト</li>
-  <li>200万円 ÷ 12 ＝ <strong>月額 約16.7万円</strong></li>
-</ul>
-<p><strong>判断基準:</strong> 同等の住まいを<strong>月16.7万円未満</strong>で賃貸できるなら、賃貸＋株式投資の組み合わせが経済的に合理的です。家賃が16.7万円を超える場合は、持ち家購入に経済的メリットが生じ始めます。</p>
-
-<h2>頭金の「機会費用（オポチュニティ・コスト）」</h2>
-<p>頭金800万円と諸費用200万円の計1,000万円を不動産に投入することは、その1,000万円を<strong>世界株式インデックスファンド等で長期運用する機会を放棄したこと</strong>を意味します。</p>
-<p>仮に1,000万円を年利7%で15年間運用した場合、元利合計は約<strong>2,759万円</strong>（約1,759万円の利益）に成長します。住宅の値上がり益がこの運用益と維持費の合計を上回らなければ、実質的な資産形成スピードは賃貸＋投資に軍配が上がります。</p>
-
-<h2>「持ち家」を選ぶべき人の条件</h2>
-<ul>
-  <li>同一地域に<strong>最低7年〜10年以上</strong>定住する確信がある。</li>
-  <li>大家の意向による退去リスクを完全に排除し、心理的安心感を得たい。</li>
-  <li>リノベーションや間取り変更を自由に行いたい。</li>
-  <li>毎月の余剰資金を投資に回す規律が弱く、住宅ローンを「強制的貯蓄」として活用したい。</li>
-</ul>
-
-<h2>「賃貸」を選ぶべき人の条件</h2>
-<ul>
-  <li>数年以内にキャリア変更、転勤、結婚などのライフイベントが見込まれる。</li>
-  <li>都市部で物件価格に対して家賃相場が割安である。</li>
-  <li>資産を不動産という単一の現物に固定化させず、流動性の高い金融資産で増やしたい。</li>
-  <li>設備の故障修理や近隣トラブルの対応を管理会社に一任したい。</li>
-</ul>
-
-<h2>あなたの条件でシミュレーションを試す</h2>
-<p>当サイトの金融シミュレーター（完全無料・個人情報送信なし）で具体的な損益を今すぐ検証できます：</p>
-<ul>
-  <li>資産の推移を比較する <a href="/ja/loan/rent-vs-buy/">賃貸 vs. 購入シミュレーター</a></li>
-  <li>元利均等返済と利息総額を計算する <a href="/ja/loan/mortgage/">住宅ローン計算機</a></li>
-  <li>安全な借入可能額を調べる <a href="/ja/loan/home-affordability/">借入可能額シミュレーター</a></li>
-  <li>頭金の運用複利効果を計算する <a href="/ja/finance/compound-interest/">複利計算シミュレーター</a></li>
-</ul>
-`
-    },
-    fr: {
-      title: "Louer ou acheter sa résidence principale ? La méthode mathématique pour bien choisir",
-      description: "Louer, est-ce vraiment jeter l'argent par les fenêtres ? Découvrez la règle des 5 %, les coûts irrécupérables des propriétaires et le point de rentabilité achat vs location.",
-      content: `
-<p><em>« Être locataire, c'est jeter son argent par les fenêtres. »</em><br />
-<em>« Pourquoi rembourser le prêt d'un propriétaire alors qu'on pourrait se constituer un patrimoine ? »</em></p>
-<p>Toute personne hésitant entre la location et l'achat immobilier a déjà entendu ces arguments. Depuis des générations, la propriété immobilière est présentée comme le symbole ultime de la réussite patrimoniale.</p>
-<p><strong>Pourtant, dans l'environnement économique actuel — avec des prix immobiliers élevés et des taux de crédit entre 3,5 % et 4,5 % —, cette règle empirique est mathématiquement obsolète.</strong></p>
-<p>Dans de nombreuses métropoles, le coût mensuel d'un crédit immobilier et des charges de copropriété dépasse de <strong>30 % à 50 % le loyer d'un logement identique</strong>. Cela signifie-t-il qu'acheter est toujours une erreur ? Non. Mais cela prouve qu'acheter n'est <strong>plus une victoire financière automatique</strong>.</p>
-
-<h2>Le test de décision en 30 secondes</h2>
-<ol>
-  <li><strong>La règle des 5 à 7 ans :</strong> Si vous risquez de déménager, de changer de poste ou d'agrandir votre famille d'ici <strong>5 à 7 ans</strong>, <strong>LOUEZ</strong>. Les frais de notaire, droits de mutation et commissions d'agence (8 % à 10 % du prix) imposent plusieurs années de valorisation pour simplement amortir ces coûts d'entrée.</li>
-  <li><strong>La règle des 5 % :</strong> Multipliez le prix du bien convoité par <strong>5 %</strong>, puis divisez par 12. Si vous pouvez louer un bien équivalent pour <strong>moins que cette somme</strong>, la location couplée à l'investissement de votre épargne sur les marchés financiers générera davantage de patrimoine net.</li>
-  <li><strong>La règle de précaution :</strong> Si votre apport personnel réduit votre épargne de sécurité à moins de 6 mois de dépenses courantes, <strong>LOUEZ</strong>. La mensualité de crédit est le <em>minimum</em> que vous paierez chaque mois ; le loyer est le <em>maximum</em>.</li>
-</ol>
-
-<h2>Le mythe de l'argent « jeté par les fenêtres »</h2>
-<p>L'argument en faveur de l'achat repose sur l'idée reçue que le loyer est une perte pure, tandis que le crédit capitalise du patrimoine.</p>
-<p>En réalité, <strong>le statut de propriétaire génère d'immenses coûts irrécupérables qui disparaissent sans créer le moindre euro de patrimoine :</strong></p>
-<ul>
-  <li><strong>Les intérêts d'emprunt :</strong> Durant les premières années d'un crédit, plus de 60 % de chaque mensualité est absorbée par les intérêts bancaires.</li>
-  <li><strong>La taxe foncière :</strong> Un prélèvement obligatoire sans contrepartie patrimoniale.</li>
-  <li><strong>L'entretien et les travaux (1 % à 2 % par an) :</strong> Ravalement, toiture, chaudière et plomberie incombent au propriétaire.</li>
-  <li><strong>Les charges de copropriété non récupérables :</strong> Frais de gestion et fonds de travaux.</li>
-</ul>
-
-<h2>La Règle des 5 % en pratique</h2>
-<p>Les dépenses annuelles à fonds perdu d'un bien immobilier se résument à :</p>
-<ul>
-  <li><strong>Taxe foncière :</strong> ~1,0 %</li>
-  <li><strong>Entretien et gros travaux :</strong> ~1,0 %</li>
-  <li><strong>Coût du capital (intérêts et manque à gagner sur l'apport) :</strong> ~3,0 %</li>
-</ul>
-<p>Total : <strong>5 % de la valeur du bien chaque année</strong>.</p>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-3">
-  <strong>Loyer mensuel d'équilibre = (Prix d'achat × 0,05) ÷ 12</strong>
-</p>
-
-<h3>Exemple concret :</h3>
-<p>Pour un appartement de <strong>300 000 €</strong> :</p>
-<ul>
-  <li>300 000 € × 0,05 = <strong>15 000 € par an</strong> de coûts irrécupérables.</li>
-  <li>Divisé par 12 mois = <strong>1 250 € par mois</strong>.</li>
-</ul>
-<p><strong>Verdict :</strong> Si vous pouvez vous loger dans un bien équivalent pour <strong>moins de 1 250 € par mois</strong>, la location est financièrement plus rentable si vous investissez la différence en bourse (ETF indiciels). Au-delà de 1 250 €, l'achat redevient attractif.</p>
-
-<h2>Quand devez-vous ACHETER ?</h2>
-<ul>
-  <li>Vous êtes certain de rester dans le bien au moins <strong>7 à 10 ans</strong>.</li>
-  <li>Vous privilégiez la stabilité et souhaitez vous prémunir d'un congé délivré par un bailleur.</li>
-  <li>Vous désirez la liberté totale d'aménager et rénover votre espace.</li>
-  <li>Vous manquez de discipline pour épargner chaque mois (le crédit fait office d'épargne forcée).</li>
-</ul>
-
-<h2>Quand devez-vous LOUER ?</h2>
-<ul>
-  <li>Votre vie professionnelle ou familiale peut évoluer dans les <strong>3 à 5 ans</strong>.</li>
-  <li>Le ratio prix/loyer de votre secteur géographique est particulièrement défavorable aux acheteurs.</li>
-  <li>Vous préférez faire fructifier votre capital sur des supports financiers liquides et performants.</li>
-  <li>Vous ne souhaitez pas supporter la gestion des imprévus techniques et des assemblées de copropriété.</li>
-</ul>
-
-<h2>Faites vos propres simulations en ligne</h2>
-<p>Testez gratuitement vos hypothèses financières sans aucune transmission de données :</p>
-<ul>
-  <li>Comparez vos perspectives de patrimoine avec le <a href="/fr/loan/rent-vs-buy/">Calculateur Acheter ou Louer</a>.</li>
-  <li>Calculez vos mensualités et le coût du crédit avec le <a href="/fr/loan/mortgage/">Simulateur de Crédit Immobilier</a>.</li>
-  <li>Évaluez votre capacité d'emprunt sur notre <a href="/fr/loan/home-affordability/">Calculateur de Capacité d'Achat</a>.</li>
-  <li>Visualisez la puissance des intérêts réinvestis sur le <a href="/fr/finance/compound-interest/">Calculateur d'Intérêts Composés</a>.</li>
+  <li>Berechnen Sie langfristiges Zinseszinswachstum mit dem <a href="/de/finance/continuous-compounding-calculator/">Zinseszinsrechner</a>.</li>
 </ul>
 `
     },
@@ -2032,9 +1521,9 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Compare seus dados de forma 100% gratuita, instantânea e privada no seu navegador:</p>
 <ul>
   <li>Compare as curvas de riqueza na <a href="/pt/loan/rent-vs-buy/">Calculadora Alugar vs. Comprar</a>.</li>
-  <li>Simule parcelas e juros na <a href="/pt/loan/mortgage/">Calculadora de Financiamento Imobiliário</a>.</li>
+  <li>Simule parcelas e juros na <a href="/pt/loan/biweekly-mortgage-payoff/">Calculadora de Financiamento Imobiliário</a>.</li>
   <li>Descubra seu limite seguro de parcela na <a href="/pt/loan/home-affordability/">Calculadora de Capacidade de Compra</a>.</li>
-  <li>Projete o rendimento do seu dinheiro na <a href="/pt/finance/compound-interest/">Calculadora de Juros Compostos</a>.</li>
+  <li>Projete o rendimento do seu dinheiro na <a href="/pt/finance/continuous-compounding-calculator/">Calculadora de Juros Compostos</a>.</li>
 </ul>
 `
     }
@@ -2256,9 +1745,9 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Calculate Your Exact 401(k) Numbers</h2>
 <p>Model your exact salary, employer match, tax rate, and retirement timeline with our free, private online tools:</p>
 <ul>
-  <li>Calculate your balance, employer match, and tax savings on our <a href="/retirement/401k/">401(k) Calculator with Match</a>.</li>
+  <li>Calculate your balance, employer match, and tax savings on our <a href="/retirement/401k-paycheck-impact/">401(k) Calculator with Match</a>.</li>
   <li>Forecast your portfolio longevity and withdrawal rate with the <a href="/retirement/planner/">Retirement Planner</a>.</li>
-  <li>Compare upfront tax deductions vs. tax-free growth with our <a href="/retirement/ira-comparison/">Roth vs. Traditional IRA Comparison</a>.</li>
+  <li>Compare upfront tax deductions vs. tax-free growth with our <a href="/compare/roth-vs-traditional-ira/">Roth vs. Traditional IRA Comparison</a>.</li>
   <li>Estimate your guaranteed monthly government benefits on our <a href="/retirement/social-security/">Social Security Calculator</a>.</li>
   <li>Check if your existing 401(k) balance can already coast to full retirement in our <a href="/blog/coast-fire-calculator-formula-and-inflation-math/">Coast FIRE Calculator &amp; Inflation Formula Guide</a>.</li>
 </ul>
@@ -2321,9 +1810,9 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Calcula tus cifras exactas online gratis</h2>
 <p>Utiliza nuestras herramientas privadas y gratuitas para simular tu plan de jubilación:</p>
 <ul>
-  <li>Simula aportaciones, aportación de la empresa y deducciones con la <a href="/es/retirement/401k/">Calculadora 401(k) con Empresa (Match)</a>.</li>
+  <li>Simula aportaciones, aportación de la empresa y deducciones con la <a href="/es/retirement/401k-paycheck-impact/">Calculadora 401(k) con Empresa (Match)</a>.</li>
   <li>Estima la duración de tus ahorros con el <a href="/es/retirement/planner/">Planificador de Jubilación</a>.</li>
-  <li>Compara planes tradicionales frente a Roth en la <a href="/es/retirement/ira-comparison/">Comparativa Roth vs. Tradicional</a>.</li>
+  <li>Compara planes tradicionales frente a Roth en la <a href="/es/compare/roth-vs-traditional-ira/">Comparativa Roth vs. Tradicional</a>.</li>
   <li>Calcula tus ingresos públicos estimados con la <a href="/es/retirement/social-security/">Calculadora de Seguridad Social</a>.</li>
 </ul>
 `
@@ -2372,109 +1861,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Berechnen Sie Ihre Vorsorge online</h2>
 <p>Nutzen Sie unsere kostenlosen und diskreten Online-Rechner:</p>
 <ul>
-  <li>Berechnen Sie Sparbeitrag und Arbeitgeberzuschuss mit dem <a href="/de/retirement/401k/">401(k)-Rechner mit Arbeitgeberzuschuss</a>.</li>
+  <li>Berechnen Sie Sparbeitrag und Arbeitgeberzuschuss mit dem <a href="/de/retirement/401k-paycheck-impact/">401(k)-Rechner mit Arbeitgeberzuschuss</a>.</li>
   <li>Testen Sie Ihre Entnahmedauer im <a href="/de/retirement/planner/">Ruhestandsplaner</a>.</li>
-  <li>Vergleichen Sie Vor- und Nachsteuer-Modelle im <a href="/de/retirement/ira-comparison/">IRA / Altersvorsorge-Vergleich</a>.</li>
+  <li>Vergleichen Sie Vor- und Nachsteuer-Modelle im <a href="/de/compare/roth-vs-traditional-ira/">IRA / Altersvorsorge-Vergleich</a>.</li>
   <li>Ermitteln Sie gesetzliche Ansprüche mit dem <a href="/de/retirement/social-security/">Renten- & Sozialversicherungsrechner</a>.</li>
-</ul>
-`
-    },
-    ja: {
-      title: "【401k・確定拠出年金 計算ガイド】節税額・毎月の受取額・資産は何年持つかを徹底解説",
-      description: "401(k)拠出による毎年の節税額、退職後に受け取れる毎月の年金収入（4%ルール）、資産の寿命（何歳まで持つか）の計算方法と数理モデルを詳しく解説。",
-      content: `
-<p>老後資金の計画を立てる際、誰もが知りたい3大疑問があります：</p>
-<ol>
-  <li><strong>「401(k)や確定拠出年金に拠出すると、今年の税金はいくら安くなるのか？」</strong></li>
-  <li><strong>「退職後、毎月いくらの年金（取り崩し収入）を受け取れるのか？」</strong></li>
-  <li><strong>「蓄えた資産は何年間持ちこたえるのか（何歳で底をつくか）？」</strong></li>
-</ol>
-<p>資産形成期から取り崩し期（デキュムレーション）まで、この3つの計算式を正しく把握しておくことで、老後の不安を解消できます。</p>
-
-<h2>第1部：401(k)拠出による節税効果の計算</h2>
-<p>一般的な401(k)や企業型・個人型確定拠出年金（iDeCo）は、<strong>税引き前の給与から拠出</strong>されます。拠出額の全額がその年の課税所得から控除されます。</p>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-3">
-  <strong>毎年の直接的な節税額 ＝ 年間拠出額 × 限界税率（所得税率 ＋ 住民税率）</strong>
-</p>
-<p>控除は所得の一番高い部分（限界税率）に適用されるため、実質的な手取り減少額よりもはるかに大きな資産が年金口座に積み立てられます。</p>
-
-<h2>第2部：退職後に毎月いくら受け取れるか（4%ルール）</h2>
-<p>退職後は、積み上げた資産を定期的に取り崩して<strong>「毎月の退職給与」</strong>を作ります。</p>
-<p>安全な取り崩し率の世界的基準として知られるのが<strong>「4%ルール（トリニティ・スタディ）」</strong>です。退職初年度に資産総額の4%を取り崩し、翌年以降はインフレ率に合わせて引き出し額を調整すれば、30年以上にわたり資産が枯渇しない確率が95%以上と実証されています。</p>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-3">
-  <strong>毎月の安全な年金受取額 ＝（退職時資産残高 × 0.04）÷ 12ヶ月</strong>
-</p>
-<ul>
-  <li><strong>残高 3,000万円:</strong> 毎月 約10万円（年間120万円）</li>
-  <li><strong>残高 5,000万円:</strong> 毎月 約16.7万円（年間200万円）</li>
-  <li><strong>残高 1億円:</strong> 毎月 約33.3万円（年間400万円）</li>
-</ul>
-
-<h2>第3部：老後資金は何年間持つか？</h2>
-<p>資産の寿命は「取り崩し率」と「運用利回り」のバランスで決まります：</p>
-<ul>
-  <li><strong>取り崩し率 3.5%（極めて安全）:</strong> 35年以上（元本が減らず実質的に永久維持可能）。</li>
-  <li><strong>取り崩し率 4.0%（標準）:</strong> 30年〜33年間安全に維持。</li>
-  <li><strong>取り崩し率 5.0%（やや過大）:</strong> 20年〜24年程度で枯渇するリスクあり。</li>
-  <li><strong>取り崩し率 6.0%以上（危険）:</strong> 15年〜17年程度で底をつく可能性大。</li>
-</ul>
-
-<h2>シミュレーターで自分の老後資金を試算する</h2>
-<p>当サイトの金融計算ツールを使って、年収や拠出額に応じた詳細なシミュレーションを行えます：</p>
-<ul>
-  <li>会社マッチングと節税額を計算する <a href="/ja/retirement/401k/">401(k)計算シミュレーター</a></li>
-  <li>取り崩し期間と必要額を試算する <a href="/ja/retirement/planner/">リタイアメント・プランナー</a></li>
-  <li>税引き前と税引き後運用の違いを比べる <a href="/ja/retirement/ira-comparison/">確定拠出年金・IRA比較</a></li>
-  <li>公的年金の受給見込額を調べる <a href="/ja/retirement/social-security/">ソーシャル・セキュリティ計算機</a></li>
-</ul>
-`
-    },
-    fr: {
-      title: "Guide 401(k) & Épargne Retraite : Économies d'impôts, rente mensuelle et durée du capital",
-      description: "Calculez l'économie d'impôt immédiate de vos versements 401(k), estimez votre rente mensuelle à la retraite (règle des 4 %) et découvrez combien d'années durera votre capital.",
-      content: `
-<p>Trois questions essentielles guident la préparation financière de la retraite :</p>
-<ol>
-  <li><strong>« Combien d'impôts mes versements sur un plan d'épargne retraite (401k) me font-ils économiser ? »</strong></li>
-  <li><strong>« Quelle rente mensuelle pourrai-je percevoir une fois à la retraite ? »</strong></li>
-  <li><strong>« Combien d'années mon capital durera-t-il avant d'être épuisé ? »</strong></li>
-</ol>
-<p>De la phase d'accumulation active à la phase de décaissement, voici les formules clés et les modèles de simulation pour piloter votre retraite en toute sérénité.</p>
-
-<h2>1. Réduction d'impôts grâce aux versements déductibles</h2>
-<p>Les versements sur un compte de retraite traditionnel (comme le 401k américain ou un plan d'épargne retraite déductible) sont effectués <strong>avant impôt</strong>.</p>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-3">
-  <strong>Économie d'impôt immédiate = Versement annuel × Taux marginal d'imposition</strong>
-</p>
-<p>L'économie s'applique sur votre tranche d'imposition la plus élevée. Si votre taux marginal est de 30 %, verser 10 000 € réduit votre revenu imposable et vous fait économiser immédiatement 3 000 € d'impôt. Votre effort net d'épargne n'est que de 7 000 € pour 10 000 € placés !</p>
-
-<h2>2. Estimer sa rente mensuelle : La règle des 4 %</h2>
-<p>Pour convertir un capital accumulé en revenu régulier, la référence financière est la <strong>règle des 4 %</strong> (Trinity Study). Retirer 4 % de son portefeuille la première année, puis indexer ce montant sur l'inflation chaque année, offre plus de 95 % de chances de préserver son capital pendant au moins 30 ans.</p>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-3">
-  <strong>Revenu mensuel sécurisé = (Capital total de retraite × 0,04) ÷ 12</strong>
-</p>
-<ul>
-  <li><strong>Capital de 250 000 € :</strong> environ 833 € par mois</li>
-  <li><strong>Capital de 500 000 € :</strong> environ 1 667 € par mois</li>
-  <li><strong>Capital de 1 000 000 € :</strong> environ 3 333 € par mois</li>
-</ul>
-
-<h2>3. Combien de temps vos économies dureront-elles ?</h2>
-<p>La pérennité de votre capital dépend du taux de retrait annuel :</p>
-<ul>
-  <li><strong>Taux de 3,5 % :</strong> Capital préservé indéfiniment (35 ans et plus).</li>
-  <li><strong>Taux de 4,0 % :</strong> Horizon sécurisé de 30 à 33 ans.</li>
-  <li><strong>Taux de 5,0 % :</strong> Durabilité estimée à 21-24 ans (risque d'épuisement).</li>
-  <li><strong>Taux de 6,0 % et plus :</strong> Risque élevé de rupture en moins de 17 ans.</li>
-</ul>
-
-<h2>Simulez vos chiffres réels gratuitement</h2>
-<p>Utilisez nos simulateurs financiers sans enregistrement ni collecte de données :</p>
-<ul>
-  <li>Estimez votre capital futur avec le <a href="/fr/retirement/401k/">Simulateur 401(k) avec abondement employeur</a>.</li>
-  <li>Analysez votre horizon de décaissement sur le <a href="/fr/retirement/planner/">Planificateur de Retraite</a>.</li>
-  <li>Comparez fiscalité immédiate et fiscalité de sortie avec le <a href="/fr/retirement/ira-comparison/">Comparateur Roth vs. Traditionnel</a>.</li>
-  <li>Estimez votre pension publique sur le <a href="/fr/retirement/social-security/">Simulateur de Sécurité Sociale</a>.</li>
 </ul>
 `
     },
@@ -2522,9 +1912,9 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Faça as contas do seu plano na prática</h2>
 <p>Utilize nossas ferramentas gratuitas e 100% privadas no seu navegador:</p>
 <ul>
-  <li>Simule o crescimento e a contrapartida da empresa na <a href="/pt/retirement/401k/">Calculadora 401(k) com Match</a>.</li>
+  <li>Simule o crescimento e a contrapartida da empresa na <a href="/pt/retirement/401k-paycheck-impact/">Calculadora 401(k) com Match</a>.</li>
   <li>Teste a taxa de saque e a duração do patrimônio no <a href="/pt/retirement/planner/">Planejador de Aposentadoria</a>.</li>
-  <li>Compare tributação imediata e diferida na <a href="/pt/retirement/ira-comparison/">Comparação de Planos Previdenciários</a>.</li>
+  <li>Compare tributação imediata e diferida na <a href="/pt/compare/roth-vs-traditional-ira/">Comparação de Planos Previdenciários</a>.</li>
   <li>Projete seus benefícios do governo na <a href="/pt/retirement/social-security/">Calculadora de Previdência e Benefícios Sociais</a>.</li>
 </ul>
 `
@@ -2685,7 +2075,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Run your personal numbers through our fast, 100% private browser tools:</p>
 <ul>
   <li><a href="/loan/home-affordability/">Home Affordability Calculator</a>: Calculate your exact maximum purchase price and PITI breakdown.</li>
-  <li><a href="/loan/mortgage/">Mortgage Calculator with PMI</a>: View detailed amortization schedules and payment graphs.</li>
+  <li><a href="/loan/biweekly-mortgage-payoff/">Mortgage Calculator with PMI</a>: View detailed amortization schedules and payment graphs.</li>
   <li><a href="/loan/dti/">Debt-to-Income (DTI) Calculator</a>: Audit your Front-End and Back-End lending ratios.</li>
   <li><a href="/loan/rent-vs-buy/">Rent vs. Buy Calculator</a>: Determine whether buying or renting builds greater net worth.</li>
 </ul>
@@ -2776,7 +2166,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Aprovecha nuestras herramientas gratuitas, privadas y sin registro:</p>
 <ul>
   <li><a href="/es/loan/home-affordability/">Calculadora de Asequibilidad de Vivienda</a>: Descubre tu precio máximo y cuota detallada.</li>
-  <li><a href="/es/loan/mortgage/">Calculadora de Hipotecas</a>: Simula amortizaciones y calendarios completos.</li>
+  <li><a href="/es/loan/biweekly-mortgage-payoff/">Calculadora de Hipotecas</a>: Simula amortizaciones y calendarios completos.</li>
   <li><a href="/es/loan/dti/">Calculadora de Ratio DTI (Endeudamiento)</a>: Conoce tus porcentajes exactos antes de acudir al banco.</li>
   <li><a href="/es/loan/rent-vs-buy/">Calculadora Alquilar vs. Comprar</a>: Compara la rentabilidad a largo plazo.</li>
 </ul>
@@ -2870,151 +2260,9 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Nutze unsere 100 % privaten Onlinerechner im Browser:</p>
 <ul>
   <li><a href="/de/loan/home-affordability/">Budgetrechner für Immobilienkauf</a>: Berechne deinen maximalen Kaufpreis.</li>
-  <li><a href="/de/loan/mortgage/">Baufinanzierungs- & Tilgungsrechner</a>: Tilgungspläne und Gesamtkosten visualisieren.</li>
+  <li><a href="/de/loan/biweekly-mortgage-payoff/">Baufinanzierungs- & Tilgungsrechner</a>: Tilgungspläne und Gesamtkosten visualisieren.</li>
   <li><a href="/de/loan/dti/">DTI-Verschuldungsrechner</a>: Überprüfe deine Kreditwürdigkeit vor Bankgesprächen.</li>
   <li><a href="/de/loan/rent-vs-buy/">Mieten oder Kaufen Rechner</a>: Vergleiche den langfristigen Vermögensaufbau.</li>
-</ul>
-`
-    },
-    fr: {
-      title: "Combien Puis-je Emprunter pour Acheter une Maison ? (Le Calcul Réel des Banques)",
-      description: "Découvrez comment les banques calculent votre budget d'achat immobilier maximal avec la règle 28/36 du taux d'endettement, matrices de salaire et frais annexes.",
-      content: `
-<p><em>« Combien puis-je emprunter pour acheter mon logement ? »</em></p>
-<p>C'est l'une des questions les plus cruciales de votre vie financière. Pourtant, se baser uniquement sur le montant maximal annoncé par un courtier ou une banque présente un risque majeur : <strong>devenir « esclave de son logement » (house poor)</strong>.</p>
-<p>Les établissements bancaires sont des commerçants de crédit. Ils vous accorderont volontiers la somme maximale que leurs algorithmes de risque permettent, quitte à saturer votre capacité d'épargne et vos marges de manœuvre.</p>
-<p>Pour acheter sereinement tout en préservant votre épargne de précaution et vos projets de vie, découvrez les formules de calcul réelles appliquées par les organismes prêteurs.</p>
-
-<h2>La Règle d'Endettement 28/36</h2>
-<p>Les critères bancaires reposent sur deux ratios de solvabilité (taux d'effort) :</p>
-<ol>
-  <li><strong>Le Ratio Logement Front-End (28 %) :</strong> La mensualité totale du logement—incluant le capital emprunté, les intérêts d'emprunt, la taxe foncière, l'assurance emprunteur et habitation, ainsi que les charges de copropriété—<strong>ne doit pas dépasser 28 % de vos revenus bruts mensuels</strong>.
-    <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-      <strong>Budget Logement = Revenus Bruts Mensuels × 0,28</strong>
-    </p>
-  </li>
-  <li><strong>Le Ratio d'Endettement Global Back-End (36 % / Norme HCSF 35 %) :</strong> La somme des mensualités immobilières <strong>et de l'ensemble de vos crédits à la consommation</strong> (prêt auto, crédits renouvelables, prêts étudiants) ne doit pas dépasser <strong>35 % à 36 % de vos revenus mensuels</strong>.
-    <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-      <strong>Budget Disponible = (Revenus Bruts × 0,36) − Mensualités de Crédits Conso</strong>
-    </p>
-  </li>
-</ol>
-<p><strong>La Limite Contraignante :</strong> Votre budget réel pour le logement est toujours <strong>le montant le plus bas entre les deux ratios</strong>.</p>
-
-<h2>La Réalité des Coûts Mensuels d'un Propriétaire</h2>
-<p>Beaucoup d'acquéreurs commettent l'erreur de ne calculer que la mensualité brute de crédit. Un logement englobe pourtant plusieurs frais obligatoires :</p>
-<ul>
-  <li><strong>Amortissement du capital :</strong> La part qui rembourse réellement le bien et crée votre patrimoine net.</li>
-  <li><strong>Intérêts d'emprunt :</strong> Le coût de l'argent facturé par la banque (représente 60 % à 80 % des mensualités initiales avec des taux entre 3,5 % et 4,5 %).</li>
-  <li><strong>Assurance emprunteur :</strong> Protection obligatoire en cas de décès, invalidité et incapacité de travail.</li>
-  <li><strong>Taxe foncière :</strong> Impôt local annuel prélevé par les collectivités territoriales.</li>
-  <li><strong>Charges de copropriété et entretien :</strong> Il est recommandé de provisionner <strong>1 % à 2 % de la valeur du bien chaque année</strong> pour les gros travaux (ravalement, toiture, chaudière).</li>
-</ul>
-
-<h2>Capacité d'Emprunt selon vos Revenus</h2>
-<p>Estimation pour un prêt sur 25 ans à 3,8 % avec assurance et apport de 10 % :</p>
-<ul>
-  <li><strong>Salaire brut de 50 000 €/an :</strong> Capacité d'achat d'environ 235 000 € sans autre crédit (chute à 175 000 € avec 350 €/mois de crédit auto).</li>
-  <li><strong>Salaire brut de 80 000 €/an :</strong> Capacité d'achat d'environ 375 000 € sans crédit (chute à 315 000 € avec crédit auto).</li>
-  <li><strong>Salaire brut de 100 000 €/an :</strong> Capacité d'achat d'environ 470 000 € sans crédit (chute à 410 000 € avec crédit auto).</li>
-</ul>
-<p><strong>L'Impact des Crédits à la Consommation :</strong> Un simple crédit auto de 350 €/mois supprime directement près de <strong>60 000 € de capacité d'emprunt immobilier</strong>.</p>
-
-<h2>Simulez votre Projet en Toute Confidentialité</h2>
-<p>Nos outils fonctionnent directement dans votre navigateur sans collecte de données :</p>
-<ul>
-  <li><a href="/fr/loan/home-affordability/">Calculateur de Capacité d'Emprunt Immobilier</a> : Calculez votre prix d'achat maximal.</li>
-  <li><a href="/fr/loan/mortgage/">Calculateur de Prêt Immobilier</a> : Visualisez le tableau d'amortissement complet.</li>
-  <li><a href="/fr/loan/dti/">Calculateur du Taux d'Endettement</a> : Vérifiez votre éligibilité bancaire.</li>
-  <li><a href="/fr/loan/rent-vs-buy/">Simulateur Acheter ou Louer</a> : Comparez l'enrichissement net à 5, 10 et 20 ans.</li>
-</ul>
-`
-    },
-    ja: {
-      title: "いくらの家が買える？住宅ローン借入可能額の計算方法と年収別目安",
-      description: "銀行の審査基準（返済比率 28/36 ルール）に基づき、年収・金利・自己資金から住宅ローンの適正借入可能額と購入予算を正確に計算する方法を徹底解説。",
-      content: `
-<p><em>「自分の年収で、一体いくらの家が買えるのだろう？」</em></p>
-<p>住宅購入は、人生で最も大きなお金が動く決断です。しかし、不動産会社や金融機関から提示される「借入可能限度額」をそのまま鵜呑みにしてしまうと、<strong>「住宅ローン貧乏（住宅ローン破綻予備軍）」</strong>に陥る深刻なリスクがあります。</p>
-<p>金融機関は融資のプロであり、審査基準の<strong>上限ギリギリまで貸し出すこと</strong>を厭いません。しかし、「借りられる額」と「無理なく返せる額」は全くの別物です。</p>
-<p>老後資金や教育費、趣味の余裕を維持しながら安心してマイホームを購入するために、銀行の審査基準と正確な計算ロジックを把握しましょう。</p>
-
-<h2>住宅ローンの審査基準：28/36 ルール（返済比率）</h2>
-<p>金融機関の審査では、年収（総支給額）に対する年間返済額の割合である<strong>返済負担率（返済比率 / DTI）</strong>が用いられます：</p>
-<ol>
-  <li><strong>フロントエンド比率（住居費比率・28%基準）：</strong> 住宅ローン返済額（元利金）に加え、固定資産税・都市計画税、火災保険料、管理費・修繕積立金の合計が、<strong>月収総支給額の28%以下</strong>であること。
-    <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-      <strong>住居費の安全上限 = 月収（総支給額） × 0.28</strong>
-    </p>
-  </li>
-  <li><strong>バックエンド比率（総負債比率・36%基準）：</strong> 住宅関連費用に加え、<strong>自動車ローン、教育ローン、奨学金、クレジットカードのリボ払いなどすべての負債返済額</strong>を含めた合計が、<strong>月収の36%以下</strong>であること。
-    <p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-      <strong>住宅に回せる最大枠 = (月収 × 0.36) − 他の毎月負債返済額</strong>
-    </p>
-  </li>
-</ol>
-<p><strong>ボトルネックの原則：</strong> 実際の借入可能枠は、<strong>フロントエンドとバックエンドの小さい方</strong>で決定されます。マイカーローンなどを抱えている場合、住宅ローンの借入枠は大幅に削られます。</p>
-
-<h2>住宅にかかる毎月の「真の費用」（PITI）</h2>
-<p>多くの初購入者が「住宅ローンの元金＋利息」の支払いだけを計算しがちですが、実際には以下のランニングコストが加算されます：</p>
-<ul>
-  <li><strong>元金（Principal）：</strong> 借入残高の直接的な返済（純資産の形成）。</li>
-  <li><strong>利息（Interest）：</strong> 金融機関に支払う資金調達コスト。</li>
-  <li><strong>固定資産税・都市計画税（Taxes）：</strong> 年間数十万円規模で課税される地方税。</li>
-  <li><strong>火災・地震保険料（Insurance）：</strong> 災害リスクに備える必須の損害保険料。</li>
-  <li><strong>修繕積立金・管理費：</strong> マンションの共用部管理費や、戸建て住宅の将来の屋根・外壁塗装・給湯器交換のための積立費（年間住宅価格の1〜2%が目安）。</li>
-</ul>
-
-<h2>年収別の借入可能額と購入予算の目安（35年返済・金利1.5%想定）</h2>
-<table class="w-full text-left border-collapse border border-hairline my-4 text-xs sm:text-sm">
-  <thead>
-    <tr class="bg-canvas-soft border-b border-hairline">
-      <th class="p-2.5 font-bold text-ink">世帯年収（額面）</th>
-      <th class="p-2.5 font-bold text-ink">推奨月額住居費（28%）</th>
-      <th class="p-2.5 font-bold text-ink">適正借入額（他負債0円）</th>
-      <th class="p-2.5 font-bold text-ink">借入可能額（車ローン等月4万円あり）</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">500万円</td>
-      <td class="p-2.5">約11.6万円</td>
-      <td class="p-2.5 font-bold">約3,800万円</td>
-      <td class="p-2.5 text-rose-600 font-bold">約2,500万円（−1,300万円）</td>
-    </tr>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">700万円</td>
-      <td class="p-2.5">約16.3万円</td>
-      <td class="p-2.5 font-bold">約5,300万円</td>
-      <td class="p-2.5 text-rose-600 font-bold">約4,000万円（−1,300万円）</td>
-    </tr>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">1,000万円</td>
-      <td class="p-2.5">約23.3万円</td>
-      <td class="p-2.5 font-bold">約7,600万円</td>
-      <td class="p-2.5 text-rose-600 font-bold">約6,300万円（−1,300万円）</td>
-    </tr>
-    <tr class="bg-canvas-soft/50">
-      <td class="p-2.5 font-medium">1,200万円</td>
-      <td class="p-2.5">約28.0万円</td>
-      <td class="p-2.5 font-bold">約9,100万円</td>
-      <td class="p-2.5 text-rose-600 font-bold">約7,800万円（−1,300万円）</td>
-    </tr>
-  </tbody>
-</table>
-
-<p><strong>マイカーローンの落とし穴：</strong> 毎月わずか4万円の自動車ローン返済があるだけで、住宅ローンの借入可能枠は約<strong>1,300万円も消失</strong>します。</p>
-
-<h2>金利変動がもたらす借入力への影響</h2>
-<p>金利が<strong>1.0%上昇すると、同じ毎月返済額で借りられる金額は約10%減少</strong>します。金利上昇局面に備え、固定金利と変動金利のリスク許容度を慎重に見極めることが不可欠です。</p>
-
-<h2>完全無料・登録不要のシミュレーターで試算する</h2>
-<p>ブラウザ上で瞬時に正確な計算ができる当サイトの計算ツールをご活用ください：</p>
-<ul>
-  <li><a href="/ja/loan/home-affordability/">住宅購入可能額計算機</a>：年収・負債から最大予算と月々の内訳を試算。</li>
-  <li><a href="/ja/loan/mortgage/">住宅ローン返済シミュレーター</a>：毎月の返済スケジュールと利息総額を把握。</li>
-  <li><a href="/ja/loan/dti/">返済負担率（DTI）計算機</a>：事前審査前の返済比率チェック。</li>
-  <li><a href="/ja/loan/rent-vs-buy/">賃貸 vs 持ち家 比較計算機</a>: 長期的な資産形成の違いを徹底検証。</li>
 </ul>
 `
     },
@@ -3067,7 +2315,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Simule seus valores no seu navegador de forma 100% confidencial:</p>
 <ul>
   <li><a href="/pt/loan/home-affordability/">Calculadora de Poder de Compra Imobiliário</a>: Descubra o valor máximo da casa ou apartamento.</li>
-  <li><a href="/pt/loan/mortgage/">Calculadora de Financiamento Imobiliário</a>: Simule a tabela SAC e Price completa.</li>
+  <li><a href="/pt/loan/biweekly-mortgage-payoff/">Calculadora de Financiamento Imobiliário</a>: Simule a tabela SAC e Price completa.</li>
   <li><a href="/pt/loan/dti/">Calculadora de Comprometimento de Renda (DTI)</a>: Analise suas margens antes de solicitar crédito.</li>
   <li><a href="/pt/loan/rent-vs-buy/">Calculadora Alugar vs. Comprar</a>: Veja qual decisão constrói mais riqueza no longo prazo.</li>
 </ul>
@@ -3165,7 +2413,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Explore Our Free Calculators</h2>
 <p>Model your housing and retirement scenarios with our 100% private, browser-based tools:</p>
 <ul>
-  <li><a href="/loan/mortgage/">Mortgage Calculator with PMI</a>: Calculate monthly payments, amortization schedules, and interest costs.</li>
+  <li><a href="/loan/biweekly-mortgage-payoff/">Mortgage Calculator with PMI</a>: Calculate monthly payments, amortization schedules, and interest costs.</li>
   <li><a href="/loan/home-affordability/">Home Affordability Calculator</a>: Discover your maximum home purchase price based on income and debt.</li>
   <li><a href="/loan/refinance/">Loan Refinance Calculator</a>: Evaluate when refinancing saves money.</li>
   <li><a href="/retirement/planner/">Retirement Planner</a>: Model safe withdrawal rates and long-term nest egg longevity.</li>
@@ -3241,7 +2489,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Calculadoras Gratuitas y Privadas</h2>
 <p>Realiza tus simulaciones financieras sin registro en nuestras herramientas en línea:</p>
 <ul>
-  <li><a href="/es/loan/mortgage/">Calculadora de Hipotecas</a>: Simula cuotas mensuales y cuadros de amortización.</li>
+  <li><a href="/es/loan/biweekly-mortgage-payoff/">Calculadora de Hipotecas</a>: Simula cuotas mensuales y cuadros de amortización.</li>
   <li><a href="/es/loan/home-affordability/">Calculadora de Asequibilidad de Vivienda</a>: Evalúa tu presupuesto máximo de compra.</li>
   <li><a href="/es/loan/refinance/">Calculadora de Refinanciación</a>: Compara costes al cambiar de préstamo.</li>
   <li><a href="/es/retirement/planner/">Planejador de Jubilación</a>: Calcula la duración de tu patrimonio en el retiro.</li>
@@ -3317,164 +2565,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Kostenlose Rechentools für deine Immobilienfinanzierung</h2>
 <p>Nutze unsere 100 % privaten Browser-Rechner:</p>
 <ul>
-  <li><a href="/de/loan/mortgage/">Baufinanzierungsrechner</a>: Annuität, Tilgungsplan und Restschuld berechnen.</li>
+  <li><a href="/de/loan/biweekly-mortgage-payoff/">Baufinanzierungsrechner</a>: Annuität, Tilgungsplan und Restschuld berechnen.</li>
   <li><a href="/de/loan/home-affordability/">Budgetrechner für Immobilienkauf</a>: Maximalen Kaufpreis ermitteln.</li>
   <li><a href="/de/loan/refinance/">Umschuldungsrechner</a>: Zinsersparnis bei Anschlussfinanzierung prüfen.</li>
   <li><a href="/de/retirement/planner/">Ruhestandsplaner</a>: Notwendiges Erspartes für den Ruhestand berechnen.</li>
-</ul>
-`
-    },
-    fr: {
-      title: "Qu'est-ce qu'un Prêt Viager Hypothécaire ? Fonctionnement, Calcul et Règles",
-      description: "Découvrez le fonctionnement du prêt viager hypothécaire (reverse mortgage), le calcul des mensualités traditionnelles vs inversées, et ses avantages et risques pour les seniors.",
-      content: `
-<p><em>« Qu'est-ce qu'un prêt viager hypothécaire et comment fonctionne-t-il réellement ? »</em></p>
-<p>Pour des millions de seniors propriétaires détenant un patrimoine immobilier important mais disposant d'une pension de retraite limitée, le prêt viager hypothécaire (ou hypothèque inversée / reverse mortgage) constitue une solution attractive : <strong>mobiliser la valeur de son logement sous forme de capital ou de rente sans verser aucune mensualité de remboursement.</strong></p>
-<p>Comprendre la mécanique financière et les conséquences successorales de cette formule est indispensable avant tout engagement.</p>
-
-<h2>1. Qu'est-ce qu'un Prêt Viager Hypothécaire ?</h2>
-<p>Le <strong>prêt viager hypothécaire (hypothèque inversée)</strong> est un crédit garanti par une hypothèque sur un bien immobilier à usage d'habitation, réservé aux personnes âgées (généralement dès 60 ou 62 ans), sans obligation de rembourser le capital ni les intérêts chaque mois.</p>
-<p>Contrairement à un prêt immobilier classique où vous remboursez la banque, c'est ici <strong>la banque qui vous verse les fonds</strong> (en une fois sous forme de capital, ou par versements périodiques sous forme de rente). Vous conservez la pleine propriété du bien et le droit d'y habiter toute votre vie.</p>
-<p>Le remboursement intégral (capital + intérêts capitalisés) n'intervient qu'au décès de l'emprunteur ou en cas de vente ou de déménagement définitif. La législation plafonne la dette à la valeur du bien au moment du dénouement : les héritiers ne peuvent jamais être tenus de payer plus que la valeur vénale de la maison.</p>
-
-<h2>2. Prêt Immobilier Classique vs. Prêt Viager Hypothécaire</h2>
-<table class="w-full text-left border-collapse border border-hairline my-4 text-xs sm:text-sm">
-  <thead>
-    <tr class="bg-canvas-soft border-b border-hairline">
-      <th class="p-2.5 font-bold text-ink">Critère</th>
-      <th class="p-2.5 font-bold text-ink">Prêt Immobilier Amortissable</th>
-      <th class="p-2.5 font-bold text-ink">Prêt Viager Hypothécaire</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">Flux Financier</td>
-      <td class="p-2.5">L'emprunteur paie chaque mois la banque</td>
-      <td class="p-2.5">La banque verse de l'argent à l'emprunteur</td>
-    </tr>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">Évolution de la Dette</td>
-      <td class="p-2.5 text-emerald-600 font-bold">Diminue chaque mois (amortissement)</td>
-      <td class="p-2.5 text-rose-600 font-bold">Augmente chaque mois (intérêts composés)</td>
-    </tr>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">Patrimoine Net Restant</td>
-      <td class="p-2.5 font-bold">Augmente avec le temps</td>
-      <td class="p-2.5 font-bold">Diminue avec le temps</td>
-    </tr>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">Mensualité Obligatoire</td>
-      <td class="p-2.5">Obligatoire (capital + intérêts)</td>
-      <td class="p-2.5 text-emerald-600 font-bold">0 € par mois exigé</td>
-    </tr>
-    <tr class="bg-canvas-soft/50">
-      <td class="p-2.5 font-medium">Charges et Taxes</td>
-      <td class="p-2.5">À la charge du propriétaire</td>
-      <td class="p-2.5 text-amber-600 font-bold">Toujours 100 % à la charge du senior (taxe foncière, assurance, entretien)</td>
-    </tr>
-  </tbody>
-</table>
-
-<h2>3. Comment sont Calculées les Mensualités ?</h2>
-<p>Pour un <strong>crédit classique</strong>, la mensualité constante est déterminée par la formule d'amortissement :</p>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-  <strong>Mensualité = Capital × [t(1 + t)ⁿ] ÷ [(1 + t)ⁿ − 1]</strong>
-</p>
-<p>Pour un <strong>prêt viager hypothécaire</strong>, la quotité empruntable dépend de l'âge de l'emprunteur et de la valeur estimée du logement (en moyenne 25 % à 50 % de la valeur). Les intérêts sont capitalisés annuellement, ce qui fait croître la dette sans affecter la trésorerie mensuelle de l'emprunteur.</p>
-
-<h2>4. Droits des Héritiers et Précautions</h2>
-<p>Au décès de l'emprunteur, les héritiers disposent d'un choix clair :</p>
-<ul>
-  <li>Rembourser le montant de la dette pour conserver le logement dans la famille.</li>
-  <li>Faire vendre le bien : la banque récupère sa créance et le surplus net revient intégralement aux héritiers.</li>
-  <li>Renoncer à la succession : si la dette dépasse la valeur vénale du bien, la banque assume la perte sans recours contre le patrimoine des héritiers.</li>
-</ul>
-
-<h2>Calculez vos Projets avec nos Outils Gratuits</h2>
-<ul>
-  <li><a href="/fr/loan/mortgage/">Calculateur de Prêt Immobilier</a> : Mensualités, coût total et tableau d'amortissement.</li>
-  <li><a href="/fr/loan/home-affordability/">Calculateur de Capacité d'Emprunt</a> : Budget d'achat maximal selon vos revenus.</li>
-  <li><a href="/fr/loan/refinance/">Calculateur de Rachat de Crédit</a> : Évaluez l'opportunité d'une renégociation.</li>
-  <li><a href="/fr/retirement/planner/">Simulateur de Retraite</a> : Estimez vos besoins et la longévité de votre épargne.</li>
-</ul>
-`
-    },
-    ja: {
-      title: "リバースモーゲージとは？仕組み・返済額の計算方法とメリット・注意点",
-      description: "高齢者向け「リバースモーゲージ」の仕組み、通常住宅ローンとリバースモーゲージの返済計算の違い、借入限度額の決定要因、注意すべきリスクを徹底解説。",
-      content: `
-<p><em>「リバースモーゲージとは何か？通常の住宅ローンとどう違うのか？」</em></p>
-<p>自宅を所有しているものの、年金収入だけでは生活費や医療費に不安を抱えるシニア世代の間で、注目を集めているのが「リバースモーゲージ（逆住宅ローン）」です。<strong>自宅に住み続けながら、自宅の資産価値（含み益）を非課税の生活資金に変えられる仕組み</strong>として知られています。</p>
-<p>しかし、通常の住宅ローンとは正反対の資金移動や金利計算の仕組みを持つため、利用前に正しいリスクと計算ロジックを理解しておくことが欠かせません。</p>
-
-<h2>1. リバースモーゲージの基本の仕組み</h2>
-<p><strong>リバースモーゲージ</strong>とは、主に<strong>60歳〜62歳以上の高齢者</strong>を対象に、所有する自宅を担保に入れて金融機関から融資を受けられる制度です。</p>
-<p>通常の住宅ローンでは毎月「元金と利息」を返済しますが、リバースモーゲージでは<strong>生存中の毎月の元金返済が不要</strong>（または利息のみ支払い）であり、金融機関から年金形式・一括・または必要な都度の融資枠（極度額）として資金を受け取ります。</p>
-<p>借入金の元本は、利用者が亡くなった際や施設入居等で退去した際に、自宅を売却して一括清算します。多くの場合、<strong>ノンリコース型（非遡及型）</strong>が採用されており、自宅の売却額が借入総額を下回っても、相続人が不足分を自腹で弁済する必要はありません。</p>
-
-<h2>2. 通常の住宅ローン vs. リバースモーゲージ 徹底比較</h2>
-<table class="w-full text-left border-collapse border border-hairline my-4 text-xs sm:text-sm">
-  <thead>
-    <tr class="bg-canvas-soft border-b border-hairline">
-      <th class="p-2.5 font-bold text-ink">項目</th>
-      <th class="p-2.5 font-bold text-ink">通常の住宅ローン</th>
-      <th class="p-2.5 font-bold text-ink">リバースモーゲージ</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">お金の流れ</td>
-      <td class="p-2.5">契約者が金融機関に毎月返済する</td>
-      <td class="p-2.5">金融機関から契約者へ資金が支払われる</td>
-    </tr>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">ローン残高</td>
-      <td class="p-2.5 text-emerald-600 font-bold">毎月減少していく（償還）</td>
-      <td class="p-2.5 text-rose-600 font-bold">毎月増加していく（負の償還・利息の元加）</td>
-    </tr>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">住宅の純資産価値</td>
-      <td class="p-2.5 font-bold">年々増加する</td>
-      <td class="p-2.5 font-bold">年々減少する</td>
-    </tr>
-    <tr class="border-b border-hairline/60">
-      <td class="p-2.5 font-medium">対象年齢</td>
-      <td class="p-2.5">満18歳以上</td>
-      <td class="p-2.5 font-bold">満60歳〜62歳以上</td>
-    </tr>
-    <tr class="bg-canvas-soft/50">
-      <td class="p-2.5 font-medium">固定資産税・管理費</td>
-      <td class="p-2.5">所有者が負担</td>
-      <td class="p-2.5 text-amber-600 font-bold">引き続き100%所有者の自己負担（滞納すると契約解除リスク）</td>
-    </tr>
-  </tbody>
-</table>
-
-<h2>3. 返済額・受取可能額の計算ロジック</h2>
-
-<h3>通常住宅ローンの返済計算（元利均等返済）</h3>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-2">
-  <strong>毎月返済額 = 借入元金 × [r(1 + r)ⁿ] ÷ [(1 + r)ⁿ − 1]</strong>
-</p>
-<p>毎回の支払いで元金が確実に減っていきます。</p>
-
-<h3>リバースモーゲージの借入可能枠と残高計算</h3>
-<p>リバースモーゲージでは担保評価額の50%〜60%程度（年齢や金利によって変動）が上限枠となります。毎月の元金返済を行わないプランでは、未払い利息が元金に組み入れられ（複利効果）、年数が経つほど残高が膨らむ点に留意が必要です。</p>
-
-<h2>4. メリット・デメリットと相続時の選択肢</h2>
-<ul>
-  <li><strong>メリット：</strong> 住み慣れた自宅を離れることなく、老後資金や医療介護費を補填できる。</li>
-  <li><strong>注意点（固定資産税の義務）：</strong> ローン返済がなくても、固定資産税や火災保険料、修繕費は継続して自己負担する必要があります。</li>
-  <li><strong>相続人の対応：</strong> 相続人は自宅を売却して一括清算する（余剰金は相続人が受取）、または自らの資金で残高を精算して自宅を相続するかを選択できます。</li>
-</ul>
-
-<h2>無料・高精度シミュレーターを活用する</h2>
-<p>ブラウザ上で瞬時に試算できる当サイトの計算ツールをご利用ください：</p>
-<ul>
-  <li><a href="/ja/loan/mortgage/">住宅ローン返済シミュレーター</a>：元利金返済額と詳細な償還予定表を算出。</li>
-  <li><a href="/ja/loan/home-affordability/">住宅購入可能額計算機</a>：年収と負債から適正借入可能額を試算。</li>
-  <li><a href="/ja/loan/refinance/">住宅ローン借り換え計算機</a>：金利差による総支払削減額を比較。</li>
-  <li><a href="/ja/retirement/planner/">退職金・老後資金プランナー</a>：老後資産の取り崩しシミュレーション。</li>
 </ul>
 `
     },
@@ -3546,7 +2640,7 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Simule nas Nossas Ferramentas Gratuitas</h2>
 <p>Faça suas projeções financeiras com privacidade absoluta no navegador:</p>
 <ul>
-  <li><a href="/pt/loan/mortgage/">Calculadora de Financiamento Imobiliário</a>: Simule parcelas mensais e cronogramas completos.</li>
+  <li><a href="/pt/loan/biweekly-mortgage-payoff/">Calculadora de Financiamento Imobiliário</a>: Simule parcelas mensais e cronogramas completos.</li>
   <li><a href="/pt/loan/home-affordability/">Calculadora de Poder de Compra Imobiliário</a>: Calcule o preço máximo da moradia.</li>
   <li><a href="/pt/loan/refinance/">Calculadora de Refinanciamento</a>: Verifique a economia em trocar de taxa de juros.</li>
   <li><a href="/pt/retirement/planner/">Planejador de Aposentadoria</a>: Projete sua renda mensal e longevidade financeira.</li>
@@ -3639,10 +2733,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Test Your DCA Strategy with Our Free Tools</h2>
 <p>Simulate recurring schedules with our 100% private, client-side financial calculators:</p>
 <ul>
-  <li><a href="/finance/crypto-dca/">Crypto DCA Calculator</a>: Simulate recurring Bitcoin &amp; crypto dollar-cost averaging.</li>
+  <li><a href="/finance/investment/">Investment Calculator</a>: Simulate recurring monthly contributions and compound portfolio growth.</li>
   <li><a href="/finance/investment/">Investment Calculator</a>: Compare initial deposits with recurring periodic additions.</li>
-  <li><a href="/finance/compound-interest/">Compound Interest Calculator</a>: Calculate compound interest over long horizons.</li>
-  <li><a href="/finance/stock-return/">Stock Return Calculator</a>: Measure total capital gains and annual ROI.</li>
+  <li><a href="/finance/continuous-compounding-calculator/">Compound Interest Calculator</a>: Calculate compound interest over long horizons.</li>
+  <li><a href="/finance/roi/">ROI Calculator</a>: Measure total capital gains and annual ROI.</li>
 </ul>
 `
     },
@@ -3692,10 +2786,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Simula tu Estrategia con Nuestras Calculadoras Gratuitas</h2>
 <p>Calcula tus escenarios de inversión con nuestras herramientas privadas en el navegador:</p>
 <ul>
-  <li><a href="/es/finance/crypto-dca/">Calculadora de DCA en Cripto</a>: Simula compras periódicas en Bitcoin y Ethereum.</li>
+  <li><a href="/es/finance/investment/">Calculadora de Inversión</a>: Simula aportaciones periódicas y crecimiento compuesto.</li>
   <li><a href="/es/finance/investment/">Calculadora de Inversión</a>: Compara depósitos iniciales y aportaciones periódicas.</li>
-  <li><a href="/es/finance/compound-interest/">Calculadora de Interés Compuesto</a>: Proyecta el crecimiento de tu patrimonio.</li>
-  <li><a href="/es/finance/stock-return/">Calculadora de Retorno de Acciones</a>: Calcula plusvalías y ROI anualizado.</li>
+  <li><a href="/es/finance/continuous-compounding-calculator/">Calculadora de Interés Compuesto</a>: Proyecta el crecimiento de tu patrimonio.</li>
+  <li><a href="/es/finance/roi/">Calculadora de ROI</a>: Calcula plusvalías y retorno anualizado.</li>
 </ul>
 `
     },
@@ -3738,109 +2832,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 
 <h2>Simuliere deinen Krypto-Sparplan kostenlos</h2>
 <ul>
-  <li><a href="/de/finance/crypto-dca/">Krypto-DCA-Rechner</a>: Bitcoin-Sparplan und Renditen simulieren.</li>
+  <li><a href="/de/finance/investment/">Investmentrechner</a>: Sparpläne und Zinseszinsrenditen simulieren.</li>
   <li><a href="/de/finance/investment/">Investment-Rechner</a>: Einmalbeträge und regelmäßige Sparraten vergleichen.</li>
-  <li><a href="/de/finance/compound-interest/">Zinseszinsrechner</a>: Exponentielles Vermögenswachstum berechnen.</li>
-  <li><a href="/de/finance/stock-return/">Aktienrendite-Rechner</a>: Gesamtrendite und Kursgewinne visualisieren.</li>
-</ul>
-`
-    },
-    fr: {
-      title: "Que Signifie DCA en Crypto ? (Stratégie, Calculs et Pièges à Éviter)",
-      description: "Découvrez ce que signifie le DCA (Dollar-Cost Averaging) en cryptomonnaies, comment il surpasse le market timing, exemples mathématiques et gestion des frais.",
-      content: `
-<p><em>« Que signifie faire du DCA en crypto et pourquoi cette stratégie est-elle si populaire ? »</em></p>
-<p>Sur un marché réputé pour ses chutes vertigineuses de 20 % en 24 heures et ses phases baissières prolongées de -80 %, tenter d'anticiper le point bas exact est le moyen le plus sûr de subir de lourdes pertes émotionnelles.</p>
-<p>C'est précisément l'intérêt du <strong>DCA (Dollar-Cost Averaging ou investissement programmé)</strong>, considéré par les investisseurs chevronnés comme la méthode la plus efficace pour accumuler des crypto-actifs sur le long terme.</p>
-
-<h2>1. Que Signifie le DCA en Crypto ?</h2>
-<p><strong>DCA signifie Dollar-Cost Averaging (lissage des coûts en dollars).</strong></p>
-<p>En pratique, il s'agit d'<strong>investir une somme fixe en euros ou en dollars (par exemple 50 €, 100 € ou 300 €) dans un crypto-actif (Bitcoin, Ethereum) à intervalles réguliers et prédéterminés, quel que soit le cours du marché.</strong></p>
-<p>Au lieu de scruter les graphiques, vous automatisez vos ordres :</p>
-<ul>
-  <li><strong>Hebdomadaire :</strong> par exemple 50 € chaque lundi matin.</li>
-  <li><strong>Bimensuel :</strong> 100 € le jour de la paie.</li>
-  <li><strong>Mensuel :</strong> 250 € le 1er du mois.</li>
-</ul>
-
-<h3>Le Mécanisme de la Moyenne Harmonique</h3>
-<p>En investissant un montant financier fixe plutôt qu'un nombre fixe de jetons, le lissage s'opère naturellement :</p>
-<ul>
-  <li>Quand le cours est <strong>ÉLEVÉ</strong>, vos 100 € achètent <strong>MOINS de jetons</strong>.</li>
-  <li>Quand le cours s'<strong>EFFONDRE</strong>, vos 100 € achètent <strong>PLUS de jetons</strong>.</li>
-</ul>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-3">
-  <strong>Prix de Revient Moyen = Total des Sommes Investies ÷ Total des Jetons Obtenus</strong>
-</p>
-
-<h2>2. DCA vs. Achat Unique (Lump Sum) lors d'un Krach de 50 %</h2>
-<p>Prenons deux investisseurs disposant de <strong>4 000 €</strong> sur 4 mois :</p>
-<ul>
-  <li><strong>Investissement en une fois (Lump Sum) :</strong> 4 000 € placés au sommet à 60 000 €/BTC (obtention de 0,0667 BTC). Lors d'un rebond partiel à 45 000 €, le portefeuille affiche <strong>3 000 € (-25,0 % de perte)</strong>.</li>
-  <li><strong>Investissement programmé (DCA de 1 000 €/mois) :</strong> Achats échelonnés à 60 000 €, deux fois à 30 000 € et à 45 000 €. Cumul de 0,1055 BTC pour un coût moyen de 37 915 €. À 45 000 €, le portefeuille vaut <strong>4 748 € (+18,7 % de gain net)</strong>.</li>
-</ul>
-<p><strong>Enseignement :</strong> Même si le marché est encore en baisse de 25 % par rapport à son sommet, l'investisseur DCA est déjà <strong>positif de +18,7 %</strong> grâce aux achats effectués pendant la baisse.</p>
-
-<h2>3. Les Pièges du DCA en Crypto</h2>
-<ul>
-  <li><strong>DCA sur des Altcoins spéculatifs :</strong> Le DCA n'a de sens que sur des actifs résilients à long terme (Bitcoin, Ethereum). Réaliser un DCA sur des cryptos secondaires en perte de vitesse revient à moyenner à la baisse vers zéro.</li>
-  <li><strong>Frais de transaction excessifs :</strong> Des micro-achats quotidiens soumis à des commissions minimales peuvent rogner 5 % à 10 % de vos versements. Privilégiez un rythme hebdomadaire ou bimensuel.</li>
-  <li><strong>Fragmentation des UTXO (Bitcoin) :</strong> Transférer de minuscules sommes sur un portefeuille matériel multiplie les UTXO et fera exploser vos frais de réseau miniers futurs. Regroupez vos retraits au-delà de 500 € ou 1 000 €.</li>
-</ul>
-
-<h2>Simulez vos Investissements Gratuitement</h2>
-<ul>
-  <li><a href="/fr/finance/crypto-dca/">Calculateur DCA Crypto</a> : Simulez vos achats programmés en Bitcoin et Ethereum.</li>
-  <li><a href="/fr/finance/investment/">Calculateur d'Investissement</a> : Évaluez versements initiaux et versements réguliers.</li>
-  <li><a href="/fr/finance/compound-interest/">Calculateur d'Intérêts Composés</a> : Projetez la croissance de votre épargne.</li>
-  <li><a href="/fr/finance/stock-return/">Calculateur de Rendement d'Actions</a> : Calculez plus-values et rendement annualisé.</li>
-</ul>
-`
-    },
-    ja: {
-      title: "仮想通貨のDCA（ドルコスト平均法）とは？仕組み・計算例と注意すべき落とし穴",
-      description: "暗号資産（ビットコイン）投資で頻出する「DCA（ドルコスト平均法）」の意味、一括投資との違い、暴落時の平均取得単価の計算例、手数料やUTXOの注意点を徹底解説。",
-      content: `
-<p><em>「暗号資産（仮想通貨）でよく聞く『DCA』とは何か？なぜ推奨されるのか？」</em></p>
-<p>仮想通貨市場は、1日で20%以上の乱高下や、数年間に及ぶ80%規模の暴落が珍しくありません。このような環境で「最安値で買い、最高値で売る」市場予測（タイミング投資）を試みることは、プロのトレーダーであっても至難の業です。</p>
-<p>そこで世界中の長期投資家が実践している王道の手法が<strong>DCA（ドルコスト平均法 / 定期積立投資）</strong>です。価格変動の激しいデジタル資産において、最も心理的負担が少なくリスク調整後リターンを高められる戦略とされています。</p>
-
-<h2>1. 仮想通貨におけるDCAとは？</h2>
-<p><strong>DCAとは「Dollar-Cost Averaging（ドルコスト平均法）」の略称です。</strong></p>
-<p>暗号資産におけるDCAとは、価格の上昇・下落を一切予想せず、<strong>「毎週月曜日に1万円」や「毎月の給料日に3万円」のように、決まった期間ごとに一定額の法定通貨をビットコイン（BTC）やイーサリアム（ETH）に投資し続ける手法</strong>を指します。</p>
-
-<h3>調和平均効果によるメリット</h3>
-<p>コインの枚数ではなく「一定の金額」で購入し続けることで、自動的に以下の効果が働きます：</p>
-<ul>
-  <li>価格が<strong>高い時</strong>は、同じ1万円で<strong>少ない枚数</strong>を購入。</li>
-  <li>価格が<strong>暴落した時</strong>は、同じ1万円で<strong>多くの枚数</strong>を購入。</li>
-</ul>
-<p class="font-mono bg-canvas-soft p-3 rounded border border-hairline text-center text-xs sm:text-sm my-3">
-  <strong>平均取得単価 = 累計投資元本 ÷ 累計獲得コイン枚数</strong>
-</p>
-
-<h2>2. 50%暴落時におけるDCAと一括投資（Lump Sum）の比較</h2>
-<p>手元に<strong>40万円</strong>の資金があり、ビットコインが下落局面に入った4ヶ月間をシミュレーションします：</p>
-<ul>
-  <li><strong>一括投資（アリス）：</strong> 1ヶ月目の最高値（1BTC=600万円）で40万円全額を購入（獲得枚数：0.0667 BTC）。4ヶ月目に450万円まで部分回復（高値から依然25%安）した時点の資産評価額は<strong>30万円（-25.0%の損失）</strong>。</li>
-  <li><strong>DCA積立（ボブ）：</strong> 毎月10万円ずつ4回に分けて購入（600万円、300万円、300万円、450万円で積立）。累計獲得枚数は0.1055 BTC、平均取得単価は約379万円に低下。4ヶ月目の450万円時点の資産評価額は<strong>47.5万円（+18.7%の純利益）</strong>。</li>
-</ul>
-<p><strong>教訓：</strong> 相場全体が当初の高値より25%も下落している状態であっても、暴落局面で安く買い集めたDCA投資家は<strong>+18.7%のプラス収益</strong>を達成できます。</p>
-
-<h2>3. 仮想通貨DCAで注意すべき3つの落とし穴</h2>
-<ul>
-  <li><strong>草コイン（アルトコイン）への積立リスク：</strong> DCAは「将来必ず過去最高値を更新する成長力」がある資産でのみ機能します。過去サイクルの95%以上のアルトコインはBTCや米ドルに対して価値を失い、二度と回復しません。DCAの対象は基本的にビットコインやイーサリアムに限定すべきです。</li>
-  <li><strong>取引所の手数料負け：</strong> 毎日500円などの極小額積立を行うと、固定手数料（スプレッドや取引手数料）だけで5〜10%の損失を抱えることがあります。板取引（メイカー手数料）を活用し、週1回〜月1回の積立頻度に抑えるのが得策です。</li>
-  <li><strong>ビットコインのUTXOダスト問題：</strong> 小額購入ごとに個人のハードウェアウォレットへ出金すると、ウォレット内に無数の細かいUTXO（未使用トランザクション出力）が溜まります。将来のバブル期に送金・売却する際、マイナー手数料が跳ね上がる原因となるため、ある程度のまとまった額（0.01〜0.05 BTC等）になってから出金するのが鉄則です。</li>
-</ul>
-
-<h2>無料の計算ツールで積立シミュレーションを行う</h2>
-<p>登録不要・完全プライベートで利用できる高精度ツールをご活用ください：</p>
-<ul>
-  <li><a href="/ja/finance/crypto-dca/">仮想通貨DCA積立計算機</a>：ビットコインの定期購入シミュレーション。</li>
-  <li><a href="/ja/finance/investment/">投資リターン計算機</a>：初期投資と積立投資の比較。</li>
-  <li><a href="/ja/finance/compound-interest/">複利計算シミュレーター</a>：長期の複利効果を計算。</li>
-  <li><a href="/ja/finance/stock-return/">株式リターン計算機</a>：資産増加と年率ROIの試算。</li>
+  <li><a href="/de/finance/continuous-compounding-calculator/">Zinseszinsrechner</a>: Exponentielles Vermögenswachstum berechnen.</li>
+  <li><a href="/de/finance/roi/">ROI-Rechner</a>: Gesamtrendite und Kapitalzuwachs visualisieren.</li>
 </ul>
 `
     },
@@ -3890,10 +2885,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <h2>Simule sua Estratégia nas Nossas Ferramentas Gratuitas</h2>
 <p>Planeje seus aportes com nossas ferramentas 100% privadas no seu navegador:</p>
 <ul>
-  <li><a href="/pt/finance/crypto-dca/">Calculadora de DCA em Cripto</a>: Simule compras programadas em Bitcoin e Ethereum.</li>
+  <li><a href="/pt/finance/investment/">Calculadora de Investimentos</a>: Simule aportes programados e crescimento composto.</li>
   <li><a href="/pt/finance/investment/">Calculadora de Investimentos</a>: Compare aportes iniciais e depósitos recorrentes.</li>
-  <li><a href="/pt/finance/compound-interest/">Calculadora de Juros Compostos</a>: Visualize o crescimento exponencial do seu patrimônio.</li>
-  <li><a href="/pt/finance/stock-return/">Calculadora de Retorno de Ações</a>: Avalie ganho de capital e ROI anualizado.</li>
+  <li><a href="/pt/finance/continuous-compounding-calculator/">Calculadora de Juros Compostos</a>: Visualize o crescimento exponencial do seu patrimônio.</li>
+  <li><a href="/pt/finance/roi/">Calculadora de ROI</a>: Avalie ganho de capital e retorno anualizado.</li>
 </ul>
 `
     }
@@ -4165,10 +3160,10 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Never rely on generic rules of thumb. Model your exact salary, employer match, and retirement age on our free, 100% private financial tools:</p>
 
 <ul>
-  <li><strong><a href="/retirement/401k/">401(k) Calculator with Match</a>:</strong> Project year-by-year compounding, employer contributions, and tax savings.</li>
+  <li><strong><a href="/retirement/401k-paycheck-impact/">401(k) Calculator with Match</a>:</strong> Project year-by-year compounding, employer contributions, and tax savings.</li>
   <li><strong>Dave Ramsey 15% Preset:</strong> Use our 1-click preset on the 401k calculator to test Baby Step 4.</li>
-  <li><strong><a href="/retirement/401k/">Roth vs Traditional 401(k) Calculator</a>:</strong> Compare pre-tax deductions against 100% tax-free retirement payouts.</li>
-  <li><strong><a href="/retirement/401k/#solo-401k-section">Solo 401(k) Calculator</a>:</strong> Self-employed or 1099 contractor? Model combined employee and employer profit-sharing limits up to $69,000.</li>
+  <li><strong><a href="/retirement/401k-paycheck-impact/">Roth vs Traditional 401(k) Calculator</a>:</strong> Compare pre-tax deductions against 100% tax-free retirement payouts.</li>
+  <li><strong><a href="/retirement/401k-paycheck-impact/#solo-401k-section">Solo 401(k) Calculator</a>:</strong> Self-employed or 1099 contractor? Model combined employee and employer profit-sharing limits up to $69,000.</li>
   <li><strong><a href="/retirement/planner/">Retirement Planner</a>:</strong> Test safe withdrawal rates (the 4% rule) to see how long your nest egg will last.</li>
 </ul>
 `
@@ -4289,9 +3284,9 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>You don't need Albert Einstein's IQ or an AI phonk soundtrack to master your money. Use our suite of free, 100% private, client-side financial calculators:</p>
 
 <ul>
-  <li><strong><a href="/finance/compound-interest/">Compound Interest Calculator</a>:</strong> See how small monthly deposits compound into hundreds of thousands of dollars over time.</li>
+  <li><strong><a href="/finance/continuous-compounding-calculator/">Compound Interest Calculator</a>:</strong> See how small monthly deposits compound into hundreds of thousands of dollars over time.</li>
   <li><strong><a href="/finance/tvm/">Time Value of Money (TVM) Calculator</a>:</strong> Solve for present value, future value, interest rate, or payment periods.</li>
-  <li><strong><a href="/retirement/401k/">401(k) Calculator with Match</a>:</strong> Calculate how employer matching and tax breaks accelerate your retirement date.</li>
+  <li><strong><a href="/retirement/401k-paycheck-impact/">401(k) Calculator with Match</a>:</strong> Calculate how employer matching and tax breaks accelerate your retirement date.</li>
   <li><strong><a href="/loan/debt-payoff/">Debt Payoff Calculator</a>:</strong> Compare the Debt Snowball vs. Debt Avalanche strategies to become completely debt-free.</li>
 </ul>
 `
@@ -4501,13 +3496,13 @@ export const blogTranslations: Record<string, Partial<Record<Lang, { title: stri
 <p>Don't let interest rate fluctuations dictate your financial future by accident. Run your exact salary, savings contributions, and compounding intervals on our free, 100% private financial calculators:</p>
 
 <ul>
-  <li><strong><a href="/finance/compound-interest/">Compound Interest Calculator</a>:</strong> Test different interest rates, contribution schedules, and compounding frequencies (monthly, daily, annual).</li>
-  <li><strong><a href="/finance/daily-compound-interest/">Daily Compound Interest Calculator</a>:</strong> Calculate high-frequency compounding yields for modern high-yield accounts.</li>
+  <li><strong><a href="/finance/continuous-compounding-calculator/">Compound Interest Calculator</a>:</strong> Test different interest rates, contribution schedules, and compounding frequencies (monthly, daily, annual).</li>
+  <li><strong><a href="/finance/continuous-compounding-calculator/">Compound Interest Calculator</a>:</strong> Calculate high-frequency compounding yields for modern high-yield accounts.</li>
   <li><strong><a href="/finance/investment/">Investment Calculator</a>:</strong> Forecast total return, inflation-adjusted wealth, and capital gains over decades.</li>
   <li><strong><a href="/finance/tvm/">Time Value of Money (TVM) Calculator</a>:</strong> Solve for required interest rates, future values, or monthly savings targets.</li>
-  <li><strong><a href="/retirement/401k/">401(k) Calculator with Match</a>:</strong> Calculate how employer matching amplifies your compound retirement nest egg.</li>
+  <li><strong><a href="/retirement/401k-paycheck-impact/">401(k) Calculator with Match</a>:</strong> Calculate how employer matching amplifies your compound retirement nest egg.</li>
   <li><strong><a href="/blog/coast-fire-calculator-formula-and-inflation-math/">Coast FIRE Calculator &amp; Fisher Inflation Guide</a>:</strong> See how inflation-adjusted real compounding determines when you can stop saving for retirement.</li>
-  <li><strong><a href="/blog/cd-monthly-interest-calculator-apy-vs-rate-math/">CD Monthly Interest Calculator &amp; APY Math Guide</a>:</strong> Convert headline APY back to nominal rates under Regulation DD, audit 365 vs. 360 day-count drift, and model rolling ladders in our <a href="/finance/cd-calculator/">CD Calculator</a>.</li>
+  <li><strong><a href="/blog/cd-monthly-interest-calculator-apy-vs-rate-math/">CD Monthly Interest Calculator &amp; APY Math Guide</a>:</strong> Convert headline APY back to nominal rates under Regulation DD, audit 365 vs. 360 day-count drift, and model rolling ladders in our <a href="/finance/cd-early-withdrawal-penalty/">CD Calculator</a>.</li>
 </ul>
 `
     }

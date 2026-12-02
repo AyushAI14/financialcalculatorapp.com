@@ -151,10 +151,10 @@ Depending on where we are in the Federal Reserve's economic cycle, your strategy
 
 Don't let interest rate fluctuations dictate your financial future by accident. Run your exact salary, savings contributions, and compounding intervals on our free, 100% private financial calculators:
 
-* **[Compound Interest Calculator](/finance/compound-interest/):** Test different interest rates, contribution schedules, and compounding frequencies (monthly, daily, annual).
-* **[Daily Compound Interest Calculator](/finance/daily-compound-interest/):** Calculate high-frequency compounding yields for modern high-yield accounts.
+* **[Compound Interest Calculator](/finance/continuous-compounding-calculator/):** Test different interest rates, contribution schedules, and compounding frequencies (monthly, daily, annual).
+* **[Compound Interest Calculator](/finance/continuous-compounding-calculator/):** Calculate high-frequency compounding yields for modern high-yield accounts.
 * **[Investment Calculator](/finance/investment/):** Forecast total return, inflation-adjusted wealth, and capital gains over decades.
 * **[Time Value of Money (TVM) Calculator](/finance/tvm/):** Solve for required interest rates, future values, or monthly savings targets.
-* **[401(k) Calculator with Match](/retirement/401k/):** Calculate how employer matching amplifies your compound retirement nest egg.
+* **[401(k) Calculator with Match](/retirement/401k-paycheck-impact/):** Calculate how employer matching amplifies your compound retirement nest egg.
 * **[Coast FIRE Calculator & Fisher Inflation Guide](/blog/coast-fire-calculator-formula-and-inflation-math/):** See how inflation-adjusted real compounding determines when you can stop saving for retirement.
-* **[CD Monthly Interest Calculator & APY Math Guide](/blog/cd-monthly-interest-calculator-apy-vs-rate-math/):** Back out Regulation DD nominal rates from headline APY, compare 365 vs. 360 day-count drift, and model 5-year CD ladders in our [CD Calculator](/finance/cd-calculator/).
+* **[CD Monthly Interest Calculator & APY Math Guide](/blog/cd-monthly-interest-calculator-apy-vs-rate-math/):** Back out Regulation DD nominal rates from headline APY, compare 365 vs. 360 day-count drift, and model 5-year CD ladders in our [CD Calculator](/finance/cd-early-withdrawal-penalty/).

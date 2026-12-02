@@ -77,7 +77,7 @@ At age 32, naive subtraction understates your required Coast FIRE balance by **$
 
 ### Failure 2: Annual vs. Monthly vs. Continuous Compounding Drift
 
-If you verify your Coast FIRE trajectory in a [Daily Compound Interest Calculator](/finance/daily-compound-interest/) or a [Time Value of Money (TVM) Calculator](/finance/tvm/), pay strict attention to the compounding frequency. Equities do not pay a fixed daily APR—they exhibit geometric mean annual returns (CAGR)—whereas Treasury bills, money market funds, and CDs quote nominal annual yields compounded monthly or daily.
+If you verify your Coast FIRE trajectory in a [Compound Interest Calculator](/finance/continuous-compounding-calculator/) or a [Time Value of Money (TVM) Calculator](/finance/tvm/), pay strict attention to the compounding frequency. Equities do not pay a fixed daily APR—they exhibit geometric mean annual returns (CAGR)—whereas Treasury bills, money market funds, and CDs quote nominal annual yields compounded monthly or daily.
 
 Consider a **$150,000** Coast balance compounding over **30 years** at a **7.0% quoted rate**:
 * **Annual Compounding (1×/yr):** $150,000 × (1.07)³⁰ = **$1,141,838.26**
@@ -144,7 +144,7 @@ Notice the compounding penalty of waiting: a 25-year-old targeting $1.5M at 6.5%
 > Don't rely on static rules of thumb. Plug your current invested net worth, annual expenses, and real return assumptions into our free, zero-tracking, in-browser financial engineering tools:
 >
 > 1. **[FIRE Calculator](/retirement/fire-calculator/):** Set Annual Savings Added to Portfolio = $0, choose your Safe Withdrawal Rate (3.5% or 4.0%), and enter your Fisher-adjusted Expected Inflation-Adjusted Return (5.0%–6.8%) to instantly see whether your current portfolio reaches 100% funded status by your target age.
-> 2. **[Compound Interest Calculator](/finance/compound-interest/):** Model zero-contribution lump-sum coasting with annual compounding vs. ongoing employer-match deposits, and inspect year-by-year growth curves.
+> 2. **[Compound Interest Calculator](/finance/continuous-compounding-calculator/):** Model zero-contribution lump-sum coasting with annual compounding vs. ongoing employer-match deposits, and inspect year-by-year growth curves.
 > 3. **[Time Value of Money (TVM) Calculator](/finance/tvm/):** Solve directly for Present Value (your exact Coast FIRE number) given Future Value (your FIRE target), Interest Rate (Fisher real return), Years to Retirement, and Payment = $0.
 
 ---
@@ -175,7 +175,7 @@ Choose a realistic nominal return based on your asset allocation (e.g., 9.0% for
 > Real Return Rate = (1.0945 ÷ 1.03) − 1 = **6.2621%**
 
 ### Step 4: Solve for Present Value on a Financial Calculator (TI BA II Plus or HP 12C)
-You can solve for your exact Coast FIRE number on our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/) or [HP 12C Emulator](/emulators/hp-12c/)—just avoid the P/Y trap!
+You can solve for your exact Coast FIRE number on our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus-cfa-online/) or [HP 12C Emulator](/emulators/hp-12c-rpn-online/)—just avoid the P/Y trap!
 
 **TI BA II Plus Keystrokes (Always enforce P/Y = 1):**
 1. `[2nd]` `[P/Y]` `1` `[ENTER]` (sets P/Y = 1 and C/Y = 1), then `[2nd]` `[QUIT]`.
@@ -197,7 +197,7 @@ You can solve for your exact Coast FIRE number on our [TI BA II Plus Emulator](/
 *(Note: Never press `[STO]` `[EEX]` or leave fractional odd-period compounding enabled unintentionally on the HP 12C—keep standard integer years when solving annual real CAGR. Check our [P/Y Financial Calculator Guide](/blog/what-is-p-y-on-financial-calculator/) if your emulator outputs an unexpected figure.)*
 
 ### Step 5: Stress-Test Your "Leave Employer Match on the Table" Decision
-Even after hitting your Coast FIRE number, stopping 401(k) contributions completely can be mathematically suboptimal if your employer offers a **100% or 50% 401(k) match**. An instant 50%–100% risk-free return on matched dollars accelerates your Coast date or provides an inflation buffer. Run the match math in our [401(k) Calculator with Match](/retirement/401k/) before dropping your deferral rate below the match threshold—or scale contributions down *only* to the minimum required to capture 100% of the employer match.
+Even after hitting your Coast FIRE number, stopping 401(k) contributions completely can be mathematically suboptimal if your employer offers a **100% or 50% 401(k) match**. An instant 50%–100% risk-free return on matched dollars accelerates your Coast date or provides an inflation buffer. Run the match math in our [401(k) Calculator with Match](/retirement/401k-paycheck-impact/) before dropping your deferral rate below the match threshold—or scale contributions down *only* to the minimum required to capture 100% of the employer match.
 
 ---
 
@@ -238,5 +238,5 @@ Social Security reduces the annual income gap your portfolio must fund after age
 
 To turn this formula into an actionable financial plan, run your numbers across our interconnected modeling suite:
 * Verify your years to full Financial Independence and test zero-savings coasting in the **[FIRE Calculator](/retirement/fire-calculator/)**.
-* Model multi-decade compounding, employer matches, and tax brackets in the **[401(k) Calculator with Match](/retirement/401k/)** and our **[401(k) Tax Savings & Longevity Guide](/blog/how-much-401k-reduces-taxes-pays-monthly-lasts/)**.
-* Check how inflation and Federal Reserve rate cycles alter real returns in our **[Fed Rate Decisions & Compounding Guide](/blog/how-fed-rate-decisions-affect-savings-investments/)** and **[Compound Interest Calculator](/finance/compound-interest/)**.
+* Model multi-decade compounding, employer matches, and tax brackets in the **[401(k) Calculator with Match](/retirement/401k-paycheck-impact/)** and our **[401(k) Tax Savings & Longevity Guide](/blog/how-much-401k-reduces-taxes-pays-monthly-lasts/)**.
+* Check how inflation and Federal Reserve rate cycles alter real returns in our **[Fed Rate Decisions & Compounding Guide](/blog/how-fed-rate-decisions-affect-savings-investments/)** and **[Compound Interest Calculator](/finance/continuous-compounding-calculator/)**.

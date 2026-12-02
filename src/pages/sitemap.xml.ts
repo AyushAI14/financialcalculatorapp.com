@@ -21,6 +21,11 @@ export async function GET(context: any) {
   
   // Get all static pages from src/pages/ using import.meta.glob
   const pages = import.meta.glob('./**/*.astro');
+  const usOnlyPaths = new Set([
+    'compare/standard-vs-itemized',
+    'finance/college-savings',
+    'retirement/rmd-calculator',
+  ]);
   
   // Add static page paths
   for (const path in pages) {
@@ -37,7 +42,7 @@ export async function GET(context: any) {
     }
     
     if (cleanPath) {
-      registerPath(cleanPath, allLangKeys);
+      registerPath(cleanPath, usOnlyPaths.has(cleanPath) ? [defaultLang] : allLangKeys);
     }
   }
   

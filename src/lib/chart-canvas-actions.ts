@@ -9,7 +9,7 @@
  * - Fullscreen opens a modal overlay, enlarges the chart wrapper and lets
  *   Chart.js resize itself (via ResizeObserver + window resize event).
  * - Download renders the canvas onto a filled background and saves a PNG.
- * - Button labels follow <html lang> (en/es/de/ja/fr/pt), no i18n files needed.
+ * - Button labels follow <html lang> (en/es/de/pt), no i18n files needed.
  */
 
 interface ChartCanvasLabels {
@@ -49,24 +49,6 @@ const LABELS: Record<string, ChartCanvasLabels> = {
     download: 'PNG',
     downloadTitle: 'Diagrammbild herunterladen (PNG)',
     dialogLabel: 'Diagrammvorschau',
-  },
-  ja: {
-    preview: '拡大',
-    previewTitle: 'グラフを全画面で表示',
-    close: '閉じる',
-    closeTitle: 'プレビューを閉じる (Esc)',
-    download: 'PNG',
-    downloadTitle: 'グラフ画像をダウンロード (PNG)',
-    dialogLabel: 'グラフのプレビュー',
-  },
-  fr: {
-    preview: 'Aperçu',
-    previewTitle: 'Voir le graphique en plein écran',
-    close: 'Fermer',
-    closeTitle: "Fermer l'aperçu (Échap)",
-    download: 'PNG',
-    downloadTitle: "Télécharger l'image du graphique (PNG)",
-    dialogLabel: 'Aperçu du graphique',
   },
   pt: {
     preview: 'Prévia',

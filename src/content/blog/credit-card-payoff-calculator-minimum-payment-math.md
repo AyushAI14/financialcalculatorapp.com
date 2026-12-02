@@ -93,7 +93,7 @@ For a deeper breakdown of how nominal APR interacts with compounding frequency a
 ---
 
 > ### Test Your Exact Numbers in 10 Seconds
-> Stop guessing when your balance will hit zero or how much a $50 monthly boost saves. Plug your exact balance, APR, and either a **Fixed Monthly Payment** or **Minimum Payment Percentage** into our free, 100% private **[Credit Card Payoff Calculator](/credit-card/payoff/)**—complete with a real-time Balance Drawdown Timeline and month-by-month principal/interest ledger. Carrying multiple cards? Compare repayment orders in our **[Debt Payoff (Snowball vs. Avalanche) Calculator](/loan/debt-payoff/)**.
+> Stop guessing when your balance will hit zero or how much a $50 monthly boost saves. Plug your exact balance, APR, and either a **Fixed Monthly Payment** or **Minimum Payment Percentage** into our free, 100% private **[Credit Card Payoff Calculator](/credit-card/minimum-payment-trap/)**—complete with a real-time Balance Drawdown Timeline and month-by-month principal/interest ledger. Carrying multiple cards? Compare repayment orders in our **[Debt Payoff (Snowball vs. Avalanche) Calculator](/loan/debt-payoff/)**.
 
 ---
 
@@ -102,7 +102,7 @@ For a deeper breakdown of how nominal APR interacts with compounding frequency a
 Follow these exact workflows to model a single-card payoff, run a multi-card debt plan, or verify the numbers on a CFA-standard financial calculator.
 
 ### Method A: Using the Interactive Credit Card Payoff Calculator
-1. Open the [Credit Card Payoff Calculator](/credit-card/payoff/).
+1. Open the [Credit Card Payoff Calculator](/credit-card/minimum-payment-trap/).
 2. Enter your **Credit Card Balance** (for example, $10,000—or test the default $5,000 at 18.90% APR, where **$150/month** clears the debt in **48 months** with **$2,145.87** interest versus **173 months** and **$4,962.88** interest under a 3.0% minimum).
 3. Enter your **Annual Interest Rate (APR)** from your latest statement's *Interest Charge Calculation* box (e.g., 22.99%).
 4. Select **Payment Strategy**:
@@ -110,7 +110,7 @@ Follow these exact workflows to model a single-card payoff, run a multi-card deb
    * Switch to **Fixed Monthly Payment** and lock in **$300.00** (or **$387.05** for a 3-year exit) to watch **Time to Payoff** drop to **54 months** (or **36 months**) and inspect the exact Month-by-Month split under **Show Monthly Schedule**.
 
 ### Method B: TI BA II Plus Keystrokes (Payoff Horizon, 36-Month Target & Year-1 Audit)
-Launch the [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/) and confirm `P/Y = 12` and `C/Y = 12` (if you are unfamiliar with periodic rate configuration, read our [P/Y and C/Y Financial Calculator Guide](/blog/what-is-p-y-on-financial-calculator/)). Always obey the cash-flow sign convention: positive `PV` (debt received) and negative `PMT` (cash paid out).
+Launch the [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus-cfa-online/) and confirm `P/Y = 12` and `C/Y = 12` (if you are unfamiliar with periodic rate configuration, read our [P/Y and C/Y Financial Calculator Guide](/blog/what-is-p-y-on-financial-calculator/)). Always obey the cash-flow sign convention: positive `PV` (debt received) and negative `PMT` (cash paid out).
 
 **Solve for Months to Payoff (`N`) at $300/month:**
 1. `[2nd] [CLR TVM]`
@@ -130,7 +130,7 @@ Launch the [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/) and confirm `P/Y 
    * `INT = -2,152.77`
 
 ### Method C: HP 12C RPN Keystrokes (Payoff Horizon & Error 5 Trap)
-Open the [HP 12C Emulator](/emulators/hp-12c/) and remember RPN enters monthly interest directly via `[g] [12÷]` (never press `[i]` with the raw annual rate `22.99`):
+Open the [HP 12C Emulator](/emulators/hp-12c-rpn-online/) and remember RPN enters monthly interest directly via `[g] [12÷]` (never press `[i]` with the raw annual rate `22.99`):
 1. `[f] [CLEAR FIN]`
 2. `10000` `[PV]`
 3. `22.99` `[g] [12÷]` *(displays `1.92` monthly rate in `%`)*
@@ -165,7 +165,7 @@ Many borrowers automatically move **$10,000** from a **22.99% APR** card to an 1
 * **If you can pay $600/month:** Keeping the debt at **22.99% APR** takes **21 months** and costs **$2,162.34** in interest. Paying the **$500** fee at 0% clears the **$10,500** transferred balance in **18 months** ($583.33/mo) and saves **$1,662.34** net.
 * **If you can pay $2,500/month:** At **22.99% APR**, you wipe out the entire **$10,000** balance in **5 months** and pay **$507.11** in total interest—virtually identical to the **$500** upfront transfer fee, without risking a deferred-interest or post-promo rate shock or a new hard credit inquiry.
 
-You can also model how daily or monthly compounding accelerates both debt growth and investment savings using our [Compound Interest Calculator](/finance/compound-interest/) and [TVM Calculator](/finance/tvm/).
+You can also model how daily or monthly compounding accelerates both debt growth and investment savings using our [Compound Interest Calculator](/finance/continuous-compounding-calculator/) and [TVM Calculator](/finance/tvm/).
 
 ---
 

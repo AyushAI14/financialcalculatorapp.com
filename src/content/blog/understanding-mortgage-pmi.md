@@ -104,7 +104,7 @@ To ensure your loan servicer approves your PMI removal request without delays:
 ## Run Your Numbers with Our Mortgage Tools
 
 Ready to calculate your exact monthly payment with and without PMI? Use our suite of precision client-side tools:
-* [Interactive Mortgage Calculator](/loan/mortgage/) — Computes your full PITI payment and calculates the exact date your PMI drops off.
+* [Interactive Mortgage Calculator](/loan/biweekly-mortgage-payoff/) — Computes your full PITI payment and calculates the exact date your PMI drops off.
 * [Home Affordability Calculator](/loan/home-affordability/) — Determines how much house you can buy based on debt-to-income (DTI) lender limits.
 * [Mortgage Refinance Calculator](/loan/refinance/) — Calculates whether refinancing into a conventional loan to drop FHA MIP makes financial sense.
 * [Mortgage APR Calculator & Closing Fee Math Guide](/blog/mortgage-apr-calculator-formula-and-closing-fee-math/) — Explains how PMI and FHA Upfront/Annual MIP are folded into Regulation Z Mortgage APR alongside discount points and lender fees.

@@ -180,8 +180,8 @@ If your emergency falls under newer IRS relief provisions, you may be able to ac
 
 Never guess with your retirement savings. Use our free, 100% private financial calculators to see your exact numbers:
 
-* Project compound growth, employer matching, and age milestones on our **[401(k) Calculator with Match](/retirement/401k/)**
+* Project compound growth, employer matching, and age milestones on our **[401(k) Calculator with Match](/retirement/401k-paycheck-impact/)**
 * Model the 15% rule with our built-in **Dave Ramsey 401(k) Preset**
-* Compare pre-tax deductions against tax-free withdrawals using our **[Roth vs Traditional 401(k) Calculator](/retirement/401k/)**
-* Self-employed or freelance? Calculate your dual limits with our **[Solo 401(k) Calculator](/retirement/401k/#solo-401k-section)**
+* Compare pre-tax deductions against tax-free withdrawals using our **[Roth vs Traditional 401(k) Calculator](/retirement/401k-paycheck-impact/)**
+* Self-employed or freelance? Calculate your dual limits with our **[Solo 401(k) Calculator](/retirement/401k-paycheck-impact/#solo-401k-section)**
 * Model total nest egg survival with our **[Retirement Planner](/retirement/planner/)**

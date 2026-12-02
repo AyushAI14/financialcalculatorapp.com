@@ -165,7 +165,7 @@ When the last surviving borrower passes away or moves out for 12 consecutive mon
 
 Plan your finances with our free, private, browser-based financial tools:
 
-* **[Mortgage Calculator with PMI](/loan/mortgage/):** Calculate standard forward mortgage payments, amortization schedules, and interest costs.
+* **[Mortgage Calculator with PMI](/loan/biweekly-mortgage-payoff/):** Calculate standard forward mortgage payments, amortization schedules, and interest costs.
 * **[Home Affordability Calculator](/loan/home-affordability/):** Determine maximum home purchase capacity using front-end and back-end DTI rules.
 * **[Loan Refinance Calculator](/loan/refinance/):** Compare your current loan terms against new mortgage options.
 * **[Retirement Planner](/retirement/planner/):** Project your retirement nest egg, safe withdrawal rates, and monthly retirement income.

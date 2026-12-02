@@ -10,7 +10,7 @@ A **calculadora financeira HP 12C** é o instrumento mais consagrado do mercado 
 
 Se você está começando a usar a HP 12C pela primeira vez ou precisa revisar os cálculos para uma prova ou simulação de financiamento, este guia traz tudo o que você precisa saber com exemplos práticos.
 
-Você também pode praticar todos os exemplos deste artigo diretamente no nosso [Emulador da Calculadora HP 12C Online](/emulators/hp-12c/), que roda 100% grátis no seu navegador com suporte a teclado físico.
+Você também pode praticar todos os exemplos deste artigo diretamente no nosso [Emulador da Calculadora HP 12C Online](/emulators/hp-12c-rpn-online/), que roda 100% grátis no seu navegador com suporte a teclado físico.
 
 ---
 
@@ -128,4 +128,4 @@ O aviso **Pr Error** significa *Programming Error*. Ele ocorre geralmente quando
 ## Pratique Gratuitamente no Navegador
 Você não precisa comprar uma calculadora física de mais de R$ 400 nem baixar softwares suspeitos no computador ou celular. 
 
-Acesse agora o nosso [Emulador da Calculadora HP 12C Online](/emulators/hp-12c/), teste todos os tutoriais deste guia em tempo real, veja a tabela de amortização automática e faça suas contas com 100% de privacidade!
+Acesse agora o nosso [Emulador da Calculadora HP 12C Online](/emulators/hp-12c-rpn-online/), teste todos os tutoriais deste guia em tempo real, veja a tabela de amortização automática e faça suas contas com 100% de privacidade!

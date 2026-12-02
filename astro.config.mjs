@@ -32,8 +32,6 @@ export default defineConfig({
       'en',
       'es',
       'de',
-      'ja',
-      'fr',
       'pt'
     ],
     routing: {
@@ -44,8 +42,6 @@ export default defineConfig({
     fallback: {
       es: 'en',
       de: 'en',
-      ja: 'en',
-      fr: 'en',
       pt: 'en'
     }
   }

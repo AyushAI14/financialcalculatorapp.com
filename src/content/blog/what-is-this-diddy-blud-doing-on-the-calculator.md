@@ -111,7 +111,7 @@ Instead of typing random numbers into your phone, calculate how much interest yo
 
 You don't need Albert Einstein's IQ or an AI phonk soundtrack to master your money. Use our suite of free, 100% private, client-side financial calculators:
 
-* **[Compound Interest Calculator](/finance/compound-interest/):** See how small monthly deposits compound into hundreds of thousands of dollars over time.
+* **[Compound Interest Calculator](/finance/continuous-compounding-calculator/):** See how small monthly deposits compound into hundreds of thousands of dollars over time.
 * **[Time Value of Money (TVM) Calculator](/finance/tvm/):** Solve for present value, future value, interest rate, or payment periods.
-* **[401(k) Calculator with Match](/retirement/401k/):** Calculate how employer matching and tax breaks accelerate your retirement date.
+* **[401(k) Calculator with Match](/retirement/401k-paycheck-impact/):** Calculate how employer matching and tax breaks accelerate your retirement date.
 * **[Debt Payoff Calculator](/loan/debt-payoff/):** Compare the Debt Snowball vs. Debt Avalanche strategies to become completely debt-free.

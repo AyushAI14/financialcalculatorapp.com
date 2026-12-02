@@ -5,7 +5,7 @@ import ExpertReviewBadge from '../components/ui/ExpertReviewBadge.astro';
 import CommonScenarios from '../components/CommonScenarios.astro';
 import { getLangFromUrl, useTranslations, useTranslatedPath, getPathWithoutLocale } from '../i18n/utils';
 import { getLanguageDefaultCurrency, getCurrencyInfo } from '../lib/currency';
-import { getLocalizedCategories, PATH_TO_CALC_KEY } from '../lib/calculators';
+import { getLocalizedCategories, PATH_TO_CALC_KEY, US_ONLY_TOOL_PATHS } from '../lib/calculators';
 
 interface FAQItem {
   question: string;
@@ -32,10 +32,12 @@ const defaultCurr = getLanguageDefaultCurrency(lang);
 const defaultMeta = getCurrencyInfo(defaultCurr);
 
 // Synchronized calculator routes & categories
-const categories = getLocalizedCategories(t);
+const categories = getLocalizedCategories(t, lang);
 
 // Determine related calculators in the same category
 const normCleanPath = cleanPath.replace(/\/+$/, '') || '/';
+const isUsOnlyTool = US_ONLY_TOOL_PATHS.has(normCleanPath);
+const isUsOnlyNonEn = isUsOnlyTool && lang !== 'en';
 const currentCategory = categories.find(cat => cat.links.some(link => link.url.replace(/\/+$/, '') === normCleanPath));
 const relatedLinks = currentCategory 
   ? currentCategory.links.filter(l => l.url.replace(/\/+$/, '') !== normCleanPath).slice(0, 3)
@@ -164,9 +166,25 @@ const breadcrumbSchema = {
   ]
 };
 
+const enPageUrl = `${siteOrigin}${normCleanPath}/`;
+const usOnlyHreflangs = isUsOnlyTool
+  ? [
+      { code: 'x-default', href: enPageUrl },
+      { code: 'en', href: enPageUrl },
+    ]
+  : undefined;
+
 const pageSchemas = [webAppSchema, ...(faqSchema ? [faqSchema] : []), breadcrumbSchema];
 ---
-<Layout title={localizedSeoTitle} description={localizedDescription} lang={lang} schemas={pageSchemas}>
+<Layout
+  title={localizedSeoTitle}
+  description={localizedDescription}
+  lang={lang}
+  schemas={pageSchemas}
+  noindex={isUsOnlyNonEn}
+  canonicalUrl={isUsOnlyNonEn ? enPageUrl : undefined}
+  customHreflangs={usOnlyHreflangs}
+>
   
 
   <div class="page-shell py-6 lg:py-8 flex flex-col lg:flex-row gap-6 xl:gap-8 items-start">

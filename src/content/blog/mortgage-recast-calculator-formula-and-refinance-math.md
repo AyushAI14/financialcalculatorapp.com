@@ -136,10 +136,10 @@ And if you hold a **3.50%** fixed mortgage ($400,000 original loan, Month 60 bal
 >
 > Stop guessing with generic mortgage widgets that hide remaining-term math or confuse curtailment with re-amortization. Test your exact loan balance, lump sum, and payoff tradeoffs in our free, zero-tracking in-browser tools:
 >
-> 1. **[Amortization Schedule Calculator](/loan/amortization-schedule/):** Enter your current balance and remaining years to compute your exact **recast monthly payment**, model **one-time lump sums** vs. **extra monthly principal**, inspect the interactive payoff curve, and export a full month-by-month CSV ledger.
-> 2. **[Mortgage Calculator with PMI & Escrow](/loan/mortgage/):** Check how your non-amortizing taxes, homeowners insurance, HOA, and PMI affect total monthly cash flow after a recast.
+> 1. **[Amortization Schedule Calculator](/loan/amortization-extra-payments/):** Enter your current balance and remaining years to compute your exact **recast monthly payment**, model **one-time lump sums** vs. **extra monthly principal**, inspect the interactive payoff curve, and export a full month-by-month CSV ledger.
+> 2. **[Mortgage Calculator with PMI & Escrow](/loan/biweekly-mortgage-payoff/):** Check how your non-amortizing taxes, homeowners insurance, HOA, and PMI affect total monthly cash flow after a recast.
 > 3. **[Loan Refinance Break-Even Calculator](/loan/refinance/):** Compare your **recast payment** ($250 fee, original rate) directly against a **new refinance offer** (closing costs + rate drop) to find the exact break-even month.
-> 4. **[Time Value of Money (TVM) & Emulator Suite](/finance/tvm/):** Run amortization balances and re-amortization keystrokes live in our [TI BA II Plus Online Simulator](/emulators/ti-ba-ii-plus/) or [HP 12C RPN Emulator](/emulators/hp-12c/).
+> 4. **[Time Value of Money (TVM) & Emulator Suite](/finance/tvm/):** Run amortization balances and re-amortization keystrokes live in our [TI BA II Plus Online Simulator](/emulators/ti-ba-ii-plus-cfa-online/) or [HP 12C RPN Emulator](/emulators/hp-12c-rpn-online/).
 
 ---
 
@@ -160,7 +160,7 @@ Pull your latest monthly statement—never rely on rough mental estimates—and 
 * **Original Maturity Date → Remaining Months:** Count exact months from your next scheduled due date to the contractual maturity date (e.g., 324 months). Do **not** use the shortened payoff month shown on extra-payment trackers!
 
 ### Step 3: Verify Your Exact Recast Payment on a TI BA II Plus or HP 12C
-Cross-check your servicer's quote down to the penny using our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/) or [HP 12C Emulator](/emulators/hp-12c/).
+Cross-check your servicer's quote down to the penny using our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus-cfa-online/) or [HP 12C Emulator](/emulators/hp-12c-rpn-online/).
 
 **TI BA II Plus Keystrokes ($450k at 6.50%, 360 mo, Month 36 + $80k Lump Sum):**
 1. Press `[2nd]` `[CLR TVM]`, then confirm `[2nd]` `[P/Y]` is set to `12` `[ENTER]` and C/Y = 12 *(see our [P/Y vs. C/Y setup guide](/blog/what-is-p-y-on-financial-calculator/) to avoid dividing interest rates twice)*. Press `[2nd]` `[QUIT]`.
@@ -210,7 +210,7 @@ A **mortgage recast** keeps your existing loan contract, original interest rate,
 ## Next Steps: Optimize Your Mortgage Payoff & Cash Flow
 
 Run your exact balance, lump sum, and interest tradeoffs across our interconnected suite:
-* Model your **post-recast monthly payment**, **lump-sum curtailment**, and **full CSV payoff ledger** in the **[Amortization Schedule Calculator](/loan/amortization-schedule/)**—or study the underlying principal-vs-interest crossover and 365/360 day-count formulas in our **[Fixed-Payment Amortization Schedule Guide](/blog/amortization-schedule-with-fixed-monthly-payment-math/)**.
-* Check **PMI cancellation thresholds** and full PITI housing costs in our **[Mortgage Calculator](/loan/mortgage/)** and **[How to Calculate PMI Guide](/blog/understanding-mortgage-pmi/)**.
+* Model your **post-recast monthly payment**, **lump-sum curtailment**, and **full CSV payoff ledger** in the **[Amortization Schedule Calculator](/loan/amortization-extra-payments/)**—or study the underlying principal-vs-interest crossover and 365/360 day-count formulas in our **[Fixed-Payment Amortization Schedule Guide](/blog/amortization-schedule-with-fixed-monthly-payment-math/)**.
+* Check **PMI cancellation thresholds** and full PITI housing costs in our **[Mortgage Calculator](/loan/biweekly-mortgage-payoff/)** and **[How to Calculate PMI Guide](/blog/understanding-mortgage-pmi/)**.
 * Compare **recasting vs. refinancing** closing-cost break-even dates in the **[Loan Refinance Calculator](/loan/refinance/)**.
 * Audit how lowering your required monthly housing payment improves your debt ratios in our **[Home Affordability & 28/36 DTI Guide](/blog/how-much-house-can-i-afford/)** and **[Rent vs. Buy Calculator](/loan/rent-vs-buy/)**.

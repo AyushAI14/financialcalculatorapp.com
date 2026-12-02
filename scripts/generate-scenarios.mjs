@@ -1351,7 +1351,7 @@ const newScenarios = [];
     query: 'How much tax-free money will $7,000 a year in a Roth IRA become after 30 years at 7.5%?',
     category: 'retirement',
     calculatorKey: 'roth-ira-growth',
-    calculatorUrl: '/retirement/ira-comparison',
+    calculatorUrl: '/compare/roth-vs-traditional-ira',
     preloadedInputs: { annualContribution: 7000, investmentHorizonYears: 30, expectedReturnRate: 7.5 },
     directAnswer: {
       summary: `Contributing the annual $7,000 Roth IRA maximum ($583.33/month) for 30 years at a 7.5% average annual return grows into ${formatCurrency(res.total)} in 100% tax-free retirement wealth.`,

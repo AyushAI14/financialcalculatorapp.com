@@ -1,13 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { getLangFromUrl, useTranslations, useTranslatedPath } from '../i18n/utils';
-import { CATEGORIES_DATA } from '../lib/calculators';
+import { getLocalizedCategories } from '../lib/calculators';
 import { getCollection } from 'astro:content';
 import { getLocalizedBlogPost } from '../i18n/blogs';
 
 const lang = getLangFromUrl(Astro.url, Astro.currentLocale);
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
+const localizedCategories = getLocalizedCategories(t, lang);
 
 // Fetch blog posts
 let blogPosts: any[] = [];
@@ -20,14 +21,13 @@ try {
 
 const isEs = lang === 'es';
 const isDe = lang === 'de';
-const isJa = lang === 'ja';
 const isPt = lang === 'pt';
 
 const comparisonPagesEs = [
   {
     title: 'Bola de Nieve vs. Avalancha de Deudas',
     desc: 'Compara el impulso psicológico frente a la optimización matemática de intereses para liquidar deudas más rápido.',
-    path: '/compare/snowball-vs-avalanche',
+    path: '/loan/debt-payoff',
   },
   {
     title: 'Roth vs. IRA Tradicional',
@@ -35,9 +35,9 @@ const comparisonPagesEs = [
     path: '/compare/roth-vs-traditional-ira',
   },
   {
-    title: 'TAE vs. Tipo de Interés Nominal',
+    title: 'Calculadora de TAE / APR',
     desc: 'Comprende periodos de capitalización, TAE vs TIN y comisiones de formalización en préstamos.',
-    path: '/compare/apr-vs-nominal',
+    path: '/loan/apr',
   },
   {
     title: 'Alquilar vs. Comprar Vivienda',
@@ -50,7 +50,7 @@ const comparisonPagesDe = [
   {
     title: 'Schneeball- vs. Lawinen-Methode',
     desc: 'Vergleichen Sie psychologische Motivation mit mathematischer Zinsoptimierung, um Schulden schneller zu tilgen.',
-    path: '/compare/snowball-vs-avalanche',
+    path: '/loan/debt-payoff',
   },
   {
     title: 'Roth vs. Traditionelle Altersvorsorge',
@@ -58,9 +58,9 @@ const comparisonPagesDe = [
     path: '/compare/roth-vs-traditional-ira',
   },
   {
-    title: 'Sollzins vs. Effektiver Jahreszins',
+    title: 'Effektivzinsrechner (APR)',
     desc: 'Verstehen Sie Zinseszinsperioden, Effektivzins, Nominalzins und Nebenkosten bei Krediten.',
-    path: '/compare/apr-vs-nominal',
+    path: '/loan/apr',
   },
   {
     title: 'Mieten oder Kaufen: Entscheidungsmodell',
@@ -73,7 +73,7 @@ const comparisonPagesEn = [
   {
     title: 'Snowball vs. Avalanche Debt Payoff',
     desc: 'Compare psychological momentum against mathematical interest optimization to eliminate credit debt faster.',
-    path: '/compare/snowball-vs-avalanche',
+    path: '/loan/debt-payoff',
   },
   {
     title: 'Roth vs. Traditional IRA Comparison',
@@ -81,9 +81,9 @@ const comparisonPagesEn = [
     path: '/compare/roth-vs-traditional-ira',
   },
   {
-    title: 'APR vs. Nominal Interest Rate',
+    title: 'APR Calculator & Fee Analysis',
     desc: 'Understand compounding periods, APR vs APY, and closing fees on consumer and mortgage debt.',
-    path: '/compare/apr-vs-nominal',
+    path: '/loan/apr',
   },
   {
     title: 'Rent vs. Buy Decision Engine',
@@ -92,34 +92,11 @@ const comparisonPagesEn = [
   },
 ];
 
-const comparisonPagesJa = [
-  {
-    title: 'スノーボール法 vs. アバランチ法（借金返済比較）',
-    desc: '心理的な達成感（雪だるま方式）と数学的な利息削減（雪崩方式）を比較し、最速で借金を完済する方法を導きます。',
-    path: '/compare/snowball-vs-avalanche',
-  },
-  {
-    title: 'Roth IRA vs. Traditional IRA（確定拠出個人年金）',
-    desc: '拠出時の所得控除と退職後の非課税受取のメリットを、年収と将来税率に基づいて比較分析します。',
-    path: '/compare/roth-vs-traditional-ira',
-  },
-  {
-    title: '名目金利（表面金利）vs. 実質年率（APR）',
-    desc: '複利計算期間、実質年率（APR）と実質利回り（APY）、諸費用や手数料が総借入コストに与える影響を解説します。',
-    path: '/compare/apr-vs-nominal',
-  },
-  {
-    title: '賃貸 vs. 持ち家（購入）シミュレーション',
-    desc: '物件価格の上昇期待、住宅ローン金利、固定資産税、機会費用を総合的に勘案し、購入と賃貸の損益を比較します。',
-    path: '/loan/rent-vs-buy',
-  },
-];
-
 const comparisonPagesPt = [
   {
     title: 'Bola de Neve vs. Avalancha de Dívidas',
     desc: 'Compare o impulso psicológico com a otimização matemática de juros para quitar dívidas mais rápido.',
-    path: '/compare/snowball-vs-avalanche',
+    path: '/loan/debt-payoff',
   },
   {
     title: 'Roth vs. Previdência / IRA Tradicional',
@@ -127,9 +104,9 @@ const comparisonPagesPt = [
     path: '/compare/roth-vs-traditional-ira',
   },
   {
-    title: 'Taxa Nominal vs. CET / Taxa Efetiva (APR)',
+    title: 'Calculadora de CET / Taxa Efetiva (APR)',
     desc: 'Compreenda períodos de capitalização, CET, juros nominais e tarifas de contratação em financiamentos.',
-    path: '/compare/apr-vs-nominal',
+    path: '/loan/apr',
   },
   {
     title: 'Alugar vs. Comprar Imóvel: Simulador Decisório',
@@ -138,7 +115,7 @@ const comparisonPagesPt = [
   },
 ];
 
-const comparisonPages = isEs ? comparisonPagesEs : (isDe ? comparisonPagesDe : (isJa ? comparisonPagesJa : (isPt ? comparisonPagesPt : comparisonPagesEn)));
+const comparisonPages = isEs ? comparisonPagesEs : (isDe ? comparisonPagesDe : (isPt ? comparisonPagesPt : comparisonPagesEn));
 
 const legalPagesEs = [
   { name: t('nav.about', 'Sobre Nosotros'), path: '/about', desc: 'Nuestra misión de ofrecer cálculos financieros privados, gratuitos y en el navegador.' },
@@ -164,14 +141,6 @@ const legalPagesEn = [
   { name: t('nav.disclaimer', 'Disclaimer'), path: '/disclaimer', desc: 'Important disclosures regarding non-advisory financial modeling.' },
 ];
 
-const legalPagesJa = [
-  { name: t('nav.about', '当サイトについて'), path: '/about', desc: 'プライバシーに配慮し、完全無料かつブラウザ完結で動作する金融計算ツールの提供方針。' },
-  { name: t('nav.contact', 'お問い合わせ'), path: '/contact', desc: '公式サポート窓口、バグ報告、新機能・計算機のリクエスト受付。' },
-  { name: t('nav.privacy', 'プライバシーポリシー'), path: '/privacy', desc: 'データ非保持方針、クライアントサイド計算の保証、およびCookieの設定について。' },
-  { name: t('nav.terms', '利用規約'), path: '/terms', desc: '教育目的での利用規約および免責事項に関する重要事項。' },
-  { name: t('nav.disclaimer', '免責事項'), path: '/disclaimer', desc: '財務アドバイスの非提供および金融シミュレーションモデルに関する免責事項。' },
-];
-
 const legalPagesPt = [
   { name: t('nav.about', 'Sobre Nós'), path: '/about', desc: 'Nossa missão de oferecer cálculos financeiros gratuitos, privados e executados no navegador.' },
   { name: t('nav.contact', 'Fale Conosco'), path: '/contact', desc: 'Canais de suporte direto, reporte de erros e sugestões de novas calculadoras.' },
@@ -180,7 +149,7 @@ const legalPagesPt = [
   { name: t('nav.disclaimer', 'Aviso Legal'), path: '/disclaimer', desc: 'Avisos importantes sobre simulação e modelos financeiros sem assessoria de investimentos.' },
 ];
 
-const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPagesJa : (isPt ? legalPagesPt : legalPagesEn)));
+const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isPt ? legalPagesPt : legalPagesEn));
 ---
 
 <Layout
@@ -198,13 +167,13 @@ const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPag
       </nav>
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-paper border border-ink/40 text-[11px] font-mono font-bold text-ink">
         <span class="text-input-accent">✦</span>
-        <span>{isEs ? "Índice del Sitio HTML" : (isDe ? "HTML-Seitenverzeichnis" : (isJa ? "HTMLサイトマップ・索引" : (isPt ? "Índice do Site HTML" : "HTML Site Index")))}</span>
+        <span>{isEs ? "Índice del Sitio HTML" : (isDe ? "HTML-Seitenverzeichnis" : (isPt ? "Índice do Site HTML" : "HTML Site Index"))}</span>
       </div>
       <h1 class="font-display font-black text-3xl sm:text-5xl tracking-tight text-ink">
         {t('sitemap.heading', 'Site Index & Sitemap.')}
       </h1>
       <p class="text-sm sm:text-base text-muted max-w-2xl mx-auto leading-relaxed">
-        {t('sitemap.subtitle', 'Complete directory of all 38 financial calculators, comparison guides, educational articles, and company information.')}
+        {t('sitemap.subtitle', 'Complete directory of all financial calculators, comparison guides, educational articles, and company information.')}
       </p>
     </header>
 
@@ -213,20 +182,20 @@ const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPag
       <div class="flex items-center justify-between border-b border-line pb-3">
         <h2 class="text-xl sm:text-2xl font-bold font-display text-ink flex items-center gap-2">
           <span>🧮</span>
-          <span>{t('sitemap.calculators', 'Financial Calculators (38 Tools)')}</span>
+          <span>{t('sitemap.calculators', 'Financial Calculators')}</span>
         </h2>
         <a href={translatePath('/calculators')} class="text-xs font-mono font-bold text-input-accent hover:underline">
-          {isEs ? "Ver Directorio Interactivo →" : (isDe ? "Interaktives Verzeichnis anzeigen →" : (isJa ? "計算機一覧を見る →" : (isPt ? "Ver Diretório Interativo →" : "View Interactive Directory →")))}
+          {isEs ? "Ver Directorio Interactivo →" : (isDe ? "Interaktives Verzeichnis anzeigen →" : (isPt ? "Ver Diretório Interativo →" : "View Interactive Directory →"))}
         </a>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        {CATEGORIES_DATA.map((cat) => (
+        {localizedCategories.map((cat) => (
           <div class="p-5 rounded-2xl border border-line bg-paper shadow-[var(--control-shadow)] space-y-4">
             <div class="flex items-center gap-2.5 pb-2 border-b border-line/20">
               <span class="text-xl">{cat.icon}</span>
               <h3 class="font-display font-bold text-base text-ink">
-                {t(cat.nameKey, cat.defaultName)}
+                {cat.name}
               </h3>
               <span class="ml-auto text-[10px] font-mono px-2 py-0.5 rounded-full bg-soft text-muted font-bold">
                 {cat.calculators.length}
@@ -241,7 +210,7 @@ const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPag
                     class="group block p-2 rounded-lg hover:bg-soft transition-colors border border-transparent hover:border-line/20"
                   >
                     <div class="font-semibold text-ink group-hover:text-input-accent transition-colors flex items-center justify-between">
-                      <span>{t(calc.nameKey, calc.defaultName)}</span>
+                      <span>{calc.name}</span>
                       {calc.badge && (
                         <span class="text-[9px] font-mono uppercase px-1.5 py-0.5 rounded bg-layer-2 text-ink/70">
                           {calc.badge}
@@ -249,7 +218,7 @@ const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPag
                       )}
                     </div>
                     <p class="text-muted text-[11px] mt-0.5 line-clamp-1">
-                      {t(calc.descKey, calc.defaultDesc)}
+                      {calc.snippet}
                     </p>
                   </a>
                 </li>
@@ -295,7 +264,7 @@ const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPag
             <span>{t('sitemap.articles', 'Financial Insights & Articles')}</span>
           </h2>
           <a href={translatePath('/blog')} class="text-xs font-mono font-bold text-input-accent hover:underline">
-            {isEs ? "Todos los Artículos →" : (isDe ? "Alle Artikel →" : (isJa ? "すべての記事一覧 →" : (isPt ? "Todos os Artigos →" : "All Blog Posts →")))}
+            {isEs ? "Todos los Artículos →" : (isDe ? "Alle Artikel →" : (isPt ? "Todos os Artigos →" : "All Blog Posts →"))}
           </a>
         </div>
 
@@ -311,7 +280,7 @@ const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPag
               >
                 <div>
                   <span class="text-[10px] font-mono text-muted uppercase">
-                    {new Date(post.data.pubDate).toLocaleDateString(isEs ? 'es-ES' : (isDe ? 'de-DE' : (isJa ? 'ja-JP' : (isPt ? 'pt-BR' : 'en-US'))), { month: 'short', day: 'numeric', year: 'numeric' })}
+                    {new Date(post.data.pubDate).toLocaleDateString(isEs ? 'es-ES' : (isDe ? 'de-DE' : ((isPt ? 'pt-BR' : 'en-US'))), { month: 'short', day: 'numeric', year: 'numeric' })}
                   </span>
                   <h3 class="font-display font-bold text-sm text-ink group-hover:text-input-accent transition-colors mt-1">
                     {postTitle}
@@ -321,7 +290,7 @@ const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPag
                   </p>
                 </div>
                 <div class="text-[11px] font-mono font-bold text-input-accent mt-3">
-                  {isEs ? "Leer Artículo →" : (isDe ? "Artikel lesen →" : (isJa ? "記事を読む →" : (isPt ? "Ler Artigo →" : "Read Article →")))}
+                  {isEs ? "Leer Artículo →" : (isDe ? "Artikel lesen →" : ((isPt ? "Ler Artigo →" : "Read Article →")))}
                 </div>
               </a>
             );
@@ -342,17 +311,17 @@ const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPag
       <div class="p-5 rounded-2xl border border-line bg-paper shadow-[var(--control-shadow)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
           <h3 class="font-display font-bold text-base text-ink">
-            {isEs ? "Glosario de Términos Financieros y Amortización" : (isDe ? "Finanzlexikon & Tilgungsbegriffe" : (isJa ? "金融用語・ローン償還用語集" : (isPt ? "Glossário de Termos Financeiros e Amortização" : "Financial Terms & Amortization Glossary")))}
+            {isEs ? "Glosario de Términos Financieros y Amortización" : (isDe ? "Finanzlexikon & Tilgungsbegriffe" : ((isPt ? "Glossário de Termos Financeiros e Amortização" : "Financial Terms & Amortization Glossary")))}
           </h3>
           <p class="text-xs text-muted max-w-xl mt-1">
-            {isEs ? "Guía alfabética de conceptos clave: TAE, TIN/APY, DTI, LTV, PMI, amortización, frecuencia de capitalización y flujos de caja." : (isDe ? "Alphabetische Übersicht wichtiger Finanzbegriffe: Effektiver Jahreszins, Nominalzins, DTI, Tilgung, Zinseszins und Cashflow-Kennzahlen." : (isJa ? "重要金融用語の解説集: 実質年率(APR)、実質利回り(APY)、DTI、LTV、PMI、元利均等返済、複利頻度、キャッシュフロー指標など。" : (isPt ? "Guia alfabético dos principais conceitos financeiros: CET/APR, Taxa Efetiva/APY, DTI, LTV, PMI, amortização, frequência de capitalização e fluxo de caixa." : "Alphabetical guide covering essential financial terminology: APR, APY, DTI, LTV, PMI, Amortization, Compound Frequency, IRR, and Cash Flow metrics.")))}
+            {isEs ? "Guía alfabética de conceptos clave: TAE, TIN/APY, DTI, LTV, PMI, amortización, frecuencia de capitalización y flujos de caja." : (isDe ? "Alphabetische Übersicht wichtiger Finanzbegriffe: Effektiver Jahreszins, Nominalzins, DTI, Tilgung, Zinseszins und Cashflow-Kennzahlen." : ((isPt ? "Guia alfabético dos principais conceitos financeiros: CET/APR, Taxa Efetiva/APY, DTI, LTV, PMI, amortização, frequência de capitalização e fluxo de caixa." : "Alphabetical guide covering essential financial terminology: APR, APY, DTI, LTV, PMI, Amortization, Compound Frequency, IRR, and Cash Flow metrics.")))}
           </p>
         </div>
         <a
           href={translatePath('/glossary')}
           class="shrink-0 px-4 py-2 rounded-lg bg-ink text-canvas text-xs font-mono font-bold hover:opacity-90 transition-opacity"
         >
-          {isEs ? "Explorar Glosario →" : (isDe ? "Glossar entdecken →" : (isJa ? "用語集を見る →" : (isPt ? "Explorar Glossário →" : "Explore Glossary →")))}
+          {isEs ? "Explorar Glosario →" : (isDe ? "Glossar entdecken →" : ((isPt ? "Explorar Glossário →" : "Explore Glossary →")))}
         </a>
       </div>
     </section>
@@ -385,7 +354,7 @@ const legalPages = isEs ? legalPagesEs : (isDe ? legalPagesDe : (isJa ? legalPag
 
     <!-- XML Sitemap Link -->
     <div class="p-4 rounded-xl border border-line/30 bg-layer-2 text-center text-xs font-mono text-muted">
-      {isEs ? "Feed XML para Motores de Búsqueda:" : (isDe ? "XML-Feed für Suchmaschinen:" : (isJa ? "検索エンジン用XMLフィード:" : (isPt ? "Feed XML para Motores de Busca:" : "Raw Search Engine XML Feed:")))} <a href="/sitemap.xml" target="_blank" class="text-link hover:underline font-bold">/sitemap.xml</a>
+      {isEs ? "Feed XML para Motores de Búsqueda:" : (isDe ? "XML-Feed für Suchmaschinen:" : ((isPt ? "Feed XML para Motores de Busca:" : "Raw Search Engine XML Feed:")))} <a href="/sitemap.xml" target="_blank" class="text-link hover:underline font-bold">/sitemap.xml</a>
     </div>
   </div>
 </Layout>

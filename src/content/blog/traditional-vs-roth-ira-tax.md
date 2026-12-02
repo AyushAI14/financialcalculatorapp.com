@@ -42,4 +42,4 @@ It comes down to a comparison of your **Current Tax Bracket** versus your **Reti
 ---
 
 ## Compare Your Scenarios
-To run a personalized tax projection and see exactly which plan leaves you with more cash at retirement, try our [Roth vs Traditional IRA Calculator](/retirement/ira-comparison/), or project how mandatory Traditional IRA withdrawals scale after age 73 in our [RMD Calculator](/retirement/rmd-calculator/) and [IRS Life Expectancy Table Guide](/blog/rmd-calculator-formula-irs-life-expectancy-table-math/).
+To run a personalized tax projection and see exactly which plan leaves you with more cash at retirement, try our [Roth vs Traditional IRA Calculator](/compare/roth-vs-traditional-ira/), or project how mandatory Traditional IRA withdrawals scale after age 73 in our [RMD Calculator](/retirement/rmd-calculator-2026/) and [IRS Life Expectancy Table Guide](/blog/rmd-calculator-formula-irs-life-expectancy-table-math/).

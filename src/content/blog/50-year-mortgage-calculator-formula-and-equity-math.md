@@ -122,7 +122,7 @@ In an inelastic housing market where sellers price to monthly payment capacity, 
 | **Rate-Spread Wipeout** | 50-yr quote costs *more* per month than 30-yr QM quote | Non-QM duration premium exceeds +89.5 bps break-even spread (7.395% vs. 6.50%) | Price both terms using actual lender rate sheets, never identical rates. |
 | **10-Year Underwater Sale** | Seller after 7–10 yrs owes 96%+ of loan; selling costs wipe equity | First decade pays <4% principal; 6%–7% broker/closing fees exceed paid equity | Avoid 50-year loans if expected hold horizon is under 10 years; check [Rent vs. Buy](/loan/rent-vs-buy/). |
 | **DTI / PMI Feedback Loop** | 50-yr lowers P&I by $121, but PMI lingers 14+ extra years | Slow principal amortization delays 78% HPA cancellation to Month 285 | Prepay extra principal or order reappraisal once local appreciation hits 20% equity. |
-| **Calculator Term Cap Error** | Generic web widget rejects 50 years or caps at 30 / 40 | Hardcoded dropdown limited to 15/20/30 years | Use our [Amortization Schedule Calculator](/loan/amortization-schedule/) (1–50 yrs) or [TI BA II Plus](/emulators/ti-ba-ii-plus/). |
+| **Calculator Term Cap Error** | Generic web widget rejects 50 years or caps at 30 / 40 | Hardcoded dropdown limited to 15/20/30 years | Use our [Amortization Schedule Calculator](/loan/amortization-extra-payments/) (1–50 yrs) or [TI BA II Plus](/emulators/ti-ba-ii-plus-cfa-online/). |
 
 ---
 
@@ -130,10 +130,10 @@ In an inelastic housing market where sellers price to monthly payment capacity, 
 >
 > Do not rely on promotional headlines or calculators capped at 30 years. Test your exact home price, Non-QM rate spread, property taxes, and extra principal paydown inside our zero-tracking, client-side tools:
 >
-> 1. **[Amortization Schedule Calculator (1–50 Years)](/loan/amortization-schedule/):** Enter **50** in the Term (Years) field (600 months), compare total interest against 30 years, model extra monthly or lump-sum principal payments, and export the complete 600-row CSV ledger.
-> 2. **[Mortgage Calculator with PMI, Taxes & Insurance](/loan/mortgage/):** See how non-amortizing taxes, insurance, HOA, and PMI dilute 50-year P&I savings inside your real monthly PITI budget.
+> 1. **[Amortization Schedule Calculator (1–50 Years)](/loan/amortization-extra-payments/):** Enter **50** in the Term (Years) field (600 months), compare total interest against 30 years, model extra monthly or lump-sum principal payments, and export the complete 600-row CSV ledger.
+> 2. **[Mortgage Calculator with PMI, Taxes & Insurance](/loan/biweekly-mortgage-payoff/):** See how non-amortizing taxes, insurance, HOA, and PMI dilute 50-year P&I savings inside your real monthly PITI budget.
 > 3. **[Home Affordability & 28/36 DTI Calculator](/loan/home-affordability/):** Audit whether stretching to 40 or 50 years genuinely expands your safe borrowing ceiling—or traps you in a house-poor cash-flow budget.
-> 4. **[Financial Calculator Emulators](/finance/tvm/):** Run 600-month and 10-year amortization balances live in our [TI BA II Plus Online Simulator](/emulators/ti-ba-ii-plus/) or [HP 12C RPN Emulator](/emulators/hp-12c/).
+> 4. **[Financial Calculator Emulators](/finance/tvm/):** Run 600-month and 10-year amortization balances live in our [TI BA II Plus Online Simulator](/emulators/ti-ba-ii-plus-cfa-online/) or [HP 12C RPN Emulator](/emulators/hp-12c-rpn-online/).
 
 ---
 
@@ -148,7 +148,7 @@ Request written Loan Estimates for **both** a standard **30-year Conventional QM
 * **50-Year Non-QM Note Rate + Points/Fees:** e.g., 7.00% *(check whether prepayment penalties apply—many Non-QM loans include a 1-to-3-year prepayment penalty)*
 
 ### Step 2: Compute Both Payments & Year-10 Balances on a TI BA II Plus or HP 12C
-Verify your lender's numbers down to the penny in our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus/) or [HP 12C Emulator](/emulators/hp-12c/).
+Verify your lender's numbers down to the penny in our [TI BA II Plus Emulator](/emulators/ti-ba-ii-plus-cfa-online/) or [HP 12C Emulator](/emulators/hp-12c-rpn-online/).
 
 **TI BA II Plus Keystrokes ($400,000 at 7.00%, 50 Years, Year-10 Amortization Audit):**
 1. Press `[2nd]` `[CLR TVM]`. Confirm `[2nd]` `[P/Y]` equals `12` `[ENTER]` and `[↓]` shows C/Y = 12 *(if P/Y is misconfigured at 1, every rate calculation fails—see our [P/Y vs. C/Y guide](/blog/what-is-p-y-on-financial-calculator/))*. Press `[2nd]` `[QUIT]`.
@@ -208,7 +208,7 @@ On a **TI BA II Plus**, confirm P/Y = 12 and C/Y = 12, then enter `600` `[N]` (f
 ## Next Steps: Stress-Test Your Mortgage Term & Amortization Curve
 
 Run your exact home price, interest rate spread, and payoff horizon across our free, 100% browser-based tools:
-* Generate a full **600-month (50-year) or 480-month (40-year) amortization table**, model extra monthly principal, and export CSV schedules in our **[Amortization Schedule Calculator](/loan/amortization-schedule/)**, and audit every period-by-period formula in our **[Fixed-Payment Amortization Schedule Guide](/blog/amortization-schedule-with-fixed-monthly-payment-math/)**.
-* Evaluate full **PITI housing payments** including taxes, insurance, HOA, and PMI in our **[Mortgage Calculator](/loan/mortgage/)**.
+* Generate a full **600-month (50-year) or 480-month (40-year) amortization table**, model extra monthly principal, and export CSV schedules in our **[Amortization Schedule Calculator](/loan/amortization-extra-payments/)**, and audit every period-by-period formula in our **[Fixed-Payment Amortization Schedule Guide](/blog/amortization-schedule-with-fixed-monthly-payment-math/)**.
+* Evaluate full **PITI housing payments** including taxes, insurance, HOA, and PMI in our **[Mortgage Calculator](/loan/biweekly-mortgage-payoff/)**.
 * Check your **28/36 DTI limits** and true borrowing capacity in our **[Home Affordability Calculator](/loan/home-affordability/)** and **[DTI Ratio Calculator](/loan/dti/)**.
 * Compare **building equity slowly vs. investing the difference** over 10–30 years in our **[Rent vs. Buy Calculator](/loan/rent-vs-buy/)** and **[Refinance Break-Even Calculator](/loan/refinance/)**.

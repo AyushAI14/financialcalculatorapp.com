@@ -8,8 +8,8 @@ const translatePath = useTranslatedPath(lang);
 
 import { getLocalizedCategories, getAllCalculatorsFlat } from '../lib/calculators';
 
-const categories = getLocalizedCategories(t);
-const allCalculatorsFlat = getAllCalculatorsFlat(t);
+const categories = getLocalizedCategories(t, lang);
+const allCalculatorsFlat = getAllCalculatorsFlat(t, lang);
 ---
 
 <Layout title={t('site.title')} description={t('site.description')} lang={lang}>
@@ -162,7 +162,7 @@ const allCalculatorsFlat = getAllCalculatorsFlat(t);
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
       <!-- Card 1: Debt Payoff -->
-      <a href={translatePath('/compare/snowball-vs-avalanche')} class="style-card p-6 flex flex-col justify-between space-y-4 group cursor-pointer no-underline text-inherit">
+      <a href={translatePath('/loan/debt-payoff')} class="style-card p-6 flex flex-col justify-between space-y-4 group cursor-pointer no-underline text-inherit">
         <div class="space-y-3">
           <div class="w-10 h-10 rounded-full border border-ink bg-soft flex items-center justify-center text-lg shadow-[var(--control-shadow)]">⚡</div>
           <h3 class="font-display font-bold text-base text-ink group-hover:text-input-accent transition-colors leading-snug">{t('scenario.1.title', '"I have multiple debts. How do I pay them off fastest?"')}</h3>
@@ -206,8 +206,8 @@ const allCalculatorsFlat = getAllCalculatorsFlat(t);
         </div>
       </a>
 
-      <!-- Card 4: Loan fees (APR vs Nominal) -->
-      <a href={translatePath('/compare/apr-vs-nominal')} class="style-card p-6 flex flex-col justify-between space-y-4 group cursor-pointer no-underline text-inherit">
+      <!-- Card 4: Loan fees (APR) -->
+      <a href={translatePath('/loan/apr')} class="style-card p-6 flex flex-col justify-between space-y-4 group cursor-pointer no-underline text-inherit">
         <div class="space-y-3">
           <div class="w-10 h-10 rounded-full border border-ink bg-soft flex items-center justify-center text-lg shadow-[var(--control-shadow)]">🏷️</div>
           <h3 class="font-display font-bold text-base text-ink group-hover:text-input-accent transition-colors leading-snug">{t('scenario.4.title', '"How much do closing costs and fees increase my rate?"')}</h3>
@@ -222,7 +222,7 @@ const allCalculatorsFlat = getAllCalculatorsFlat(t);
       </a>
 
       <!-- Card 5: Auto Financing -->
-      <a href={translatePath('/auto/loan')} class="style-card p-6 flex flex-col justify-between space-y-4 group cursor-pointer no-underline text-inherit">
+      <a href={translatePath('/auto/car-loan-extra-payment')} class="style-card p-6 flex flex-col justify-between space-y-4 group cursor-pointer no-underline text-inherit">
         <div class="space-y-3">
           <div class="w-10 h-10 rounded-full border border-ink bg-soft flex items-center justify-center text-lg shadow-[var(--control-shadow)]">🚗</div>
           <h3 class="font-display font-bold text-base text-ink group-hover:text-input-accent transition-colors leading-snug">{t('scenario.5.title', '"Will sales tax and auto fees exceed my down payment?"')}</h3>
@@ -237,7 +237,7 @@ const allCalculatorsFlat = getAllCalculatorsFlat(t);
       </a>
 
       <!-- Card 6: Credit Card Payoff -->
-      <a href={translatePath('/credit-card/payoff')} class="style-card p-6 flex flex-col justify-between space-y-4 group cursor-pointer no-underline text-inherit">
+      <a href={translatePath('/credit-card/minimum-payment-trap')} class="style-card p-6 flex flex-col justify-between space-y-4 group cursor-pointer no-underline text-inherit">
         <div class="space-y-3">
           <div class="w-10 h-10 rounded-full border border-ink bg-soft flex items-center justify-center text-lg shadow-[var(--control-shadow)]">💳</div>
           <h3 class="font-display font-bold text-base text-ink group-hover:text-input-accent transition-colors leading-snug">{t('scenario.6.title', '"How much interest will I pay if I only pay minimums?"')}</h3>

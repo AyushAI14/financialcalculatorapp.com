@@ -7,13 +7,13 @@ const lang = getLangFromUrl(Astro.url, Astro.currentLocale);
 const t = useTranslations(lang);
 const translatePath = useTranslatedPath(lang);
 
-const categories = getLocalizedCategories(t);
-const allCalculatorsFlat = getAllCalculatorsFlat(t);
+const categories = getLocalizedCategories(t, lang);
+const allCalculatorsFlat = getAllCalculatorsFlat(t, lang);
 ---
 
 <Layout
-  title={t('calculators.pageTitle', 'Financial Calculator Online: All 40+ Free Finance Calculators')}
-  description={t('calculators.pageDescription', 'Explore all 40+ free online financial calculators. Loan amortization, paycheck taxes, retirement models, TVM, salary increase, and CFA financial calculator emulators.')}
+  title={t('calculators.pageTitle', 'Financial Calculator Online: All Free Finance Calculators')}
+  description={t('calculators.pageDescription', 'Explore all free online financial calculators. Loan amortization, paycheck taxes, retirement models, TVM, salary increase, and CFA financial calculator emulators.')}
   lang={lang}
 >
   <!-- Directory Header -->
@@ -28,15 +28,13 @@ const allCalculatorsFlat = getAllCalculatorsFlat(t);
     <div class="space-y-3">
       <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-paper border border-ink/40 text-[11px] font-mono font-bold text-ink shadow-[var(--control-shadow)]">
         <span class="text-input-accent">✦</span>
-        <span>{t('calculators.badge', '40+ Online Financial Engines · 100% Private')}</span>
+        <span>{t('calculators.badge', `${allCalculatorsFlat.length} Online Financial Engines · 100% Private`)}</span>
       </div>
       <h1 class="font-display font-black text-3xl sm:text-5xl md:text-6xl tracking-tight text-ink leading-tight">
         {lang === 'es' ? (
           <>Todas las <span class="text-input-accent">Calculadoras</span> Financieras</>
         ) : lang === 'de' ? (
           <>Alle <span class="text-input-accent">Finanzrechner</span> im Überblick</>
-        ) : lang === 'ja' ? (
-          <>すべての<span class="text-input-accent">金融計算機</span>・シミュレーター一覧</>
         ) : lang === 'pt' ? (
           <>Todas as <span class="text-input-accent">Calculadoras</span> Financeiras</>
         ) : (

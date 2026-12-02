@@ -104,9 +104,9 @@ How long your retirement money lasts depends on three critical factors:
 
 Don't rely on guesswork. Model your exact salary, employer match, tax rate, and retirement timeline on our 100% private financial calculators:
 
-* Calculate your employer match, balance, and tax savings on our [401(k) Calculator with Match](/retirement/401k/)
+* Calculate your employer match, balance, and tax savings on our [401(k) Calculator with Match](/retirement/401k-paycheck-impact/)
 * Test custom withdrawal rates and portfolio survival on our [Retirement Planner](/retirement/planner/)
-* Project mandatory IRS withdrawals by age on our [RMD Calculator](/retirement/rmd-calculator/) and [IRS Life Expectancy Table Guide](/blog/rmd-calculator-formula-irs-life-expectancy-table-math/)
-* Compare tax-free growth vs upfront deductions with our [Roth vs. Traditional IRA Comparison](/retirement/ira-comparison/)
+* Project mandatory IRS withdrawals by age on our [RMD Calculator](/retirement/rmd-calculator-2026/) and [IRS Life Expectancy Table Guide](/blog/rmd-calculator-formula-irs-life-expectancy-table-math/)
+* Compare tax-free growth vs upfront deductions with our [Roth vs. Traditional IRA Comparison](/compare/roth-vs-traditional-ira/)
 * Estimate your guaranteed government pension on our [Social Security Calculator](/retirement/social-security/)
 * Check if your existing 401(k) balance can already coast to full retirement in our [Coast FIRE Calculator & Inflation Formula Guide](/blog/coast-fire-calculator-formula-and-inflation-math/)

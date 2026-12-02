@@ -37,4 +37,4 @@ Mathematically, the Avalanche method wins every single time because it minimizes
 
 Run your own scenarios on our [Debt Payoff Calculator](/loan/debt-payoff/) to compare timelines and total interest paid under both models!
 
-For a deeper mathematical breakdown of single-card minimum payment decay traps, Average Daily Balance (ADB) daily compounding, trailing residual interest, and fixed-payment payoff formulas, read our [Credit Card Payoff Calculator: Minimum Payment Formula & Daily Interest Math Guide](/blog/credit-card-payoff-calculator-minimum-payment-math/) or test your balance in the [Credit Card Payoff Calculator](/credit-card/payoff/).
+For a deeper mathematical breakdown of single-card minimum payment decay traps, Average Daily Balance (ADB) daily compounding, trailing residual interest, and fixed-payment payoff formulas, read our [Credit Card Payoff Calculator: Minimum Payment Formula & Daily Interest Math Guide](/blog/credit-card-payoff-calculator-minimum-payment-math/) or test your balance in the [Credit Card Payoff Calculator](/credit-card/minimum-payment-trap/).

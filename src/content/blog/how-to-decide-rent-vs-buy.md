@@ -137,7 +137,7 @@ Renting is the superior choice when flexibility and wealth velocity are your pri
 No two housing markets or personal financial situations are identical. Run your exact local home price, down payment, mortgage rate, and rent assumptions through our free, client-side financial tools:
 
 * Compare long-term wealth curves on our [Rent vs. Buy Calculator](/loan/rent-vs-buy/)
-* Model monthly principal, interest, taxes, and PMI on our [Mortgage Calculator](/loan/mortgage/)
+* Model monthly principal, interest, taxes, and PMI on our [Mortgage Calculator](/loan/biweekly-mortgage-payoff/)
 * Audit ultra-long loan amortization and the 10-year equity trap in our [50-Year Mortgage Calculator & Equity Math Guide](/blog/50-year-mortgage-calculator-formula-and-equity-math/)
 * Find your conservative borrowing limit with our [Home Affordability Calculator](/loan/home-affordability/)
-* See how your down payment compounds in index funds using our [Compound Interest Calculator](/finance/compound-interest/)
+* See how your down payment compounds in index funds using our [Compound Interest Calculator](/finance/continuous-compounding-calculator/)

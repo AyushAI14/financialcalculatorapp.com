@@ -1,4 +1,116 @@
 {
+  "redirects": [
+    {
+      "source": "/retirement/ira-comparison",
+      "destination": "/compare/roth-vs-traditional-ira/",
+      "permanent": true
+    },
+    {
+      "source": "/retirement/ira-comparison/",
+      "destination": "/compare/roth-vs-traditional-ira/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/retirement/ira-comparison",
+      "destination": "/:lang/compare/roth-vs-traditional-ira/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/retirement/ira-comparison/",
+      "destination": "/:lang/compare/roth-vs-traditional-ira/",
+      "permanent": true
+    },
+    {
+      "source": "/compare/snowball-vs-avalanche",
+      "destination": "/loan/debt-payoff/",
+      "permanent": true
+    },
+    {
+      "source": "/compare/snowball-vs-avalanche/",
+      "destination": "/loan/debt-payoff/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/compare/snowball-vs-avalanche",
+      "destination": "/:lang/loan/debt-payoff/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/compare/snowball-vs-avalanche/",
+      "destination": "/:lang/loan/debt-payoff/",
+      "permanent": true
+    },
+    {
+      "source": "/compare/apr-vs-nominal",
+      "destination": "/loan/apr/",
+      "permanent": true
+    },
+    {
+      "source": "/compare/apr-vs-nominal/",
+      "destination": "/loan/apr/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/compare/apr-vs-nominal",
+      "destination": "/:lang/loan/apr/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/compare/apr-vs-nominal/",
+      "destination": "/:lang/loan/apr/",
+      "permanent": true
+    },
+    {
+      "source": "/finance/daily-compound-interest",
+      "destination": "/finance/compound-interest/",
+      "permanent": true
+    },
+    {
+      "source": "/finance/daily-compound-interest/",
+      "destination": "/finance/compound-interest/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/finance/daily-compound-interest",
+      "destination": "/:lang/finance/compound-interest/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/finance/daily-compound-interest/",
+      "destination": "/:lang/finance/compound-interest/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/compare/standard-vs-itemized",
+      "destination": "/compare/standard-vs-itemized/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/compare/standard-vs-itemized/",
+      "destination": "/compare/standard-vs-itemized/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/finance/college-savings",
+      "destination": "/finance/college-savings/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/finance/college-savings/",
+      "destination": "/finance/college-savings/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/retirement/rmd-calculator",
+      "destination": "/retirement/rmd-calculator/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(es|de|pt)/retirement/rmd-calculator/",
+      "destination": "/retirement/rmd-calculator/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

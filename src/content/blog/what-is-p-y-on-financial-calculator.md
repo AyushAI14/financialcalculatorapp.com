@@ -134,8 +134,8 @@ Notice how in the third column, dividing the interest rate manually while leavin
 
 Want to practice changing P/Y and testing TVM keystrokes without risking exam errors?
 
-* Practice on our authentic [TI BA II Plus Online Simulator](/emulators/ti-ba-ii-plus/) with real-time worksheet synchronization.
+* Practice on our authentic [TI BA II Plus Online Simulator](/emulators/ti-ba-ii-plus-cfa-online/) with real-time worksheet synchronization.
 * Run instant multi-variable scenarios on our [TVM Calculator](/finance/tvm/).
 * Compare loan options on our [Loan Payment Calculator](/loan/calculator/) with complete amortization breakdowns.
-* If you prefer RPN keystrokes, try our free [HP 12C Calculator Emulator](/emulators/hp-12c/).
+* If you prefer RPN keystrokes, try our free [HP 12C Calculator Emulator](/emulators/hp-12c-rpn-online/).
 * Auditing Certificate of Deposit yields? Read our [CD Monthly Interest Calculator & APY Math Guide](/blog/cd-monthly-interest-calculator-apy-vs-rate-math/) to see how `C/Y = 365` vs. `12` changes APY-to-nominal conversions.

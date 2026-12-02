@@ -49,8 +49,6 @@ export const LANG_TO_CURRENCY: Record<Lang, CurrencyCode> = {
   en: 'USD',
   es: 'EUR',
   de: 'EUR',
-  ja: 'JPY',
-  fr: 'EUR',
   pt: 'BRL',
 };
 
