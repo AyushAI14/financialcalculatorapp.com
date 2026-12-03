@@ -67,7 +67,7 @@ When your actual loan statement does not match a textbook **amortization schedul
 | **365/360 (Bank Method)** | Balance × Annual Rate × (Actual Days ÷ 360) | **$1,679.17** (+$54.17) | **6.5903%** (+9.03 bps) | Commercial real estate, SBA, business lines of credit |
 | **Unrounded vs. Cent-Rounded** | Rounded to $0.01 per cycle vs. float64 | $1,625.00 (identical M1; +$4.71 at M360) | 6.5000% | Final payoff statement reconciliation |
 
-Under **Actual/365** daily simple interest, paying 5 days late on an auto or personal loan accrues 36 days of interest instead of 31—shrinking that month's principal reduction and pushing your final payoff higher even though your monthly payment stayed fixed. Under the commercial **365/360** convention, charging `Actual Days ÷ 360` across a 365-day year quietly inflates your stated **6.50%** rate into an effective **6.5903%** annual rate.
+Under **Actual/365** daily simple interest, paying 5 days late on an auto or personal loan accrues 36 days of interest instead of 31—shrinking that month's principal reduction and pushing your final payoff higher even though your monthly payment stayed fixed (for a complete breakdown of auto lender daily accrual, 45-day deferred payment drift, and extra-payment savings, see our [Simple Car Loan Calculator & Extra Payment Math Guide](/blog/simple-car-loan-calculator-extra-payment-interest-math/)). Under the commercial **365/360** convention, charging `Actual Days ÷ 360` across a 365-day year quietly inflates your stated **6.50%** rate into an effective **6.5903%** annual rate.
 
 ---
 
