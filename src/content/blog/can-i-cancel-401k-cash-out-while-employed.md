@@ -181,6 +181,7 @@ If your emergency falls under newer IRS relief provisions, you may be able to ac
 Never guess with your retirement savings. Use our free, 100% private financial calculators to see your exact numbers:
 
 * Project compound growth, employer matching, and age milestones on our **[401(k) Calculator with Match](/retirement/401k-paycheck-impact/)**
+* Dial in your exact 2026 ($24,500) and 2027 ($25,500) payroll split without forfeiting matching dollars in our **[401(k) Contribution Limits & True-Up Match Guide](/blog/401k-contribution-limits-true-up-match-paycheck-math/)**
 * Model the 15% rule with our built-in **Dave Ramsey 401(k) Preset**
 * Compare pre-tax deductions against tax-free withdrawals using our **[Roth vs Traditional 401(k) Calculator](/retirement/401k-paycheck-impact/)**
 * Self-employed or freelance? Calculate your dual limits with our **[Solo 401(k) Calculator](/retirement/401k-paycheck-impact/#solo-401k-section)**
