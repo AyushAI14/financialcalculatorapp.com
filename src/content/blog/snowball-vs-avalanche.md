@@ -38,3 +38,5 @@ Mathematically, the Avalanche method wins every single time because it minimizes
 Run your own scenarios on our [Debt Payoff Calculator](/loan/debt-payoff/) to compare timelines and total interest paid under both models!
 
 For a deeper mathematical breakdown of single-card minimum payment decay traps, Average Daily Balance (ADB) daily compounding, trailing residual interest, and fixed-payment payoff formulas, read our [Credit Card Payoff Calculator: Minimum Payment Formula & Daily Interest Math Guide](/blog/credit-card-payoff-calculator-minimum-payment-math/) or test your balance in the [Credit Card Payoff Calculator](/credit-card/minimum-payment-trap/).
+
+If you are considering replacing multiple credit cards with a single fixed-term personal loan or 0% balance transfer, make sure to read our [Debt Consolidation Calculator: Origination Fee & Term Extension Math Guide](/blog/debt-consolidation-calculator-origination-fee-and-term-math/) and test your blended APR in the [Debt Consolidation Calculator](/loan/debt-consolidation/) before signing—because upfront 6% origination fees and 72-month term stretching can actually cost more than a disciplined Debt Avalanche.
